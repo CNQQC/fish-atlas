@@ -93,6 +93,7 @@ fish-atlas/
 │   ├── data.js             # 物种基础信息
 │   ├── taxonomy.js         # 七级分类记录
 │   ├── profiles.js         # 自然史档案与资料来源
+│   ├── families.js         # 各科的共同特征讲解
 │   ├── photos-data.js      # 图片作者、许可与来源
 │   └── assets/             # 本地照片及署名数据
 ├── docs/PHOTO_CREDITS.md    # 逐图署名表

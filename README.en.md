@@ -77,6 +77,7 @@ dist/
 ├── data.js               Species names and natural history basics
 ├── taxonomy.js           Seven-rank classification records
 ├── profiles.js           Recognition and natural history notes
+├── families.js           Family-level trait summaries
 ├── photos-data.js        Image attribution and license metadata
 ├── *.css                 Layout and visual design
 └── assets/               Local photographs

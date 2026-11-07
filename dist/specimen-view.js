@@ -48,6 +48,7 @@
     const taxonomy = window.FISH_TAXONOMY;
     const profiles = window.FISH_PROFILES;
     const photos = window.FISH_PHOTOS;
+    const families = window.FISH_FAMILIES || {};
     const displayName = options.name || (fish => fish.name);
     let current;
     let activeTab = 'recognition';
@@ -163,7 +164,9 @@
       const extra = simpleText(fish.feature) !== simpleText(cues.join('')) ? `<p class="sp-lede">${escape(fish.feature)}</p>` : '';
       const lookalike = p.lookalike ? section('相似鱼辨别', `<p>${escape(p.lookalike)}</p>`) : '';
       const myth = fish.myth && simpleText(fish.myth) !== simpleText(p.lookalike) ? section('容易混淆的地方', `<p>${escape(fish.myth)}</p>`) : '';
-      return section('辨认要点', extra + `<ul class="sp-cues">${cues.map(cue => `<li>${escape(cue)}</li>`).join('')}</ul>`) + lookalike + myth;
+      const kin = families[t.family.latin];
+      const family = kin ? section(`${t.family.name}的共同特征`, `<p class="sp-lede">${escape(kin.summary)}</p><ul class="sp-cues">${kin.traits.map(trait => `<li>${escape(trait)}</li>`).join('')}</ul>`) : '';
+      return section('辨认要点', extra + `<ul class="sp-cues">${cues.map(cue => `<li>${escape(cue)}</li>`).join('')}</ul>`) + family + lookalike + myth;
     }
     function renderTab() {
       record.querySelectorAll('[role="tab"]').forEach(button => {

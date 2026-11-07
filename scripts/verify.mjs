@@ -32,7 +32,7 @@ for (const filename of javascriptFiles(root)) {
 }
 
 const context = vm.createContext({ window: {} });
-for (const filename of ['data.js', 'taxonomy.js', 'photos-data.js', 'profiles.js']) {
+for (const filename of ['data.js', 'taxonomy.js', 'photos-data.js', 'profiles.js', 'families.js']) {
   try {
     vm.runInContext(fs.readFileSync(path.join(dist, filename), 'utf8'), context, { filename, timeout: 5000 });
   } catch (error) {
@@ -40,7 +40,7 @@ for (const filename of ['data.js', 'taxonomy.js', 'photos-data.js', 'profiles.js
   }
 }
 
-const { FISH_DATA: fish, FISH_TAXONOMY: taxonomy, FISH_PHOTOS: photos, FISH_PROFILES: profiles } = context.window;
+const { FISH_DATA: fish, FISH_TAXONOMY: taxonomy, FISH_PHOTOS: photos, FISH_PROFILES: profiles, FISH_FAMILIES: families } = context.window;
 check(Array.isArray(fish) && fish.length > 0, 'FISH_DATA must contain at least one species.');
 for (const [name, value] of Object.entries({ taxonomy, photos, profiles })) {
   check(value && typeof value === 'object' && !Array.isArray(value), `${name} must be an object keyed by fish ID.`);
@@ -109,6 +109,15 @@ for (const item of fish) {
   check(Array.isArray(profile?.sources) && profile.sources.length > 0 && profile.sources.every(source => nonempty(source.label) && webUrl(source.url)), `${label}: missing or invalid profile sources.`);
   profileSources += profile?.sources?.length || 0;
 }
+
+check(families && typeof families === 'object' && !Array.isArray(families), 'families must be an object keyed by family scientific name.');
+const familyNames = new Set(fish.map(item => taxonomy[item.id]?.family?.latin));
+for (const latin of familyNames) {
+  const entry = families?.[latin];
+  check(nonempty(entry?.summary), `${latin}: missing family summary.`);
+  check(Array.isArray(entry?.traits) && entry.traits.length >= 3 && entry.traits.every(nonempty), `${latin}: at least three family traits are required.`);
+}
+for (const latin of Object.keys(families || {})) check(familyNames.has(latin), `families: orphan family ${latin}.`);
 
 for (const [name, records] of Object.entries({ taxonomy, photos, profiles })) {
   check(Object.keys(records).length === fish.length, `${name}: record count differs from FISH_DATA.`);

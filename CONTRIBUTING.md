@@ -26,6 +26,7 @@ python -m http.server 8000 --directory dist
 | --- | --- |
 | `dist/data.js` | 中文名、学名、别名、水域、基础介绍和资料来源 |
 | `dist/taxonomy.js` | 界、门、纲、目、科、属、种，以及分类来源 |
+| `dist/families.js` | 各科的共同特征讲解（键为科的拉丁名，新增物种所属的科必须有条目） |
 | `dist/profiles.js` | 分布、体型、识别特征、习性、繁殖、易混淆种和参考资料 |
 | `dist/photos-data.js` | 图片文件、拍摄者、物种标注、来源、许可和修改说明 |
 
