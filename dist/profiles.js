@@ -5682,13 +5682,17 @@ window.FISH_PROFILES = {
       "眼的上缘带有红色，因此得名“赤眼”。",
       "体长而略呈圆筒形，鳞片较大。"
     ],
-    "reproduction": "",
+    "reproduction": "春夏季涨水时集群到江河急流处产卵；卵无黏性、随水漂流孵化，亲鱼不护幼。",
     "behavior": "生活在江河中，也见于与干流相连的湖泊。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Squaliobarbus curriculus",
         "url": "https://www.fishbase.se/summary/Squaliobarbus-curriculus.html"
+      },
+      {
+        "label": "中国动物主题数据库 · 赤眼鳟",
+        "url": "http://www.zoology.csdb.cn/taxon/%7B9D278573-B22C-46A9-8C15-EEEAC127DFB8%7D"
       }
     ]
   },
@@ -5699,13 +5703,17 @@ window.FISH_PROFILES = {
       "体侧扁而细长，口上位，下颌向上翘起。",
       "腹鳍基部到肛门之间有明显的腹棱。"
     ],
-    "reproduction": "",
+    "reproduction": "春末夏初涨水时集群在近岸浅水区产卵；卵因种群而异，或具黏性附着水草，或半浮性随水漂流发育。",
     "behavior": "常在水体中上层追逐小鱼，是重要的淡水渔获与垂钓对象。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Culter alburnus",
         "url": "https://www.fishbase.se/summary/Culter-alburnus.html"
+      },
+      {
+        "label": "华中农业大学学报 · 翘嘴鲌繁殖研究",
+        "url": "https://xuewen.cnki.net/CJFD-HZNY201606018.html"
       }
     ]
   },
@@ -5733,13 +5741,17 @@ window.FISH_PROFILES = {
       "头部宽大，吻钝，口大而上翘。",
       "体色银灰，体较高，背部隆起。"
     ],
-    "reproduction": "",
+    "reproduction": "西南季风期游向河流上游浅滩产卵；卵先沉于水底，随后变得能漂浮，随水流带向下游。",
     "behavior": "成鱼在河流中繁殖，也能在湖泊与养殖水体中生长。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Labeo catla",
         "url": "https://www.fishbase.se/summary/Labeo-catla.html"
+      },
+      {
+        "label": "FAO · 卡特拉鲃",
+        "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_catla.htm"
       }
     ]
   },
@@ -5767,13 +5779,21 @@ window.FISH_PROFILES = {
       "口呈吸盘状，位于头部腹面，身体覆盖骨板。",
       "背鳍高耸，腹面带有网状或豹纹状的深色花纹。"
     ],
-    "reproduction": "",
+    "reproduction": "雄鱼在河岸挖掘洞穴作产卵巢，黏性卵产在洞中并由雄鱼守护。",
     "behavior": "能兼用空气呼吸，在低氧水体中也能存活，因此在引入地较难控制。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Pterygoplichthys pardalis",
         "url": "https://www.fishbase.se/summary/Pterygoplichthys-pardalis.html"
+      },
+      {
+        "label": "USGS · 豹纹翼甲鲶",
+        "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=768"
+      },
+      {
+        "label": "UF/IFAS · 甲鲶繁殖",
+        "url": "https://edis.ifas.ufl.edu/publication/FA054"
       }
     ]
   },
@@ -5784,13 +5804,17 @@ window.FISH_PROFILES = {
       "游泳时常腹部朝上。",
       "体小，有三对须，体色带有不规则的深浅斑纹。"
     ],
-    "reproduction": "",
+    "reproduction": "卵产于洞穴或底床凹坑等隐蔽处；野外繁殖资料很少，水族箱中繁殖亦罕见。",
     "behavior": "常倒游到水面取食，也会倒挂在水草或石块下方。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Synodontis nigriventris",
         "url": "https://www.fishbase.se/summary/Synodontis-nigriventris.html"
+      },
+      {
+        "label": "Seriously Fish · 倒立鲶",
+        "url": "https://www.seriouslyfish.com/species/synodontis-nigriventris/"
       }
     ]
   },
@@ -5818,13 +5842,17 @@ window.FISH_PROFILES = {
       "体高而侧扁，牙齿呈臼状，能压碎坚硬的种子。",
       "背鳍后方有一个小的脂鳍。"
     ],
-    "reproduction": "",
+    "reproduction": "洪水季节成群离开泛滥森林，洄游到河流中产卵，亲鱼不护卵。",
     "behavior": "通常单独活动，会随洪水进入泛滥森林觅食；是南美重要的养殖鱼类。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Colossoma macropomum",
         "url": "https://www.fishbase.se/summary/Colossoma-macropomum.html"
+      },
+      {
+        "label": "维基百科 · 大盖巨脂鲤",
+        "url": "https://en.wikipedia.org/wiki/Tambaqui"
       }
     ]
   },
@@ -5886,13 +5914,21 @@ window.FISH_PROFILES = {
       "鳃盖边缘有锯齿状的棘，能在陆地上辅助爬行。",
       "体色多为灰褐，尾柄基部常有一个暗斑。"
     ],
-    "reproduction": "",
+    "reproduction": "产浮性卵，卵自由漂浮于水面，有亲鱼在水表护卵的记载。",
     "behavior": "是专性空气呼吸鱼；水体干涸或恶化时可离水，经陆地迁往新水体。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Anabas testudineus",
         "url": "https://www.fishbase.se/summary/Anabas-testudineus.html"
+      },
+      {
+        "label": "FAO · 攀鲈",
+        "url": "https://www.fao.org/4/e7995e/e7995e10.htm"
+      },
+      {
+        "label": "FishBase · 攀鲈繁殖记录",
+        "url": "https://www.fishbase.se/Reproduction/FishReproSummary.php?ID=495"
       }
     ]
   },
@@ -5903,13 +5939,17 @@ window.FISH_PROFILES = {
       "体侧有七八条纵向的深色细条纹。",
       "背部橄榄至蓝绿色，腹部银白，有两个分开的背鳍。"
     ],
-    "reproduction": "",
+    "reproduction": "春季溯河洄游至淡水江河产卵；卵需流水冲托悬浮、随水漂流孵化，幼鱼在河口育肥后入海。",
     "behavior": "春季成鱼会进入河流产卵；部分种群被限制在内陆水体中。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Morone saxatilis",
         "url": "https://www.fishbase.se/summary/Morone-saxatilis.html"
+      },
+      {
+        "label": "USFWS · 条纹鲈",
+        "url": "https://www.fws.gov/species/striped-bass-morone-saxatilis"
       }
     ]
   },
@@ -5920,13 +5960,17 @@ window.FISH_PROFILES = {
       "体侧黄绿色，有六到八条宽阔的深色竖带。",
       "两个背鳍分开，腹鳍与臀鳍常带橙黄色。"
     ],
-    "reproduction": "",
+    "reproduction": "春季在浅水区产卵，卵裹于胶质长卵带中，缠绕悬挂在水草、沉木或砾石上发育。",
     "behavior": "春季常在近岸成群活动，也能耐受半咸水和盐湖。",
     "lookalike": "与欧亚的河鲈（Perca fluviatilis）同属且外形相似，但分布在北美。",
     "sources": [
       {
         "label": "FishBase · Perca flavescens",
         "url": "https://www.fishbase.se/summary/Perca-flavescens.html"
+      },
+      {
+        "label": "PMC · 黄鲈繁殖研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11486665/"
       }
     ]
   },
@@ -5971,13 +6015,17 @@ window.FISH_PROFILES = {
       "体呈圆筒形，头部扁平似蛇，体侧有深色的不规则斑块。",
       "背鳍和臀鳍很长，尾鳍圆形。"
     ],
-    "reproduction": "",
+    "reproduction": "在水草丛中筑巢产卵，卵浮性，亲鱼守护卵和幼鱼。",
     "behavior": "是专性空气呼吸鱼；在稻田中也有养殖记录。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Channa maculata",
         "url": "https://www.fishbase.se/summary/Channa-maculata.html"
+      },
+      {
+        "label": "美国联邦公报 · 鳢科",
+        "url": "https://www.federalregister.gov/documents/2002/10/04/02-25337/injurious-wildlife-species-snakeheads-family-channidae"
       }
     ]
   },
@@ -5988,7 +6036,7 @@ window.FISH_PROFILES = {
       "体色多呈暗红或棕红，成鱼体侧鳞片轮廓较淡。",
       "背鳍连续，前部有棘，尾鳍近截形。"
     ],
-    "reproduction": "",
+    "reproduction": "成鱼移栖外海礁区产卵；幼鱼栖息于红树林河口，长大后迁往外海。",
     "behavior": "耐盐范围宽，幼鱼在河口生长，成鱼常在礁区成群。",
     "lookalike": "",
     "sources": [
@@ -6005,13 +6053,21 @@ window.FISH_PROFILES = {
       "尾柄上方常有一个或多个黑色眼斑。",
       "体呈铜红至银色，背部较深，颏部没有须。"
     ],
-    "reproduction": "",
+    "reproduction": "秋季在近海潮流口附近产浮性卵，雄鱼以击鼓声求偶；仔鱼随水流进入河口海草区生长。",
     "behavior": "幼鱼多在河口，成鱼可到外海；在近岸浪区很常见，是垂钓与养殖对象。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Sciaenops ocellatus",
         "url": "https://www.fishbase.se/summary/Sciaenops-ocellatus.html"
+      },
+      {
+        "label": "FAO · 眼斑拟石首鱼",
+        "url": "https://www.fao.org/fishery/zh/culturedspecies/sciaenops_ocellatus_zh/zh"
+      },
+      {
+        "label": "德州公园野生动物局 · 红鼓鱼",
+        "url": "https://tpwd.texas.gov/huntwild/wild/species/reddrum/"
       }
     ]
   },
@@ -6022,13 +6078,17 @@ window.FISH_PROFILES = {
       "体呈圆盘形，高而侧扁，体侧布有大小不一的深色圆斑。",
       "背鳍、臀鳍和腹鳍的棘锋利，处理时需小心。"
     ],
-    "reproduction": "",
+    "reproduction": "暖季分批产浮性卵，卵含油球、在水层中漂浮发育。",
     "behavior": "常见于红树林和河口，幼鱼会随潮汐进入河流下游。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Scatophagus argus",
         "url": "https://www.fishbase.se/summary/Scatophagus-argus.html"
+      },
+      {
+        "label": "FishBase · 金钱鱼繁殖记录",
+        "url": "https://www.fishbase.se/Reproduction/FishReproSummary.php?ID=4698"
       }
     ]
   },
@@ -6039,13 +6099,17 @@ window.FISH_PROFILES = {
       "体侧有数条深色竖斑，背鳍位置靠后。",
       "口大而上位，眼大，利于观察水面上方。"
     ],
-    "reproduction": "",
+    "reproduction": "产大量浮性卵，卵在水层中漂浮发育，亲鱼不守护。",
     "behavior": "常成小群，会向水面上方的昆虫喷水，把猎物击落后取食。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Toxotes jaculatrix",
         "url": "https://www.fishbase.se/summary/Toxotes-jaculatrix.html"
+      },
+      {
+        "label": "Fishes of Australia · 射水鱼",
+        "url": "https://fishesofaustralia.net.au/home/species/682"
       }
     ]
   },
@@ -6073,13 +6137,17 @@ window.FISH_PROFILES = {
       "成鱼额部隆起，形成突出的前额。",
       "唇厚，头部有蜿蜒的深色条纹，体色蓝绿。"
     ],
-    "reproduction": "",
+    "reproduction": "先雌后雄，繁殖期在礁区集群、成对产浮性卵，卵随水流漂移发育。",
     "behavior": "成鱼多单独活动；受捕捞压力影响，已被列为濒危物种。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Cheilinus undulatus",
         "url": "https://www.fishbase.se/summary/Cheilinus-undulatus.html"
+      },
+      {
+        "label": "佛罗里达自然历史博物馆 · 波纹唇鱼",
+        "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/humphead-wrasse/"
       }
     ]
   },
@@ -6294,13 +6362,17 @@ window.FISH_PROFILES = {
       "体型粗壮，头大，成鱼褐色并带不规则暗斑。",
       "幼鱼为黄色与黑色相间的大块色斑。"
     ],
-    "reproduction": "",
+    "reproduction": "先雌后雄，繁殖期聚群产卵，卵散播于开放水体，亲鱼不守护。",
     "behavior": "是珊瑚礁中最大的硬骨鱼；幼鱼隐蔽在礁中，成鱼常见于洞穴、沉船和浅水。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Epinephelus lanceolatus",
         "url": "https://www.fishbase.se/summary/Epinephelus-lanceolatus.html"
+      },
+      {
+        "label": "FishBase · 鞍带石斑鱼繁殖记录",
+        "url": "https://www.fishbase.se/Reproduction/FishReproSummary.php?ID=6468"
       }
     ]
   },
@@ -6311,7 +6383,7 @@ window.FISH_PROFILES = {
       "体色多为红色至橙红，布满蓝色小斑点。",
       "鳃盖骨边缘有小棘。"
     ],
-    "reproduction": "",
+    "reproduction": "先雌后雄，新月前后在礁区聚群产卵，卵浮于水面下发育，亲鱼不守护。",
     "behavior": "单独活动，夜间躲在岩礁下；是重要的活鱼贸易鱼类。",
     "lookalike": "该属有多个相似物种，常被误认。",
     "sources": [
@@ -6362,13 +6434,17 @@ window.FISH_PROFILES = {
       "眼睛突出于头顶，彼此靠近。",
       "胸鳍基部强壮，像“臂”一样撑起身体在泥上跳跃。"
     ],
-    "reproduction": "",
+    "reproduction": "春夏季雄鱼在泥滩挖掘带产卵室的洞穴，雌鱼把黏性卵产在洞壁上，由雄鱼守护并往洞内运送空气供氧。",
     "behavior": "能长时间离水，在潮池与空气之间往返；保持皮肤湿润即可呼吸空气。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Periophthalmus modestus",
         "url": "https://www.fishbase.se/summary/Periophthalmus-modestus.html"
+      },
+      {
+        "label": "维基百科 · 弹涂鱼",
+        "url": "https://en.wikipedia.org/wiki/Mudskipper"
       }
     ]
   },
@@ -6379,13 +6455,17 @@ window.FISH_PROFILES = {
       "体呈纺锤形，背部深蓝，腹部银白。",
       "第二背鳍与臀鳍后方有一列小鳍，尾柄两侧有龙骨突。"
     ],
-    "reproduction": "",
+    "reproduction": "春夏季洄游至日本近海与东海等暖水区产卵，卵和仔鱼在水层中漂浮发育。",
     "behavior": "按体型成群，会长距离迁徙，夏季沿下加利福尼亚海岸向北移动。",
     "lookalike": "与大西洋蓝鳍金枪鱼（Thunnus thynnus）近缘，两者曾被视为同一物种。",
     "sources": [
       {
         "label": "FishBase · Thunnus orientalis",
         "url": "https://www.fishbase.se/summary/Thunnus-orientalis.html"
+      },
+      {
+        "label": "PLOS ONE · 太平洋蓝鳍金枪鱼产卵场研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9135278/"
       }
     ]
   },
@@ -6396,7 +6476,7 @@ window.FISH_PROFILES = {
       "体细长侧扁，体侧有许多垂直的灰色波纹。",
       "第二背鳍和臀鳍后方有小鳍，尾鳍深叉。"
     ],
-    "reproduction": "",
+    "reproduction": "在礁坡与礁缘外海集群产卵，一季内多次分批产卵；卵和仔鱼浮游于水层。",
     "behavior": "常单独或小群巡游，是印度—太平洋的重要经济鱼类。",
     "lookalike": "",
     "sources": [
@@ -6430,13 +6510,17 @@ window.FISH_PROFILES = {
       "眼睛高高突起，像潜望镜。",
       "胸鳍基部有肌肉柄，能支撑身体在泥面上移动。"
     ],
-    "reproduction": "",
+    "reproduction": "春末夏初雄鱼在滩涂洞穴内筑产卵室，黏性卵粘附在产卵室顶部和周壁，雄鱼留洞护卵。",
     "behavior": "是两栖的空气呼吸鱼，在潮池与空气之间往返。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Boleophthalmus pectinirostris",
         "url": "https://www.fishbase.se/summary/Boleophthalmus-pectinirostris.html"
+      },
+      {
+        "label": "水生生物学报 · 大弹涂鱼繁殖研究",
+        "url": "http://ssswxb.ihb.ac.cn/article/id/368859bf-e1e6-4a17-a2d4-3346271e8c1f"
       }
     ]
   },
@@ -6447,13 +6531,17 @@ window.FISH_PROFILES = {
       "胸鳍极长，可延伸到第二背鳍之后。",
       "体呈纺锤形，尾鳍后缘带白边。"
     ],
-    "reproduction": "",
+    "reproduction": "在热带、亚热带暖水区表层产浮性卵，受精和早期发育在水体中完成。",
     "behavior": "游泳速度快，会长距离迁徙；是罐头业的重要原料。",
     "lookalike": "与黄鳍金枪鱼等相比，本种胸鳍更长。",
     "sources": [
       {
         "label": "FishBase · Thunnus alalunga",
         "url": "https://www.fishbase.se/summary/Thunnus-alalunga.html"
+      },
+      {
+        "label": "NOAA · 长鳍金枪鱼",
+        "url": "https://www.fisheries.noaa.gov/species/pacific-albacore-tuna"
       }
     ]
   },
@@ -6549,7 +6637,7 @@ window.FISH_PROFILES = {
       "体呈流线型，银色，侧扁。",
       "眼被透明的脂眼睑覆盖，尾鳍深叉。"
     ],
-    "reproduction": "",
+    "reproduction": "夜间在近岸浅海沙底或珊瑚区产浮性卵；仔鱼漂游数周后进入河口等沿岸水域生长，成鱼只在纯海水中繁殖。",
     "behavior": "常成群活动；在东南亚和台湾是重要的养殖鱼类，称“虱目鱼”。",
     "lookalike": "",
     "sources": [
@@ -6566,13 +6654,17 @@ window.FISH_PROFILES = {
       "鳞片很细小，体侧有稀疏的小斑点。",
       "体呈长梭形，背部青褐，腹部偏银白。"
     ],
-    "reproduction": "",
+    "reproduction": "春末游向河流上游，在砂砾底质河段产沉性卵；性成熟较晚。",
     "behavior": "生长缓慢，终生生活在淡水中，不入海。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Brachymystax lenok",
         "url": "https://www.fishbase.se/summary/Brachymystax-lenok.html"
+      },
+      {
+        "label": "FAO · Brachymystax lenok",
+        "url": "https://www.fao.org/4/x2614e/x2614e11.htm"
       }
     ]
   },
@@ -6600,7 +6692,7 @@ window.FISH_PROFILES = {
       "繁殖期的雄鱼体侧出现紫红至绿色的婚姻色带。",
       "背部没有显著的黑色大斑点。"
     ],
-    "reproduction": "",
+    "reproduction": "从海洋洄游至淡水，雌鱼在河床砂砾中挖巢产卵并掩埋；亲鱼产卵后死亡。",
     "behavior": "幼鱼在河口成群，随后入海；成鱼回到河流产卵。",
     "lookalike": "",
     "sources": [
@@ -6617,13 +6709,17 @@ window.FISH_PROFILES = {
       "体侧有黑色与红色的斑点，常带浅色晕环。",
       "尾鳍近截形，几乎没有明显的叉。"
     ],
-    "reproduction": "",
+    "reproduction": "秋冬在河流砾石滩挖巢产卵，雌鱼以砂砾掩卵；入海型回淡水繁殖，部分个体可多次产卵。",
     "behavior": "在淡水生活1到5年后，部分个体入海；湖泊种群洄游到支流产卵。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Salmo trutta",
         "url": "https://www.fishbase.se/summary/Salmo-trutta.html"
+      },
+      {
+        "label": "Animal Diversity Web · Salmo trutta",
+        "url": "https://animaldiversity.org/accounts/Salmo_trutta/"
       }
     ]
   },
@@ -6634,13 +6730,17 @@ window.FISH_PROFILES = {
       "背部有三个背鳍，臀鳍有两个。",
       "下颌稍突出，颏须极小或缺失。"
     ],
-    "reproduction": "",
+    "reproduction": "冬末至春季集群在大陆架较深海域产浮性卵，卵与早期仔鱼在水层中漂浮发育，亲鱼不护幼。",
     "behavior": "成鱼多栖息近底，但会做昼夜垂直移动；是世界上渔获量最大的鱼种之一。",
     "lookalike": "",
     "sources": [
       {
         "label": "FishBase · Gadus chalcogrammus",
         "url": "https://www.fishbase.se/summary/Gadus-chalcogrammus.html"
+      },
+      {
+        "label": "阿拉斯加渔猎局 · 黄线狭鳕",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=walleyepollock.main"
       }
     ]
   },
@@ -12759,6 +12859,4295 @@ window.FISH_PROFILES = {
       {
         "label": "WoRMS 分类",
         "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019148"
+      }
+    ]
+  },
+  "sp_megachasma_pelagios": {
+    "range": "太平洋、大西洋和印度洋的暖水至温水海域，记录零散。",
+    "size": "最大全长约 5.5 米，常见个体 4 至 5 米。",
+    "recognition": [
+      "口裂极宽、横列于吻端，唇缘具发光器。",
+      "体呈灰褐至黑色，皮肤松软，头圆钝。"
+    ],
+    "reproduction": "卵胎生，子宫内幼体以未受精卵为食（食卵性）。",
+    "behavior": "行动缓慢，夜间随浮游生物上浮到较浅水层，白天回到深处。",
+    "lookalike": "与鲸鲨、姥鲨同为滤食鲨，但巨口鲨口在吻端且体色深、皮肤软。",
+    "sources": [
+      {
+        "label": "FishBase · Megachasma pelagios",
+        "url": "https://www.fishbase.se/summary/5909"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281542"
+      }
+    ]
+  },
+  "sp_mitsukurina_owstoni": {
+    "range": "日本、澳大利亚、南非、葡萄牙、墨西哥湾等深水海域，分布零散。",
+    "size": "最大全长约 3.8 米，常见 2 至 3 米。",
+    "recognition": [
+      "吻部延长呈扁平剑状。",
+      "颌骨可大幅前伸，牙齿细长如钉。"
+    ],
+    "reproduction": "卵胎生，具体繁殖细节了解甚少。",
+    "behavior": "深海底栖至中层活动，游泳能力弱，靠突颌捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Mitsukurina owstoni",
+        "url": "https://www.fishbase.se/summary/5910"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105842"
+      }
+    ]
+  },
+  "sp_lamna_ditropis": {
+    "range": "北太平洋两岸，从日本到加利福尼亚。",
+    "size": "最大全长约 3 米，常见 2 米左右。",
+    "recognition": [
+      "胸鳍基部腹面有明显的黑色斑块。",
+      "尾柄具双隆脊，尾鳍新月形。"
+    ],
+    "reproduction": "卵胎生，每胎 2 至 6 仔，食卵性。",
+    "behavior": "活跃的中上层捕食者，可维持体温高于水温。",
+    "lookalike": "与大白鲨相似，但鲑鲨胸鳍腋部有黑斑且体型较小。",
+    "sources": [
+      {
+        "label": "FishBase · Lamna ditropis",
+        "url": "https://www.fishbase.se/summary/755"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271421"
+      }
+    ]
+  },
+  "sp_carcharhinus_falciformis": {
+    "range": "全球热带和亚热带海域的大洋性分布。",
+    "size": "最大全长约 3.5 米，常见 2 至 2.5 米。",
+    "recognition": [
+      "第一背鳍起点在胸鳍自由后缘之后，鳍尖圆。",
+      "第二背鳍游离后缘很长，约为鳍高的两倍。"
+    ],
+    "reproduction": "胎生（胎盘型），每胎 2 至 14 仔。",
+    "behavior": "大洋性群游捕食者，常跟随金枪鱼群。",
+    "lookalike": "与黑边鳍真鲨等相似，需看背鳍位置与第二背鳍游离缘区分。",
+    "sources": [
+      {
+        "label": "FishBase · Carcharhinus falciformis",
+        "url": "https://www.fishbase.se/summary/868"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105789"
+      }
+    ]
+  },
+  "sp_sphyrna_zygaena": {
+    "range": "全球温带至热带海域，地中海也有记录。",
+    "size": "最大全长约 4 米，常见 2.5 至 3 米。",
+    "recognition": [
+      "头翼前缘呈平滑弧形，中央无前凹。",
+      "头翼侧缘圆钝，无中央缺刻。"
+    ],
+    "reproduction": "胎生（胎盘型），每胎 20 至 50 仔。",
+    "behavior": "常成小群活动，季节性向近岸移动。",
+    "lookalike": "与路氏双髻鲨相似，但后者头翼中央有明显凹刻。",
+    "sources": [
+      {
+        "label": "FishBase · Sphyrna zygaena",
+        "url": "https://www.fishbase.se/summary/917"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105819"
+      }
+    ]
+  },
+  "sp_alopias_superciliosus": {
+    "range": "全球热带至温带大洋海域。",
+    "size": "最大全长约 4.8 米，常见 3 至 4 米。",
+    "recognition": [
+      "眼特大，眼眶向上扩展到头顶。",
+      "头部背面有深沟，尾上叶极长。"
+    ],
+    "reproduction": "卵胎生，食卵性，每胎 2 至 4 仔。",
+    "behavior": "昼夜垂直迁移，用尾鳍鞭打猎食。",
+    "lookalike": "与长尾鲨（Alopias vulpinus）相似，但深海种眼更大、头背有沟。",
+    "sources": [
+      {
+        "label": "FishBase · Alopias superciliosus",
+        "url": "https://www.fishbase.se/summary/2534"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105835"
+      }
+    ]
+  },
+  "sp_pristis_pristis": {
+    "range": "历史上广布热带近岸，现残存于中美洲、南亚和澳大利亚北部等少数区域。",
+    "size": "最大全长可达 7 米，常见 2 至 3 米。",
+    "recognition": [
+      "吻锯扁平，两侧排列 14 至 24 对吻齿。",
+      "体背灰褐，尾鳍上叶明显。"
+    ],
+    "reproduction": "卵胎生，每胎 1 至 13 仔，幼体吻锯在出生时已具软鞘。",
+    "behavior": "底栖，幼鱼在河口和淡水育幼场成长。",
+    "lookalike": "与栉齿锯鳐等相似，需按吻齿数目和分布区分。",
+    "sources": [
+      {
+        "label": "FishBase · Pristis pristis",
+        "url": "https://www.fishbase.se/summary/8940"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105849"
+      }
+    ]
+  },
+  "sp_rhinobatos_rhinobatos": {
+    "range": "东大西洋从英国到安哥拉，包括地中海。",
+    "size": "最大全长约 1.8 米，常见 1 米左右。",
+    "recognition": [
+      "吻宽圆，体盘呈楔形（吉他形）。",
+      "背部灰褐具浅色斑点，尾粗壮似鲨。"
+    ],
+    "reproduction": "卵胎生，每胎 4 至 10 仔。",
+    "behavior": "底栖，常半埋于沙中，夜间觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Rhinobatos rhinobatos",
+        "url": "https://www.fishbase.se/summary/5016"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105898"
+      }
+    ]
+  },
+  "sp_himantura_uarnak": {
+    "range": "印度—西太平洋，从红海到澳大利亚北部。",
+    "size": "体盘宽可达 1.6 米，加尾全长可超 3 米。",
+    "recognition": [
+      "体盘背面有密集的褐色网纹或花斑。",
+      "尾细长，具尾刺。"
+    ],
+    "reproduction": "卵胎生（组织营养型），每胎 1 至 4 仔。",
+    "behavior": "底栖，常埋入沙中只露眼睛。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Himantura uarnak",
+        "url": "https://www.fishbase.se/summary/5507"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105854"
+      }
+    ]
+  },
+  "sp_pastinachus_sephen": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "体盘宽约 1 米，全长可达 2 米以上。",
+    "recognition": [
+      "尾腹面有显著的纵行皮褶。",
+      "体盘灰褐，尾具尾刺。"
+    ],
+    "reproduction": "卵胎生，每胎 1 至 4 仔。",
+    "behavior": "底栖，喜沙泥底质，常成群休息。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pastinachus sephen",
+        "url": "https://www.fishbase.se/summary/8203"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217419"
+      }
+    ]
+  },
+  "sp_muraena_helena": {
+    "range": "地中海及东大西洋从葡萄牙到塞内加尔。",
+    "size": "最大全长约 1.5 米，常见 60 至 90 厘米。",
+    "recognition": [
+      "体褐至黑褐，密布黄色大理石状斑纹。",
+      "无胸鳍，背臀鳍与尾鳍相连成皮褶。"
+    ],
+    "reproduction": "夏季产卵，幼体为柳叶状仔鱼。",
+    "behavior": "夜行性伏击捕食者，白天隐伏礁洞。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Muraena helena",
+        "url": "https://www.fishbase.se/summary/1729"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126303"
+      }
+    ]
+  },
+  "sp_rhinomuraena_quaesita": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 1.3 米。",
+    "recognition": [
+      "鼻孔延长成叶状或扇状突。",
+      "体色鲜艳（蓝或黄），背鳍黄色纵带。"
+    ],
+    "reproduction": "先雄后雌的性转变鱼类，雄鱼呈蓝色、雌鱼呈黄色。",
+    "behavior": "穴居，常只露头部在水流中捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Rhinomuraena quaesita",
+        "url": "https://www.fishbase.se/summary/8594"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217529"
+      }
+    ]
+  },
+  "sp_enchelycore_pardalis": {
+    "range": "印度—太平洋热带至亚热带礁区。",
+    "size": "最大全长约 1 米。",
+    "recognition": [
+      "上下颌弯曲，口不能全闭，犬齿外露。",
+      "体黄褐具深色豹斑，眼上有分支皮突。"
+    ],
+    "reproduction": "",
+    "behavior": "夜行性，隐伏礁缝捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Enchelycore pardalis",
+        "url": "https://www.fishbase.se/summary/7451"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217472"
+      }
+    ]
+  },
+  "sp_conger_myriaster": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 1 米，常见 50 至 70 厘米。",
+    "recognition": [
+      "侧线孔为一列明显的白色小点。",
+      "背鳍起点在胸鳍后方较远处。"
+    ],
+    "reproduction": "深海产卵，幼体为柳叶状仔鱼。",
+    "behavior": "夜行性底栖捕食者，白天藏身洞穴。",
+    "lookalike": "与康吉鳗属其他种相似，星点侧线是识别要点。",
+    "sources": [
+      {
+        "label": "FishBase · Conger myriaster",
+        "url": "https://www.fishbase.se/summary/302"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271745"
+      }
+    ]
+  },
+  "sp_gorgasia_preclara": {
+    "range": "印度—西太平洋，包括日本南部、印尼和菲律宾。",
+    "size": "全长约 30 至 40 厘米。",
+    "recognition": [
+      "体白底具橙褐至黑色横带或斑点。",
+      "成群将下半身埋于沙中，只露上半身。"
+    ],
+    "reproduction": "在沙中筑巢产卵，幼体浮游后沉降。",
+    "behavior": "群栖穴居，随水流摆动捕食浮游生物，受惊即缩回洞中。",
+    "lookalike": "与哈氏异康吉鳗（Heteroconger hassi）相似，但体斑不同。",
+    "sources": [
+      {
+        "label": "FishBase · Gorgasia preclara",
+        "url": "https://www.fishbase.se/summary/12704"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277881"
+      }
+    ]
+  },
+  "sp_myrichthys_colubrinus": {
+    "range": "印度—太平洋热带海域。",
+    "size": "最大全长约 1 米。",
+    "recognition": [
+      "体白至淡黄，具 25 至 35 条黑色宽横带。",
+      "无胸鳍，尾端尖硬。"
+    ],
+    "reproduction": "",
+    "behavior": "昼间在沙上或礁区活动，夜间埋沙。",
+    "lookalike": "与有毒海蛇相似，但花蛇鳗无鳞、有鳃孔且尾端尖硬。",
+    "sources": [
+      {
+        "label": "FishBase · Myrichthys colubrinus",
+        "url": "https://www.fishbase.se/summary/8053"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217579"
+      }
+    ]
+  },
+  "sp_muraenesox_cinereus": {
+    "range": "印度—西太平洋，中国沿海常见。",
+    "size": "最大全长约 2.2 米，常见 60 至 90 厘米。",
+    "recognition": [
+      "上颌骨外露，口裂深，犬齿发达。",
+      "体灰褐，腹部色淡，背臀鳍边缘黑色。"
+    ],
+    "reproduction": "夏季在近海产卵。",
+    "behavior": "夜行性底栖捕食者，白天隐伏泥洞。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Muraenesox cinereus",
+        "url": "https://www.fishbase.se/summary/298"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126296"
+      }
+    ]
+  },
+  "sp_anguilla_australis": {
+    "range": "澳大利亚东部、塔斯马尼亚、新西兰及西南太平洋岛屿。",
+    "size": "雌鱼最大约 1.1 米，雄鱼较小。",
+    "recognition": [
+      "背鳍起点明显在臀鳍起点之前较远处。",
+      "体色均匀橄榄褐，皮肤黏液多。"
+    ],
+    "reproduction": "降海洄游到珊瑚海深处产卵，幼体为柳叶状仔鱼。",
+    "behavior": "夜行性，淡水育肥，成熟后洄游入海繁殖。",
+    "lookalike": "与雷氏鳗鲡相似，但后者背鳍起点更靠前、体型更大。",
+    "sources": [
+      {
+        "label": "FishBase · Anguilla australis",
+        "url": "https://www.fishbase.se/summary/297"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293541"
+      }
+    ]
+  },
+  "sp_anguilla_reinhardtii": {
+    "range": "澳大利亚东部沿海流域和新几内亚南部。",
+    "size": "最大全长约 2 米，是体型最大的鳗鲡之一。",
+    "recognition": [
+      "背鳍起点远在臀鳍起点之前。",
+      "体侧常具深色大理石状或虫状斑纹。"
+    ],
+    "reproduction": "降海洄游到珊瑚海产卵。",
+    "behavior": "夜行性顶级淡水捕食者，可短暂离水移动。",
+    "lookalike": "与澳洲鳗鲡相似，但背鳍起点更靠前、斑纹更明显。",
+    "sources": [
+      {
+        "label": "FishBase · Anguilla reinhardtii",
+        "url": "https://www.fishbase.se/summary/7512"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271711"
+      }
+    ]
+  },
+  "sp_elops_saurus": {
+    "range": "西大西洋热带至亚热带，从美国到巴西。",
+    "size": "最大全长约 1 米，常见 50 至 70 厘米。",
+    "recognition": [
+      "体银白细长，下颌突出。",
+      "尾鳍深叉，游速快善跳跃。"
+    ],
+    "reproduction": "在海中产卵，幼体为柳叶状仔鱼，变态后进入河口。",
+    "behavior": "群游于表层，捕食小鱼，常跃出水面。",
+    "lookalike": "与大海鲢（Megalops）相似，但海鲢体型较小、口裂和鳞列不同。",
+    "sources": [
+      {
+        "label": "FishBase · Elops saurus",
+        "url": "https://www.fishbase.se/summary/175"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157875"
+      }
+    ]
+  },
+  "sp_albula_vulpes": {
+    "range": "全球热带近岸，包括大西洋和太平洋。",
+    "size": "最大全长约 1 米，常见 40 至 70 厘米。",
+    "recognition": [
+      "体银白，吻圆锥形略尖。",
+      "尾鳍深叉，背鳍最后一鳍条延长成丝。"
+    ],
+    "reproduction": "在海中产卵，幼体为特殊的柳叶状仔鱼（leptocephalus）。",
+    "behavior": "在浅滩成群觅食，受惊迅速逃窜。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Albula vulpes",
+        "url": "https://www.fishbase.se/summary/228"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212256"
+      }
+    ]
+  },
+  "sp_tenualosa_ilisha": {
+    "range": "波斯湾到孟加拉湾的印度洋北部及溯河河流。",
+    "size": "最大全长约 60 厘米，常见 30 至 40 厘米。",
+    "recognition": [
+      "体银白侧扁，腹缘棱鳞明显。",
+      "上颌中央有明显缺刻。"
+    ],
+    "reproduction": "溯河洄游产卵，雨季为繁殖高峰。",
+    "behavior": "群游滤食，繁殖期大规模上溯。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Tenualosa ilisha",
+        "url": "https://www.fishbase.se/summary/1596"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278568"
+      }
+    ]
+  },
+  "sp_clupea_pallasii": {
+    "range": "北太平洋，从日本、黄海到白令海和加利福尼亚。",
+    "size": "最大全长约 45 厘米，常见 25 至 35 厘米。",
+    "recognition": [
+      "体银白，背部青绿，腹缘棱鳞不明显。",
+      "口小，下颌略突出。"
+    ],
+    "reproduction": "在近岸海藻或沙砾上产黏性卵。",
+    "behavior": "大群洄游，是海洋食物网的关键饵料鱼。",
+    "lookalike": "与大西洋鲱（Clupea harengus）极相似，分布区不同。",
+    "sources": [
+      {
+        "label": "FishBase · Clupea pallasii",
+        "url": "https://www.fishbase.se/summary/1520"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151159"
+      }
+    ]
+  },
+  "sp_sardinops_sagax": {
+    "range": "秘鲁、智利沿海及西南大西洋。",
+    "size": "最大全长约 30 厘米，常见 20 至 25 厘米。",
+    "recognition": [
+      "体侧常有一列黑色小斑点。",
+      "鳃盖骨有放射状条纹。"
+    ],
+    "reproduction": "在近岸表层产浮性卵。",
+    "behavior": "大群洄游，支撑重要渔业和上升流食物网。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Sardinops sagax",
+        "url": "https://www.fishbase.se/summary/1477"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217452"
+      }
+    ]
+  },
+  "sp_sprattus_sprattus": {
+    "range": "东北大西洋、北海、波罗的海和地中海。",
+    "size": "最大全长约 16 厘米，常见 10 至 12 厘米。",
+    "recognition": [
+      "体型小，腹缘棱鳞尖锐明显。",
+      "背鳍起点在腹鳍起点之前。"
+    ],
+    "reproduction": "在近岸产浮性卵。",
+    "behavior": "大群活动，是鳕鱼和海鸟的重要饵料。",
+    "lookalike": "与幼鲱相似，但黍鲱腹棱更尖锐、体型更小。",
+    "sources": [
+      {
+        "label": "FishBase · Sprattus sprattus",
+        "url": "https://www.fishbase.se/summary/1357"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126425"
+      }
+    ]
+  },
+  "sp_alosa_alosa": {
+    "range": "欧洲大西洋沿岸，从挪威到摩洛哥，溯河产卵。",
+    "size": "最大全长约 60 厘米，常见 30 至 40 厘米。",
+    "recognition": [
+      "体侧有一列（常为首个明显）暗色斑点。",
+      "上颌中央缺刻深，体较高。"
+    ],
+    "reproduction": "溯河洄游到河流中下游产卵。",
+    "behavior": "繁殖期成群上溯，平时在海中群游。",
+    "lookalike": "与 Twaite shad（Alosa fallax）相似，后者体侧斑点更多、鳃耙更少。",
+    "sources": [
+      {
+        "label": "FishBase · Alosa alosa",
+        "url": "https://www.fishbase.se/summary/101"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126413"
+      }
+    ]
+  },
+  "sp_engraulis_ringens": {
+    "range": "秘鲁和智利沿海的洪堡寒流区。",
+    "size": "最大全长约 20 厘米，常见 12 至 15 厘米。",
+    "recognition": [
+      "吻圆钝并突出于口前。",
+      "体银白细长，上颌后延超过眼后缘。"
+    ],
+    "reproduction": "全年可产卵，高峰在冬春。",
+    "behavior": "大群集中于上升流冷水区，是食物网关键种。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Engraulis ringens",
+        "url": "https://www.fishbase.se/summary/4"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272287"
+      }
+    ]
+  },
+  "sp_setipinna_taty": {
+    "range": "印度—西太平洋，中国沿海常见。",
+    "size": "最大全长约 25 厘米，常见 15 厘米左右。",
+    "recognition": [
+      "第一胸鳍鳍条延长成丝状。",
+      "体银白侧扁，口裂大。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "近岸和河口群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Setipinna taty",
+        "url": "https://www.fishbase.se/summary/611"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282768"
+      }
+    ]
+  },
+  "sp_chirocentrus_dorab": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 1 米，常见 50 至 70 厘米。",
+    "recognition": [
+      "体银白延长如宝刀，背鳍后位。",
+      "下颌突出，具发达犬齿。"
+    ],
+    "reproduction": "",
+    "behavior": "表层快速游动的捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Chirocentrus dorab",
+        "url": "https://www.fishbase.se/summary/6358"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212257"
+      }
+    ]
+  },
+  "sp_osteoglossum_ferreirai": {
+    "range": "南美内格罗河和布兰科河流域。",
+    "size": "最大全长约 1.2 米。",
+    "recognition": [
+      "幼鱼体黑具醒目的白或黄色纵带。",
+      "口裂大而上位，下颌具一对须。"
+    ],
+    "reproduction": "口孵繁殖，雄鱼含卵孵化。",
+    "behavior": "表层伏击捕食者，善跳跃捕食水面猎物。",
+    "lookalike": "与银龙鱼（Osteoglossum bicirrhosum）相似，幼体体色差异明显。",
+    "sources": [
+      {
+        "label": "FishBase · Osteoglossum ferreirai",
+        "url": "https://www.fishbase.se/summary/8117"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1007536"
+      }
+    ]
+  },
+  "sp_scleropages_jardinii": {
+    "range": "澳大利亚北部昆士兰、北领地及新几内亚南部。",
+    "size": "最大全长约 90 厘米。",
+    "recognition": [
+      "鳞片边缘具橙红或粉红色月牙状斑。",
+      "体高而侧扁，口大上位。"
+    ],
+    "reproduction": "口孵繁殖，雌鱼含卵，雄鱼护幼。",
+    "behavior": "表层捕食者，领地性较强。",
+    "lookalike": "与亚洲龙鱼（Scleropages formosus）相似，但澳洲种鳞斑更细碎。",
+    "sources": [
+      {
+        "label": "FishBase · Scleropages jardinii",
+        "url": "https://www.fishbase.se/summary/7536"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991306"
+      }
+    ]
+  },
+  "sp_heterotis_niloticus": {
+    "range": "非洲尼罗河、乍得湖、尼日尔河和塞内加尔河流域。",
+    "size": "最大全长约 1 米。",
+    "recognition": [
+      "体呈圆筒形，尾鳍圆。",
+      "背鳍和臀鳍位置靠后，体色灰褐。"
+    ],
+    "reproduction": "在沼泽筑巢产卵，亲鱼护幼。",
+    "behavior": "耐低氧，可在缺氧水体生存。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Heterotis niloticus",
+        "url": "https://www.fishbase.se/summary/2388"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=581703"
+      }
+    ]
+  },
+  "sp_notopterus_notopterus": {
+    "range": "南亚和东南亚，从印度到印尼。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "背鳍极小呈羽毛状。",
+      "臀鳍很长，与尾鳍连成一体，体似刀形。"
+    ],
+    "reproduction": "在雨季产卵于浅水草丛。",
+    "behavior": "夜行性，靠波状臀鳍游动，可前后移动。",
+    "lookalike": "与驼背鱼（Chitala）相似，弓背鱼背部更拱、体斑较少。",
+    "sources": [
+      {
+        "label": "FishBase · Notopterus notopterus",
+        "url": "https://www.fishbase.se/summary/7990"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281795"
+      }
+    ]
+  },
+  "sp_chitala_chitala": {
+    "range": "印度、巴基斯坦、孟加拉和尼泊尔的河流。",
+    "size": "最大全长约 1 米。",
+    "recognition": [
+      "体侧后部有一列镶白边的黑色眼斑。",
+      "背部明显隆起，臀鳍极长。"
+    ],
+    "reproduction": "在浅水筑巢产卵，亲鱼护卵。",
+    "behavior": "夜行性底栖至中层捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Chitala chitala",
+        "url": "https://www.fishbase.se/summary/2078"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026796"
+      }
+    ]
+  },
+  "sp_gymnarchus_niloticus": {
+    "range": "非洲撒哈拉以南的淡水流域。",
+    "size": "最大全长约 1.6 米。",
+    "recognition": [
+      "只有背鳍，无臀鳍、腹鳍和尾鳍。",
+      "体长似鳗，靠背鳍波动前后游动。"
+    ],
+    "reproduction": "在沼泽筑泡巢产卵，亲鱼护幼。",
+    "behavior": "夜行性，靠自身电场在浑水中导航捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Gymnarchus niloticus",
+        "url": "https://www.fishbase.se/summary/4519"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022677"
+      }
+    ]
+  },
+  "sp_mormyrus_rume": {
+    "range": "西非和中非的河流，如尼日尔河和刚果河。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "吻部延长并向下弯曲成管状。",
+      "体深褐，背鳍和臀鳍后位相对。"
+    ],
+    "reproduction": "在雨季产卵。",
+    "behavior": "夜行性底栖，靠弱电脉冲感知环境。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Mormyrus rume",
+        "url": "https://www.fishbase.se/summary/2397"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018696"
+      }
+    ]
+  },
+  "sp_hiodon_alosoides": {
+    "range": "北美密西西比河流域和加拿大中部河流。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "虹膜金黄色，眼大。",
+      "体银白侧扁，背鳍后位。"
+    ],
+    "reproduction": "在春季浅水产卵。",
+    "behavior": "喜浑水，靠视觉和侧线捕食水面昆虫。",
+    "lookalike": "与月眼鱼（Hiodon tergisus）相似，后者眼较小、喜清水。",
+    "sources": [
+      {
+        "label": "FishBase · Hiodon alosoides",
+        "url": "https://www.fishbase.se/summary/2666"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=567532"
+      }
+    ]
+  },
+  "sp_eigenmannia_virescens": {
+    "range": "南美亚马逊河、奥里诺科河和圭亚那河流。",
+    "size": "最大全长约 45 厘米。",
+    "recognition": [
+      "体半透明可见脊椎。",
+      "臀鳍极长沿腹缘延伸，无背鳍和腹鳍。"
+    ],
+    "reproduction": "在雨季产卵于水草间。",
+    "behavior": "夜行性，靠电场定位，常头下尾上倾斜游动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Eigenmannia virescens",
+        "url": "https://www.fishbase.se/summary/12221"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021874"
+      }
+    ]
+  },
+  "sp_apteronotus_albifrons": {
+    "range": "南美亚马逊河和圭亚那沿岸河流。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "体深黑，尾柄有两条白色环带。",
+      "无背鳍和腹鳍，臀鳍极长如裙边。"
+    ],
+    "reproduction": "在隐蔽处产卵。",
+    "behavior": "夜行性，靠弱电定位，可前后自如游动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Apteronotus albifrons",
+        "url": "https://www.fishbase.se/summary/12220"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022974"
+      }
+    ]
+  },
+  "sp_gymnotus_carapo": {
+    "range": "中南美洲广泛分布的淡水水域。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体具不规则深色横带或虫状斑。",
+      "无背鳍，臀鳍长，体似鳗。"
+    ],
+    "reproduction": "在浅水筑巢产卵，雄鱼护幼。",
+    "behavior": "夜行性底栖，靠电定位捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Gymnotus carapo",
+        "url": "https://www.fishbase.se/summary/10915"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020602"
+      }
+    ]
+  },
+  "sp_pangasianodon_gigas": {
+    "range": "湄公河流域，从泰国、老挝到柬埔寨。",
+    "size": "最大记录全长约 2.7 米、重约 293 千克。",
+    "recognition": [
+      "体型巨大，成体无须。",
+      "眼位置低，口宽，体灰白。"
+    ],
+    "reproduction": "洄游到上游产卵，繁殖习性仍不完全清楚。",
+    "behavior": "长距离洄游，成体滤食性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pangasianodon gigas",
+        "url": "https://www.fishbase.se/summary/6192"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014277"
+      }
+    ]
+  },
+  "sp_pangasius_pangasius": {
+    "range": "印度、孟加拉、缅甸到湄公河的河流和河口。",
+    "size": "最大全长约 1.5 米。",
+    "recognition": [
+      "尾鳍明显黄色。",
+      "体灰褐粗壮，须两对。"
+    ],
+    "reproduction": "在雨季洄游产卵。",
+    "behavior": "底栖至中层，洄游性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pangasius pangasius",
+        "url": "https://www.fishbase.se/summary/292"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281982"
+      }
+    ]
+  },
+  "sp_leiocassis_longirostris": {
+    "range": "中国东部各大水系，以长江最常见。",
+    "size": "最大全长约 1 米，常见 30 至 50 厘米。",
+    "recognition": [
+      "吻圆锥形明显前突。",
+      "体色粉红至灰白，尾鳍深叉。"
+    ],
+    "reproduction": "在春季流水浅滩产卵。",
+    "behavior": "底栖，喜石底和缓流，夜间觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Tachysurus dumerili",
+        "url": "https://www.fishbase.se/summary/50980"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1420786"
+      }
+    ]
+  },
+  "sp_hemibagrus_wyckioides": {
+    "range": "湄公河和湄南河流域。",
+    "size": "最大全长约 1.3 米。",
+    "recognition": [
+      "尾鳍鲜红色，体灰黑。",
+      "头宽扁，口大，须长。"
+    ],
+    "reproduction": "在雨季产卵。",
+    "behavior": "底栖伏击捕食者，生长快。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Hemibagrus wyckioides",
+        "url": "https://www.fishbase.se/summary/26973"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014275"
+      }
+    ]
+  },
+  "sp_clarias_batrachus": {
+    "range": "南亚和东南亚，已被引入多地。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "背鳍和臀鳍极长，不与尾鳍相连。",
+      "头扁，须四对，体裸露无鳞。"
+    ],
+    "reproduction": "在雨季浅水筑巢产卵，亲鱼护幼。",
+    "behavior": "耐低氧，可离水移动，夜行性。",
+    "lookalike": "与革胡子鲇（Clarias gariepinus）相似，胡鲇体型较小、分布偏亚洲。",
+    "sources": [
+      {
+        "label": "FishBase · Clarias batrachus",
+        "url": "https://www.fishbase.se/summary/3054"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280201"
+      }
+    ]
+  },
+  "sp_heteropneustes_fossilis": {
+    "range": "印度、巴基斯坦、孟加拉、尼泊尔和斯里兰卡。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "体细长，须四对且很长。",
+      "胸鳍棘强，具毒腺。"
+    ],
+    "reproduction": "在雨季产卵于浅水。",
+    "behavior": "耐低氧，靠空气囊呼吸，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Heteropneustes fossilis",
+        "url": "https://www.fishbase.se/summary/4885"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281072"
+      }
+    ]
+  },
+  "sp_malapterurus_electricus": {
+    "range": "非洲尼罗河、刚果河、尼日尔河和赞比西河等流域。",
+    "size": "最大全长约 1.2 米，常见 40 至 60 厘米。",
+    "recognition": [
+      "体圆胖呈筒形，皮肤光滑无鳞。",
+      "体灰褐具暗斑，脂鳍小。"
+    ],
+    "reproduction": "在洞穴或浅水产卵。",
+    "behavior": "夜行性，靠放电捕猎和自卫。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Malapterurus electricus",
+        "url": "https://www.fishbase.se/summary/2087"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023004"
+      }
+    ]
+  },
+  "sp_synodontis_multipunctatus": {
+    "range": "非洲坦噶尼喀湖特有种。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体银灰具多数黑色圆斑。",
+      "须三对，脂鳍具棘。"
+    ],
+    "reproduction": "将卵产在口孵慈鲷产卵处，由慈鲷含卵代孵。",
+    "behavior": "底栖，常倒立游动，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Synodontis multipunctatus",
+        "url": "https://www.fishbase.se/summary/9596"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019139"
+      }
+    ]
+  },
+  "sp_platydoras_armatulus": {
+    "range": "南美亚马逊河、奥里诺科河和圭亚那河流。",
+    "size": "最大全长约 24 厘米。",
+    "recognition": [
+      "体深褐，体侧有一条乳白至橙色纵带。",
+      "体被坚硬骨板，胸鳍棘强。"
+    ],
+    "reproduction": "在浅水产卵。",
+    "behavior": "夜行性底栖，受惊会发出咕咕声。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Platydoras armatulus",
+        "url": "https://www.fishbase.se/summary/47627"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022364"
+      }
+    ]
+  },
+  "sp_pseudoplatystoma_fasciatum": {
+    "range": "南美亚马逊河和奥里诺科河流域。",
+    "size": "最大全长约 1.6 米。",
+    "recognition": [
+      "头极扁长，口宽。",
+      "体银灰具黑色横带或纵纹。"
+    ],
+    "reproduction": "在雨季洄游产卵。",
+    "behavior": "底栖伏击捕食者，洄游性。",
+    "lookalike": "与斑点鸭嘴鲇相似，后者体斑为圆点而非横带。",
+    "sources": [
+      {
+        "label": "FishBase · Pseudoplatystoma fasciatum",
+        "url": "https://www.fishbase.se/summary/6410"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=874261"
+      }
+    ]
+  },
+  "sp_pseudoplatystoma_corruscans": {
+    "range": "南美巴拉那河、巴拉圭河和乌拉圭河流域。",
+    "size": "最大全长约 1.8 米。",
+    "recognition": [
+      "体银灰具密集黑色圆斑。",
+      "头扁长如鸭嘴。"
+    ],
+    "reproduction": "在雨季洄游产卵。",
+    "behavior": "底栖捕食者，洄游性。",
+    "lookalike": "与条纹鸭嘴鲇相似，体斑为圆点。",
+    "sources": [
+      {
+        "label": "FishBase · Pseudoplatystoma corruscans",
+        "url": "https://www.fishbase.se/summary/8674"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026889"
+      }
+    ]
+  },
+  "sp_hypostomus_plecostomus": {
+    "range": "原产南美，现广布于引入地。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "口下位呈吸盘状。",
+      "体被粗糙骨板，背鳍高大。"
+    ],
+    "reproduction": "在河岸洞穴产卵，雄鱼护卵。",
+    "behavior": "底栖吸附刮食，夜行性。",
+    "lookalike": "与翼甲鲇属（Pterygoplichthys）相似，下口鲇背鳍鳍条较少。",
+    "sources": [
+      {
+        "label": "FishBase · Hypostomus plecostomus",
+        "url": "https://www.fishbase.se/summary/3057"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=862544"
+      }
+    ]
+  },
+  "sp_otocinclus_vittatus": {
+    "range": "南美亚马逊河和拉普拉塔河流域。",
+    "size": "最大全长约 5 厘米。",
+    "recognition": [
+      "体小，体侧有一条深色纵带。",
+      "口下位吸盘状。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "群游刮食藻类，性情温和。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Otocinclus vittatus",
+        "url": "https://www.fishbase.se/summary/50462"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018560"
+      }
+    ]
+  },
+  "sp_corydoras_panda": {
+    "range": "秘鲁亚马逊河上游支流。",
+    "size": "最大全长约 5 厘米。",
+    "recognition": [
+      "眼部有黑色眼罩状斑。",
+      "背鳍和尾柄各具一黑斑，体白。"
+    ],
+    "reproduction": "在水草或玻璃上产卵，雌鱼用腹鳍携卵。",
+    "behavior": "底栖群游，用须探掘底沙觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Corydoras panda",
+        "url": "https://www.fishbase.se/summary/12188"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013132"
+      }
+    ]
+  },
+  "sp_corydoras_sterbai": {
+    "range": "南美瓜波雷河和马莫雷河流域。",
+    "size": "最大全长约 7 厘米。",
+    "recognition": [
+      "头部密布白色小斑点。",
+      "胸鳍和背鳍橙红色。"
+    ],
+    "reproduction": "产卵于水草或硬物表面。",
+    "behavior": "底栖群游，耐较高水温。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Corydoras sterbai",
+        "url": "https://www.fishbase.se/summary/46235"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1007681"
+      }
+    ]
+  },
+  "sp_farlowella_acus": {
+    "range": "委内瑞拉和圭亚那的河流。",
+    "size": "最大全长约 20 厘米。",
+    "recognition": [
+      "体细长如枯枝，吻管状延长。",
+      "体褐具斑驳纹，拟态树枝。"
+    ],
+    "reproduction": "在硬物表面产卵，雄鱼护卵。",
+    "behavior": "底栖静止拟态，夜行性刮食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Farlowella acus",
+        "url": "https://www.fishbase.se/summary/11280"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021664"
+      }
+    ]
+  },
+  "sp_vandellia_cirrhosa": {
+    "range": "南美亚马逊河流域。",
+    "size": "最大全长约 5 厘米（吸血后膨胀）。",
+    "recognition": [
+      "体细长半透明如牙签。",
+      "鳃盖具可竖立的倒棘。"
+    ],
+    "reproduction": "",
+    "behavior": "寄生性，靠嗅觉定位宿主鳃部水流。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Vandellia cirrhosa",
+        "url": "https://www.fishbase.se/summary/8811"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019237"
+      }
+    ]
+  },
+  "sp_chaca_chaca": {
+    "range": "印度、缅甸到东南亚的淡水。",
+    "size": "最大全长约 20 厘米。",
+    "recognition": [
+      "头宽扁，口大上位。",
+      "体褐斑驳如枯叶，皮肤粗糙。"
+    ],
+    "reproduction": "",
+    "behavior": "底栖伏击，静止拟态落叶。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Chaca chaca",
+        "url": "https://www.fishbase.se/summary/10258"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026888"
+      }
+    ]
+  },
+  "sp_bunocephalus_coracoideus": {
+    "range": "南美亚马逊河和奥里诺科河流域。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体前部宽扁、后部细长如琴形。",
+      "体褐斑驳，皮肤粗糙多突。"
+    ],
+    "reproduction": "在沙中产卵。",
+    "behavior": "底栖埋沙拟态，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Bunocephalus coracoideus",
+        "url": "https://www.fishbase.se/summary/12152"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014682"
+      }
+    ]
+  },
+  "sp_pylodictis_olivaris": {
+    "range": "北美密西西比河流域和墨西哥湾沿岸河流。",
+    "size": "最大全长约 1.5 米，重可达 50 千克以上。",
+    "recognition": [
+      "头扁平，下颌明显突出于上颌。",
+      "尾鳍方形或微凹，体黄褐斑驳。"
+    ],
+    "reproduction": "在倒木或洞穴产卵，雄鱼护卵护幼。",
+    "behavior": "底栖伏击，喜遮蔽物，夜行性。",
+    "lookalike": "与蓝鲇、斑点叉尾鮰相似，但扁头鲇下颌突出、尾方。",
+    "sources": [
+      {
+        "label": "FishBase · Pylodictis olivaris",
+        "url": "https://www.fishbase.se/summary/3051"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=594798"
+      }
+    ]
+  },
+  "sp_serrasalmus_rhombeus": {
+    "range": "南美亚马逊河、奥里诺科河和圭亚那河流。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "成体体色深灰至近黑。",
+      "体高侧扁，下颌突出具单列三角齿。"
+    ],
+    "reproduction": "在浅水产卵，亲鱼有护巢行为。",
+    "behavior": "独居或小群伏击捕食，咬合力强。",
+    "lookalike": "与红腹锯脂鲤（Pygocentrus nattereri）相似，黑食人鱼体色更深、更独居。",
+    "sources": [
+      {
+        "label": "FishBase · Serrasalmus rhombeus",
+        "url": "https://www.fishbase.se/summary/11970"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013571"
+      }
+    ]
+  },
+  "sp_piaractus_mesopotamicus": {
+    "range": "南美巴拉那河、巴拉圭河和乌拉圭河流域。",
+    "size": "最大全长约 80 厘米，重可达 20 千克。",
+    "recognition": [
+      "体高而侧扁，似海鲳。",
+      "齿扁平似臼齿，适于压碎果实。"
+    ],
+    "reproduction": "在雨季洄游到上游产卵。",
+    "behavior": "中下层杂食，洄游性。",
+    "lookalike": "与大盖肥脂鲤（Piaractus brachypomus）相似，后者幼体更红、分布偏亚马逊。",
+    "sources": [
+      {
+        "label": "FishBase · Piaractus mesopotamicus",
+        "url": "https://www.fishbase.se/summary/55383"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019322"
+      }
+    ]
+  },
+  "sp_metynnis_argenteus": {
+    "range": "南美亚马逊河和圭亚那河流。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体近圆盘形，银白色。",
+      "口小，体高约为体长一半以上。"
+    ],
+    "reproduction": "在浅水草丛产卵。",
+    "behavior": "群游于中层，性情温和。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Metynnis argenteus",
+        "url": "https://www.fishbase.se/summary/25518"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016606"
+      }
+    ]
+  },
+  "sp_salminus_brasiliensis": {
+    "range": "南美巴拉那河、巴拉圭河和乌拉圭河流域。",
+    "size": "最大全长约 1.2 米，重可达 30 千克。",
+    "recognition": [
+      "体金黄至橙黄，鳍橙红。",
+      "头大，口大具锐利犬齿。"
+    ],
+    "reproduction": "在雨季洄游产卵。",
+    "behavior": "急流中的活跃捕食者，善跳跃。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Salminus brasiliensis",
+        "url": "https://www.fishbase.se/summary/56329"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016624"
+      }
+    ]
+  },
+  "sp_hydrolycus_scomberoides": {
+    "range": "南美亚马逊河和奥里诺科河流域。",
+    "size": "最大全长约 1.1 米。",
+    "recognition": [
+      "下颌两根犬齿极长，突出口外。",
+      "体银灰延长，尾鳍深叉。"
+    ],
+    "reproduction": "在急流产卵。",
+    "behavior": "急流捕食者，靠长牙刺穿猎物。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Hydrolycus scomberoides",
+        "url": "https://www.fishbase.se/summary/6419"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020901"
+      }
+    ]
+  },
+  "sp_hoplias_malabaricus": {
+    "range": "中美洲到南美阿根廷的广泛淡水水域。",
+    "size": "最大全长约 65 厘米。",
+    "recognition": [
+      "体圆长，头似鳢，口大具犬齿。",
+      "体褐具暗色斑纹。"
+    ],
+    "reproduction": "在浅水产卵，亲鱼护幼。",
+    "behavior": "伏击型捕食者，耐低氧，夜行性。",
+    "lookalike": "与鳢科鱼相似，但虎脂鲤属脂鲤目，具脂鳍痕迹和不同齿系。",
+    "sources": [
+      {
+        "label": "FishBase · Hoplias malabaricus",
+        "url": "https://www.fishbase.se/summary/4757"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=874263"
+      }
+    ]
+  },
+  "sp_gasteropelecus_sternicla": {
+    "range": "南美亚马逊河下游和圭亚那河流。",
+    "size": "最大全长约 6 厘米。",
+    "recognition": [
+      "体极侧扁，腹缘突出如斧刃。",
+      "胸鳍长而有力，口上位。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "表层群游，善跳跃滑翔。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Gasteropelecus sternicla",
+        "url": "https://www.fishbase.se/summary/10725"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023060"
+      }
+    ]
+  },
+  "sp_hyphessobrycon_amandae": {
+    "range": "巴西阿拉瓜亚河流域。",
+    "size": "最大全长约 2 厘米。",
+    "recognition": [
+      "体小，通体半透明橙红色。",
+      "尾柄和鳍橙红。"
+    ],
+    "reproduction": "在水草间产卵。",
+    "behavior": "群游于中层，喜弱酸软水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Hyphessobrycon amandae",
+        "url": "https://www.fishbase.se/summary/12376"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383837"
+      }
+    ]
+  },
+  "sp_paracheirodon_simulans": {
+    "range": "内格罗河和奥里诺科河上游黑水流域。",
+    "size": "最大全长约 2.5 厘米。",
+    "recognition": [
+      "体侧蓝绿色纵带偏绿。",
+      "腹部红色区域较红绿灯浅而短。"
+    ],
+    "reproduction": "在弱酸黑水产卵。",
+    "behavior": "群游于中上层，喜极软酸水。",
+    "lookalike": "与红绿灯（Paracheirodon innesi）相似，绿莲灯蓝带偏绿、红区较浅。",
+    "sources": [
+      {
+        "label": "FishBase · Paracheirodon simulans",
+        "url": "https://www.fishbase.se/summary/12394"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013641"
+      }
+    ]
+  },
+  "sp_hemigrammus_rhodostomus": {
+    "range": "巴西亚马逊河下游。",
+    "size": "最大全长约 5 厘米。",
+    "recognition": [
+      "头及鳃盖鲜红色。",
+      "尾鳍具黑白相间的横斑。"
+    ],
+    "reproduction": "在弱酸软水产卵。",
+    "behavior": "群游紧密，对水质变化敏感。",
+    "lookalike": "与 Petitella georgiae（假红鼻）相似，后者黑带延伸不到体侧。",
+    "sources": [
+      {
+        "label": "FishBase · Petitella rhodostoma",
+        "url": "https://www.fishbase.se/summary/12370"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1605393"
+      }
+    ]
+  },
+  "sp_thayeria_boehlkei": {
+    "range": "南美亚马逊河和托坎廷斯河流域。",
+    "size": "最大全长约 6 厘米。",
+    "recognition": [
+      "黑色纵带沿体侧下缘延伸到尾鳍下叶。",
+      "静止时头向上倾斜。"
+    ],
+    "reproduction": "在水草间产卵。",
+    "behavior": "群游，静止时呈头向上的倾斜游姿。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Thayeria boehlkei",
+        "url": "https://www.fishbase.se/summary/10716"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013942"
+      }
+    ]
+  },
+  "sp_pristella_maxillaris": {
+    "range": "南美亚马逊河下游、圭亚那和委内瑞拉。",
+    "size": "最大全长约 4.5 厘米。",
+    "recognition": [
+      "体半透明，脊椎清晰可见。",
+      "背鳍和臀鳍具黑、白、黄三色斑。"
+    ],
+    "reproduction": "在水草间产卵。",
+    "behavior": "群游于中层，耐一定盐度。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pristella maxillaris",
+        "url": "https://www.fishbase.se/summary/10697"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1467890"
+      }
+    ]
+  },
+  "sp_distichodus_sexfasciatus": {
+    "range": "非洲刚果河下游。",
+    "size": "最大全长约 25 厘米（水族常见较小）。",
+    "recognition": [
+      "体侧有六条黑色横带。",
+      "鳍橙红色，口小。"
+    ],
+    "reproduction": "",
+    "behavior": "中下层活动，喜急流和遮蔽。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Distichodus sexfasciatus",
+        "url": "https://www.fishbase.se/summary/10787"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015098"
+      }
+    ]
+  },
+  "sp_myxocyprinus_asiaticus": {
+    "range": "中国长江流域为主，闽江也有记录。",
+    "size": "最大全长可达 1 米以上，重数十千克。",
+    "recognition": [
+      "幼鱼背鳍高大如帆，体具三条宽黑横带。",
+      "口下位呈吸盘状，唇厚具乳突。"
+    ],
+    "reproduction": "在春季急流浅滩产卵。",
+    "behavior": "底栖，喜缓流深潭，生长慢、寿命长。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Myxocyprinus asiaticus",
+        "url": "https://www.fishbase.se/summary/12304"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1389902"
+      }
+    ]
+  },
+  "sp_catostomus_commersonii": {
+    "range": "北美东部，从加拿大到墨西哥湾沿岸。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "口下位，唇厚呈吸盘状。",
+      "体圆长，鳞较大，灰褐色。"
+    ],
+    "reproduction": "在春季溯河到浅滩产卵。",
+    "behavior": "底栖吸食，繁殖期成群上溯。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Catostomus commersonii",
+        "url": "https://www.fishbase.se/summary/2965"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158707"
+      }
+    ]
+  },
+  "sp_elopichthys_bambusa": {
+    "range": "中国东部平原水系，从黑龙江到珠江。",
+    "size": "最大全长可达 2 米，重数十千克。",
+    "recognition": [
+      "体细长梭形，头尖长。",
+      "口大，下颌坚硬上翘，体银灰带黄。"
+    ],
+    "reproduction": "在夏季流水中产漂流性卵。",
+    "behavior": "中上层快速游动的顶级捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Elopichthys bambusa",
+        "url": "https://www.fishbase.se/summary/12068"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022039"
+      }
+    ]
+  },
+  "sp_cirrhinus_molitorella": {
+    "range": "中国珠江、闽江等南方水系及东南亚。",
+    "size": "最大全长约 50 厘米，常见 20 至 30 厘米。",
+    "recognition": [
+      "口下位，具两对短须。",
+      "体银白，胸鳍基部上方常有一黑斑。"
+    ],
+    "reproduction": "在夏季流水中产卵。",
+    "behavior": "底栖刮食，喜温暖水体。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Cirrhinus molitorella",
+        "url": "https://www.fishbase.se/summary/49051"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026709"
+      }
+    ]
+  },
+  "sp_crossocheilus_siamensis": {
+    "range": "泰国、马来半岛的河流和溪流。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "黑色纵带从吻贯穿体侧到尾鳍末端。",
+      "口下位，须一对。"
+    ],
+    "reproduction": "",
+    "behavior": "中下层刮食藻类，喜流水。",
+    "lookalike": "与彩虹鲨幼鱼和麦穗鱼相似，黑线飞狐黑带边缘锯齿状且延伸到尾鳍。",
+    "sources": [
+      {
+        "label": "WoRMS · Crossocheilus oblongus",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014423"
+      }
+    ]
+  },
+  "sp_gyrinocheilus_aymonieri": {
+    "range": "东南亚湄公河、湄南河及中国南方水系。",
+    "size": "最大全长约 28 厘米。",
+    "recognition": [
+      "口下位吸盘状，可吸附石面。",
+      "体褐具暗斑，眼后有一黑斑。"
+    ],
+    "reproduction": "",
+    "behavior": "喜急流，吸附刮食，成鱼领地性增强。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "WoRMS · Gyrinocheilus aymonieri",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026903"
+      }
+    ]
+  },
+  "sp_epalzeorhynchos_frenatum": {
+    "range": "泰国和马来半岛的河流。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "体灰黑，尾鳍和其他鳍鲜红。",
+      "背鳍三角形，体型似鲨。"
+    ],
+    "reproduction": "",
+    "behavior": "中下层活动，领地性较强。",
+    "lookalike": "与红尾黑鲨（Epalzeorhynchos bicolor）相似，彩虹鲨所有鳍红而非仅尾鳍。",
+    "sources": [
+      {
+        "label": "FishBase · Epalzeorhynchos frenatum",
+        "url": "https://www.fishbase.se/summary/12069"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1470522"
+      }
+    ]
+  },
+  "sp_labeo_chrysophekadion": {
+    "range": "东南亚湄公河、湄南河流域。",
+    "size": "最大全长约 90 厘米。",
+    "recognition": [
+      "体深黑至黑褐。",
+      "背鳍高大三角形，体型似鲨。"
+    ],
+    "reproduction": "在雨季洄游产卵。",
+    "behavior": "中下层活动，生长快。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Labeo chrysophekadion",
+        "url": "https://www.fishbase.se/summary/12102"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020116"
+      }
+    ]
+  },
+  "sp_catlocarpio_siamensis": {
+    "range": "湄公河流域，泰国、老挝、柬埔寨。",
+    "size": "最大全长可达 3 米，重可达 300 千克。",
+    "recognition": [
+      "头大而宽，无须。",
+      "体银灰，鳞大，体型巨大。"
+    ],
+    "reproduction": "在雨季洄游产卵。",
+    "behavior": "中下层缓慢游动，滤食和刮食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Catlocarpio siamensis",
+        "url": "https://www.fishbase.se/summary/12060"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019120"
+      }
+    ]
+  },
+  "sp_tor_putitora": {
+    "range": "印度、尼泊尔、巴基斯坦的喜马拉雅山麓河流。",
+    "size": "最大全长可达 2 米以上。",
+    "recognition": [
+      "体金黄至铜色，鳞大具光泽。",
+      "须两对，口下位可伸缩。"
+    ],
+    "reproduction": "在雨季溯河到急流产卵。",
+    "behavior": "喜急流和深潭，洄游性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Tor putitora",
+        "url": "https://www.fishbase.se/summary/9194"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026593"
+      }
+    ]
+  },
+  "sp_leptobarbus_hoevenii": {
+    "range": "东南亚湄南河、马来半岛和印尼淡水。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "体银白，鳍橙红。",
+      "眼上半部红色。"
+    ],
+    "reproduction": "在雨季产卵。",
+    "behavior": "中下层群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Leptobarbus hoevenii",
+        "url": "https://www.fishbase.se/summary/4797"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021785"
+      }
+    ]
+  },
+  "sp_dawkinsia_filamentosa": {
+    "range": "印度南部和斯里兰卡。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "雄鱼背鳍鳍条延长成丝状。",
+      "体侧中部和尾柄有黑斑。"
+    ],
+    "reproduction": "在浅水产卵。",
+    "behavior": "中下层群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Dawkinsia filamentosa",
+        "url": "https://www.fishbase.se/summary/4473"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021856"
+      }
+    ]
+  },
+  "sp_pethia_nigrofasciata": {
+    "range": "斯里兰卡特有种。",
+    "size": "最大全长约 6.5 厘米。",
+    "recognition": [
+      "雄鱼体深红至紫黑具光泽。",
+      "体侧有两条黑色横带或斑。"
+    ],
+    "reproduction": "在浅水草丛产卵。",
+    "behavior": "群游于中层。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pethia nigrofasciata",
+        "url": "https://www.fishbase.se/summary/6144"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020764"
+      }
+    ]
+  },
+  "sp_rhodeus_sinensis": {
+    "range": "中国东部、朝鲜半岛。",
+    "size": "最大全长约 7 厘米。",
+    "recognition": [
+      "体高而极侧扁，似小鳊。",
+      "繁殖期雄鱼体色红蓝相间，雌鱼产卵管延长。"
+    ],
+    "reproduction": "雌鱼用产卵管将卵产入河蚌鳃腔内孵化。",
+    "behavior": "中下层群游，依赖河蚌繁殖。",
+    "lookalike": "与高体鳑鲏相似，需按侧线和体色细节区分。",
+    "sources": [
+      {
+        "label": "FishBase · Rhodeus sinensis",
+        "url": "https://www.fishbase.se/summary/54926"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275344"
+      }
+    ]
+  },
+  "sp_rhodeus_ocellatus": {
+    "range": "中国南方、台湾、越南和东南亚。",
+    "size": "最大全长约 8 厘米。",
+    "recognition": [
+      "体高而极侧扁。",
+      "繁殖期雄鱼体侧红艳，鳍橙红。"
+    ],
+    "reproduction": "雌鱼用产卵管将卵产入河蚌鳃腔。",
+    "behavior": "中下层群游。",
+    "lookalike": "与中华鳑鲏相似，高体鳑鲏体更高、分布偏南。",
+    "sources": [
+      {
+        "label": "FishBase · Rhodeus ocellatus",
+        "url": "https://www.fishbase.se/summary/4784"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015520"
+      }
+    ]
+  },
+  "sp_abbottina_rivularis": {
+    "range": "中国东部、朝鲜半岛、日本。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "体侧中轴有一列（约 8 至 12 个）黑斑。",
+      "口下位，须一对，头尖。"
+    ],
+    "reproduction": "在浅水产卵，雄鱼护巢。",
+    "behavior": "底栖，喜沙砾底质。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Abbottina rivularis",
+        "url": "https://www.fishbase.se/summary/22903"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018726"
+      }
+    ]
+  },
+  "sp_hemibarbus_maculatus": {
+    "range": "中国东部各大水系及东南亚。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "体侧和背鳍具多数黑色小斑点。",
+      "须两对，口下位。"
+    ],
+    "reproduction": "在春季产卵。",
+    "behavior": "底栖，喜缓流和沙泥底。",
+    "lookalike": "与唇䱻（Hemibarbus labeo）相似，花䱻体侧斑点更多。",
+    "sources": [
+      {
+        "label": "FishBase · Hemibarbus maculatus",
+        "url": "https://www.fishbase.se/summary/4752"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014993"
+      }
+    ]
+  },
+  "sp_danio_choprae": {
+    "range": "缅甸伊洛瓦底江和萨尔温江流域。",
+    "size": "最大全长约 3 厘米。",
+    "recognition": [
+      "体侧橙红纵带具蓝绿金属光泽。",
+      "尾柄有一黑斑。"
+    ],
+    "reproduction": "在水草间产卵。",
+    "behavior": "群游于中上层，喜清澈流水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Danio choprae",
+        "url": "https://www.fishbase.se/summary/24366"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016028"
+      }
+    ]
+  },
+  "sp_devario_aequipinnatus": {
+    "range": "印度、斯里兰卡、缅甸的河流。",
+    "size": "最大全长约 10 厘米。",
+    "recognition": [
+      "体侧具蓝黄相间的纵带。",
+      "体较高而侧扁。"
+    ],
+    "reproduction": "在浅水产卵。",
+    "behavior": "活跃群游于中上层。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Devario aequipinnatus",
+        "url": "https://www.fishbase.se/summary/10829"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026864"
+      }
+    ]
+  },
+  "sp_paramisgurnus_dabryanus": {
+    "range": "中国东部、朝鲜半岛。",
+    "size": "最大全长约 25 厘米。",
+    "recognition": [
+      "鳞片明显大于泥鳅。",
+      "体侧具不规则黑色斑纹。"
+    ],
+    "reproduction": "在雨季浅水产卵。",
+    "behavior": "底栖，耐低氧，可用肠呼吸。",
+    "lookalike": "与泥鳅（Misgurnus anguillicaudatus）相似，大鳞副泥鳅鳞更大。",
+    "sources": [
+      {
+        "label": "FishBase · Paramisgurnus dabryanus",
+        "url": "https://www.fishbase.se/summary/17244"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020151"
+      }
+    ]
+  },
+  "sp_cobitis_taenia": {
+    "range": "欧洲和西伯利亚的淡水。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "体侧有一纵列方形黑斑。",
+      "眼下具可活动的眼下棘。"
+    ],
+    "reproduction": "在浅水产卵。",
+    "behavior": "底栖埋沙，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Cobitis taenia",
+        "url": "https://www.fishbase.se/summary/6378"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154373"
+      }
+    ]
+  },
+  "sp_botia_almorhae": {
+    "range": "印度和巴基斯坦的河流。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体侧具网状或 Y 形黑色花纹。",
+      "口下位，须四对。"
+    ],
+    "reproduction": "",
+    "behavior": "底栖群游，喜食螺类。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Botia almorhae",
+        "url": "https://www.fishbase.se/summary/24687"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021081"
+      }
+    ]
+  },
+  "sp_yasuhikotakia_sidthimunki": {
+    "range": "泰国和缅甸的河流。",
+    "size": "最大全长约 5 厘米。",
+    "recognition": [
+      "体侧黑斑相连成链状。",
+      "体型小，口下位。"
+    ],
+    "reproduction": "",
+    "behavior": "底栖群游，活泼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Ambastaia sidthimunki",
+        "url": "https://www.fishbase.se/summary/10910"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013887"
+      }
+    ]
+  },
+  "sp_sewellia_lineolata": {
+    "range": "越南中部的急流溪流。",
+    "size": "最大全长约 6 厘米。",
+    "recognition": [
+      "体极扁平，胸腹鳍向两侧平展如吸盘。",
+      "体背具黄褐网状花纹。"
+    ],
+    "reproduction": "在急流石面产卵。",
+    "behavior": "吸附于急流岩石刮食藻类。",
+    "lookalike": "与贵州爬岩鳅相似，花纹和分布不同。",
+    "sources": [
+      {
+        "label": "FishBase · Sewellia lineolata",
+        "url": "https://www.fishbase.se/summary/26831"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021995"
+      }
+    ]
+  },
+  "sp_phoxinus_phoxinus": {
+    "range": "欧洲和西伯利亚的冷水水域。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "体小细长，口小。",
+      "繁殖期雄鱼腹部和鳍鲜红。"
+    ],
+    "reproduction": "在浅水沙砾产卵。",
+    "behavior": "群游于清澈冷水，喜流水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Phoxinus phoxinus",
+        "url": "https://www.fishbase.se/summary/4661"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154326"
+      }
+    ]
+  },
+  "sp_notemigonus_crysoleucas": {
+    "range": "北美东部，从加拿大到墨西哥湾。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "体金黄至银黄，侧扁。",
+      "侧线在体前部明显向下弯曲。"
+    ],
+    "reproduction": "在浅水水草上产黏性卵。",
+    "behavior": "群游于静水，常作钓饵鱼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Notemigonus crysoleucas",
+        "url": "https://www.fishbase.se/summary/276"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159989"
+      }
+    ]
+  },
+  "sp_hucho_hucho": {
+    "range": "多瑙河流域，德国、奥地利到塞尔维亚。",
+    "size": "最大全长可达 1.5 米，重可达 50 千克。",
+    "recognition": [
+      "体侧具星状或 X 形黑斑。",
+      "体延长，头尖，口大。"
+    ],
+    "reproduction": "在春季急流沙砾产卵。",
+    "behavior": "冷水急流中的顶级捕食者。",
+    "lookalike": "与哲罗鲑（Hucho taimen）相似，分布区不同。",
+    "sources": [
+      {
+        "label": "FishBase · Hucho hucho",
+        "url": "https://www.fishbase.se/summary/4664"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023062"
+      }
+    ]
+  },
+  "sp_hucho_taimen": {
+    "range": "伏尔加河到黑龙江、蒙古和新疆的冷水水系。",
+    "size": "最大全长可达 2 米，重可达 50 千克以上。",
+    "recognition": [
+      "体延长粗壮，头尖口大。",
+      "体侧具多数小十字形或星状斑。"
+    ],
+    "reproduction": "在春季急流产卵。",
+    "behavior": "冷水顶级捕食者，洄游性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Hucho taimen",
+        "url": "https://www.fishbase.se/summary/8681"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026969"
+      }
+    ]
+  },
+  "sp_salvelinus_malma": {
+    "range": "北太平洋沿岸，从日本、堪察加到阿拉斯加。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "深色体底上具浅粉白色斑点。",
+      "繁殖期雄鱼体色橙红。"
+    ],
+    "reproduction": "在秋季溪流沙砾产卵。",
+    "behavior": "部分种群降海育肥，溯河产卵。",
+    "lookalike": "与壮体红点鲑相似，需按分布和斑点细节区分。",
+    "sources": [
+      {
+        "label": "FishBase · Salvelinus malma",
+        "url": "https://www.fishbase.se/summary/2691"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254570"
+      }
+    ]
+  },
+  "sp_salvelinus_confluentus": {
+    "range": "北美西北部，美国华盛顿、俄勒冈到加拿大不列颠哥伦比亚。",
+    "size": "最大全长约 1 米。",
+    "recognition": [
+      "深色底上具浅黄白色斑点，无黑斑。",
+      "头大，口大。"
+    ],
+    "reproduction": "在秋季冷水溪流沙砾产卵。",
+    "behavior": "冷水捕食者，部分种群洄游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Salvelinus confluentus",
+        "url": "https://www.fishbase.se/summary/2690"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274352"
+      }
+    ]
+  },
+  "sp_oncorhynchus_aguabonita": {
+    "range": "美国加州内华达山脉高海拔溪流。",
+    "size": "最大全长约 70 厘米。",
+    "recognition": [
+      "体金黄至橙红，腹部鲜红。",
+      "体侧具玫瑰色纵带，斑点集中于背部。"
+    ],
+    "reproduction": "在春季溪流沙砾产卵。",
+    "behavior": "冷水溪流捕食昆虫。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Oncorhynchus aguabonita",
+        "url": "https://www.fishbase.se/summary/2686"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019567"
+      }
+    ]
+  },
+  "sp_coregonus_clupeaformis": {
+    "range": "北美北部，加拿大和美国北部冷水水域。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体银白，口小下位。",
+      "具脂鳍，鳞中等。"
+    ],
+    "reproduction": "在秋季浅水沙砾产卵。",
+    "behavior": "冷水底层至中层觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Coregonus clupeaformis",
+        "url": "https://www.fishbase.se/summary/234"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158726"
+      }
+    ]
+  },
+  "sp_thymallus_thymallus": {
+    "range": "欧洲和西伯利亚的冷水河流。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "背鳍高大如帆，具红蓝斑点。",
+      "体银灰具金属光泽。"
+    ],
+    "reproduction": "在春季浅水沙砾产卵。",
+    "behavior": "喜冷水急流，中下层捕食昆虫。",
+    "lookalike": "与北极茴鱼（Thymallus arcticus）相似，分布区不同。",
+    "sources": [
+      {
+        "label": "FishBase · Thymallus thymallus",
+        "url": "https://www.fishbase.se/summary/4605"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154375"
+      }
+    ]
+  },
+  "sp_osmerus_mordax": {
+    "range": "北美东北部，大西洋沿岸和五大湖。",
+    "size": "最大全长约 35 厘米。",
+    "recognition": [
+      "体银白半透明，具黄瓜气味。",
+      "口大，具发达犬齿。"
+    ],
+    "reproduction": "在春季溯河到溪流产卵。",
+    "behavior": "冷水群游，部分种群溯河。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Osmerus mordax",
+        "url": "https://www.fishbase.se/summary/253"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126737"
+      }
+    ]
+  },
+  "sp_hypomesus_nipponensis": {
+    "range": "日本、朝鲜半岛、中国北方及引入水域。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体小银白半透明。",
+      "口小，具脂鳍。"
+    ],
+    "reproduction": "在春季浅水产卵。",
+    "behavior": "冷水群游于中上层。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "WoRMS · Hypomesus nipponensis",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279421"
+      }
+    ]
+  },
+  "sp_mallotus_villosus": {
+    "range": "北大西洋和北太平洋冷水海域。",
+    "size": "最大全长约 25 厘米。",
+    "recognition": [
+      "体小银白，尾鳍深叉。",
+      "雄鱼体侧具两条绒毛状鳞带。"
+    ],
+    "reproduction": "在近岸沙滩产卵。",
+    "behavior": "大群洄游，是关键饵料鱼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Mallotus villosus",
+        "url": "https://www.fishbase.se/summary/252"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126735"
+      }
+    ]
+  },
+  "sp_spirinchus_lanceolatus": {
+    "range": "日本北海道太平洋沿岸。",
+    "size": "最大全长约 17 厘米。",
+    "recognition": [
+      "体细长似柳叶，银白。",
+      "雌鱼腹部膨大充满卵。"
+    ],
+    "reproduction": "溯河到河流下游产卵。",
+    "behavior": "近岸群游，溯河产卵。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Spirinchus lanceolatus",
+        "url": "https://www.fishbase.se/summary/6557"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282842"
+      }
+    ]
+  },
+  "sp_galaxias_maculatus": {
+    "range": "澳大利亚、新西兰、南美和福克兰群岛。",
+    "size": "最大全长约 20 厘米。",
+    "recognition": [
+      "体无鳞，具金色或银色斑驳纹。",
+      "体细长，口小。"
+    ],
+    "reproduction": "在河口潮汐区产卵，幼鱼入海。",
+    "behavior": "幼鱼入海育肥后溯河，成鱼淡水生活。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Galaxias maculatus",
+        "url": "https://www.fishbase.se/summary/7579"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280811"
+      }
+    ]
+  },
+  "sp_esox_americanus": {
+    "range": "北美东部大西洋沿岸平原。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "鳍橙红色。",
+      "体侧具深色虫状或链状纹。"
+    ],
+    "reproduction": "在春季水草上产卵。",
+    "behavior": "伏击型捕食者，喜静水草丛。",
+    "lookalike": "与链纹狗鱼相似，红鳍狗鱼鳍更红、体型更小。",
+    "sources": [
+      {
+        "label": "WoRMS · Esox americanus",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021987"
+      }
+    ]
+  },
+  "sp_esox_niger": {
+    "range": "北美东部大西洋沿岸和墨西哥湾沿岸。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体侧具链状相连的深色网纹。",
+      "吻长似鸭嘴，鳍橙黄。"
+    ],
+    "reproduction": "在春季水草上产卵。",
+    "behavior": "伏击型捕食者，喜静水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Esox niger",
+        "url": "https://www.fishbase.se/summary/2712"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=888530"
+      }
+    ]
+  },
+  "sp_umbra_limi": {
+    "range": "北美中部，五大湖到墨西哥湾沿岸。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "体圆长，尾鳍圆形。",
+      "体褐具深色纵纹或斑驳。"
+    ],
+    "reproduction": "在春季水草上产卵。",
+    "behavior": "耐低氧，喜静水沼泽。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Umbra limi",
+        "url": "https://www.fishbase.se/summary/2707"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022375"
+      }
+    ]
+  },
+  "sp_dallia_pectoralis": {
+    "range": "阿拉斯加和西伯利亚东北部。",
+    "size": "最大全长约 20 厘米。",
+    "recognition": [
+      "体深褐至黑，圆长。",
+      "胸鳍宽大，尾鳍圆。"
+    ],
+    "reproduction": "在浅水产卵。",
+    "behavior": "耐低氧，靠食管呼吸空气。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Dallia pectoralis",
+        "url": "https://www.fishbase.se/summary/2705"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020019"
+      }
+    ]
+  },
+  "sp_melanotaenia_boesemani": {
+    "range": "印尼西巴布亚阿亚马拉湖区特有种。",
+    "size": "最大全长约 10 厘米。",
+    "recognition": [
+      "体前部蓝灰、后部橙黄，分界明显。",
+      "背鳍两个，第一背鳍具丝状延长鳍条。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "群游于中层，喜清澈硬水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Melanotaenia boesemani",
+        "url": "https://www.fishbase.se/summary/10489"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012431"
+      }
+    ]
+  },
+  "sp_menidia_menidia": {
+    "range": "北美大西洋沿岸，从加拿大到佛罗里达。",
+    "size": "最大全长约 12 厘米。",
+    "recognition": [
+      "体侧有一条醒目的银色纵带。",
+      "体小半透明，口上位。"
+    ],
+    "reproduction": "在潮间带海藻上产卵。",
+    "behavior": "大群活动于河口和浅滩。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Menidia menidia",
+        "url": "https://www.fishbase.se/summary/339"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159228"
+      }
+    ]
+  },
+  "sp_pseudomugil_gertrudae": {
+    "range": "澳大利亚北部和新几内亚南部。",
+    "size": "最大全长约 3 厘米。",
+    "recognition": [
+      "鳍具黄色和黑色斑点，鳍条丝状延长。",
+      "眼上半蓝色。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "群游于静水表层。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pseudomugil gertrudae",
+        "url": "https://www.fishbase.se/summary/22749"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282447"
+      }
+    ]
+  },
+  "sp_iriatherina_werneri": {
+    "range": "澳大利亚北部和新几内亚。",
+    "size": "最大全长约 4 厘米。",
+    "recognition": [
+      "雄鱼背鳍和臀鳍鳍条延长如丝。",
+      "体半透明具金属光泽。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "群游于静水，雄鱼展示丝鳍。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Iriatherina werneri",
+        "url": "https://www.fishbase.se/summary/22673"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991270"
+      }
+    ]
+  },
+  "sp_bedotia_geayi": {
+    "range": "马达加斯加东部溪流特有种。",
+    "size": "最大全长约 10 厘米。",
+    "recognition": [
+      "体侧具红色或橙色纵带。",
+      "尾鳍上下叶边缘红色。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "群游于清澈流水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Bedotia geayi",
+        "url": "https://www.fishbase.se/summary/9883"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383130"
+      }
+    ]
+  },
+  "sp_opsanus_tau": {
+    "range": "北美大西洋沿岸，从缅因到佛罗里达。",
+    "size": "最大全长约 35 厘米。",
+    "recognition": [
+      "头宽扁，口大上位。",
+      "体褐斑驳，皮肤裸露无鳞。"
+    ],
+    "reproduction": "雄鱼筑巢护卵，发声求偶。",
+    "behavior": "底栖伏击，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Opsanus tau",
+        "url": "https://www.fishbase.se/summary/3069"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158782"
+      }
+    ]
+  },
+  "sp_porichthys_notatus": {
+    "range": "北美太平洋沿岸，从不列颠哥伦比亚到下加利福尼亚。",
+    "size": "最大全长约 35 厘米。",
+    "recognition": [
+      "体侧和腹部具成排的点状发光器。",
+      "头扁，口大，体裸露。"
+    ],
+    "reproduction": "雄鱼在潮间带筑巢护卵并哼鸣求偶。",
+    "behavior": "底栖，夜行性，繁殖期发声。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Porichthys notatus",
+        "url": "https://www.fishbase.se/summary/3071"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275658"
+      }
+    ]
+  },
+  "sp_carapus_acus": {
+    "range": "东大西洋和地中海。",
+    "size": "最大全长约 20 厘米。",
+    "recognition": [
+      "体细长半透明，无腹鳍。",
+      "肛门位置靠前。"
+    ],
+    "reproduction": "产卵于海中，幼体寻找海参宿主。",
+    "behavior": "寄居于海参泄殖腔，夜间外出觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Carapus acus",
+        "url": "https://www.fishbase.se/summary/1785"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126661"
+      }
+    ]
+  },
+  "sp_beryx_splendens": {
+    "range": "全球热带至温带深水，包括日本、大西洋和地中海。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体鲜红色，眼特大。",
+      "背鳍棘部发达，体高侧扁。"
+    ],
+    "reproduction": "在深水产卵。",
+    "behavior": "深海底栖至中层，昼夜垂直移动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Beryx splendens",
+        "url": "https://www.fishbase.se/summary/1320"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126395"
+      }
+    ]
+  },
+  "sp_hoplostethus_atlanticus": {
+    "range": "全球深水，包括大西洋、印度洋和西南太平洋。",
+    "size": "最大全长约 75 厘米。",
+    "recognition": [
+      "体橙红色，头骨具棘和黏液腔。",
+      "眼大，体高侧扁。"
+    ],
+    "reproduction": "在海底山集群产卵。",
+    "behavior": "深水集群，生长慢、成熟晚。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Hoplostethus atlanticus",
+        "url": "https://www.fishbase.se/summary/334"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126402"
+      }
+    ]
+  },
+  "sp_trachipterus_trachypterus": {
+    "range": "全球热带至温带大洋。",
+    "size": "最大全长约 2 米以上。",
+    "recognition": [
+      "体银白延长如带。",
+      "背鳍前部鳍条红色丝状延长。"
+    ],
+    "reproduction": "在大洋产卵，幼体浮游。",
+    "behavior": "中深层垂直游动，幼体表层浮游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Trachipterus trachypterus",
+        "url": "https://www.fishbase.se/summary/1777"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126528"
+      }
+    ]
+  },
+  "sp_myctophum_punctatum": {
+    "range": "全球大洋中层。",
+    "size": "最大全长约 8 厘米。",
+    "recognition": [
+      "体侧和腹部具成排的点状发光器。",
+      "体小银黑，眼大。"
+    ],
+    "reproduction": "在大洋产卵。",
+    "behavior": "夜晚上浮到表层觅食，白天回到中层。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Myctophum punctatum",
+        "url": "https://www.fishbase.se/summary/1328"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126627"
+      }
+    ]
+  },
+  "sp_chauliodus_sloani": {
+    "range": "全球热带至温带大洋中层。",
+    "size": "最大全长约 35 厘米。",
+    "recognition": [
+      "犬齿极长，口不能闭合。",
+      "体侧具成排发光器，背鳍第一鳍条丝状。"
+    ],
+    "reproduction": "",
+    "behavior": "中深层伏击捕食，昼夜垂直迁移。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Chauliodus sloani",
+        "url": "https://www.fishbase.se/summary/1786"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127338"
+      }
+    ]
+  },
+  "sp_argyropelecus_hemigymnus": {
+    "range": "全球大洋中层。",
+    "size": "最大全长约 7 厘米。",
+    "recognition": [
+      "体极侧扁如斧刃，银色。",
+      "眼向上呈管状，腹部具发光器。"
+    ],
+    "reproduction": "",
+    "behavior": "中层浮游，靠反照明伪装。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Argyropelecus hemigymnus",
+        "url": "https://www.fishbase.se/summary/6968"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127309"
+      }
+    ]
+  },
+  "sp_melanocetus_johnsonii": {
+    "range": "全球热带至温带大洋中深层。",
+    "size": "雌鱼最大约 18 厘米，雄鱼仅约 3 厘米。",
+    "recognition": [
+      "雌鱼体黑，口大具长牙，头顶有发光钓饵。",
+      "体圆胖如球。"
+    ],
+    "reproduction": "雄鱼寄生于雌鱼体表，血管融合。",
+    "behavior": "中深层伏击，靠钓饵诱捕猎物。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Melanocetus johnsonii",
+        "url": "https://www.fishbase.se/summary/2292"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126556"
+      }
+    ]
+  },
+  "sp_antennarius_maculatus": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体具疣突和皮瓣，拟态海绵。",
+      "第一背鳍棘特化成钓竿状。"
+    ],
+    "reproduction": "产卵于胶质卵筏中。",
+    "behavior": "底栖伏击，靠钓饵诱捕，可“ walking”用鳍爬行。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Antennarius maculatus",
+        "url": "https://www.fishbase.se/summary/9259"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217850"
+      }
+    ]
+  },
+  "sp_lophius_americanus": {
+    "range": "西大西洋，从加拿大到北卡罗来纳。",
+    "size": "最大全长约 1.2 米。",
+    "recognition": [
+      "头宽扁，口极大具内弯牙。",
+      "体无鳞，具皮瓣，第一背鳍棘成钓竿。"
+    ],
+    "reproduction": "产卵于巨大的胶质卵带中。",
+    "behavior": "底栖伏击，常半埋沙中。",
+    "lookalike": "与欧洲鮟鱇（Lophius piscatorius）相似，分布区不同。",
+    "sources": [
+      {
+        "label": "FishBase · Lophius americanus",
+        "url": "https://www.fishbase.se/summary/532"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159184"
+      }
+    ]
+  },
+  "sp_scorpaena_scrofa": {
+    "range": "地中海和东大西洋。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "体红褐斑驳，头具多棘和皮瓣。",
+      "胸鳍宽大，背鳍棘强有毒。"
+    ],
+    "reproduction": "在夏季产卵。",
+    "behavior": "底栖伏击，拟态岩石。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Scorpaena scrofa",
+        "url": "https://www.fishbase.se/summary/1759"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127248"
+      }
+    ]
+  },
+  "sp_sebastes_schlegelii": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体灰黑至黑褐具斑驳。",
+      "头具棘，背鳍连续具强棘。"
+    ],
+    "reproduction": "卵胎生，体内受精产出仔鱼。",
+    "behavior": "底栖岩礁伏击，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Sebastes schlegelii",
+        "url": "https://www.fishbase.se/summary/6534"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274849"
+      }
+    ]
+  },
+  "sp_inimicus_japonicus": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "体斑驳具皮瓣，拟态岩石。",
+      "胸鳍下部有游离鳍条如指。"
+    ],
+    "reproduction": "",
+    "behavior": "底栖伏击，常半埋沙中。",
+    "lookalike": "与毒鲉（Synanceia）相似，鬼鲉胸鳍有游离指状鳍条。",
+    "sources": [
+      {
+        "label": "FishBase · Inimicus japonicus",
+        "url": "https://www.fishbase.se/summary/6386"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212577"
+      }
+    ]
+  },
+  "sp_platycephalus_indicus": {
+    "range": "印度—西太平洋，中国沿海常见。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "头宽扁具棘和嵴。",
+      "体向后渐细，体褐具斑驳。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖伏击，常埋沙只露眼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Platycephalus indicus",
+        "url": "https://www.fishbase.se/summary/950"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127234"
+      }
+    ]
+  },
+  "sp_dactyloptena_orientalis": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "胸鳍极大如翼，具蓝色斑纹。",
+      "头具骨板，胸鳍下部有游离鳍条。"
+    ],
+    "reproduction": "",
+    "behavior": "底栖，用游离鳍条在沙上爬行觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Dactyloptena orientalis",
+        "url": "https://www.fishbase.se/summary/4485"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218158"
+      }
+    ]
+  },
+  "sp_pegasus_volitans": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 18 厘米。",
+    "recognition": [
+      "体被坚硬骨环，扁平。",
+      "胸鳍水平展开如翼，吻突出成管。"
+    ],
+    "reproduction": "",
+    "behavior": "底栖，用胸鳍和腹鳍在沙上爬行。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pegasus volitans",
+        "url": "https://www.fishbase.se/summary/4609"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218163"
+      }
+    ]
+  },
+  "sp_myoxocephalus_scorpius": {
+    "range": "北大西洋和北冰洋近岸。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "头大具强棘，体褐斑驳。",
+      "胸鳍宽大具斑带。"
+    ],
+    "reproduction": "雄鱼护卵于岩缝。",
+    "behavior": "底栖伏击，耐冷水。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Myoxocephalus scorpius",
+        "url": "https://www.fishbase.se/summary/1329"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127203"
+      }
+    ]
+  },
+  "sp_arctoscopus_japonicus": {
+    "range": "西北太平洋，日本海、黄海和鄂霍次克海。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "背鳍高大如帆。",
+      "口大斜裂，体银灰侧扁。"
+    ],
+    "reproduction": "在冬季近岸沙底产卵。",
+    "behavior": "底栖，季节性向近岸移动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Arctoscopus japonicus",
+        "url": "https://www.fishbase.se/summary/463"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279686"
+      }
+    ]
+  },
+  "sp_ammodytes_personatus": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 25 厘米。",
+    "recognition": [
+      "体极细长圆柱形如针。",
+      "下颌突出于上颌，无腹鳍。"
+    ],
+    "reproduction": "在冬季沙底产卵。",
+    "behavior": "群游于沙底上方，夏季埋沙夏眠。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Ammodytes personatus",
+        "url": "https://www.fishbase.se/summary/487"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272967"
+      }
+    ]
+  },
+  "sp_trachinus_draco": {
+    "range": "东大西洋和地中海。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "眼和口位于头背侧，便于埋沙时观察。",
+      "第一背鳍和鳃盖具黑色毒棘。"
+    ],
+    "reproduction": "在夏季产卵。",
+    "behavior": "底栖埋沙伏击。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Trachinus draco",
+        "url": "https://www.fishbase.se/summary/1363"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127082"
+      }
+    ]
+  },
+  "sp_uranoscopus_scaber": {
+    "range": "地中海和东大西洋。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "眼和口位于头背面朝上。",
+      "体粗壮，常埋沙只露眼口。"
+    ],
+    "reproduction": "在夏季产卵。",
+    "behavior": "底栖埋沙伏击，靠吸力吞食猎物。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Uranoscopus scaber",
+        "url": "https://www.fishbase.se/summary/1779"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127093"
+      }
+    ]
+  },
+  "sp_sargocentron_spiniferum": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "体红具银白纵纹，鳞强具棘感。",
+      "前鳃盖角有一根强棘。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "夜行性，白天隐伏礁洞。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Sargocentron spiniferum",
+        "url": "https://www.fishbase.se/summary/6507"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217950"
+      }
+    ]
+  },
+  "sp_sphaeramia_nematoptera": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 8 厘米。",
+    "recognition": [
+      "体后半橙红具黑斑，前半银绿。",
+      "体高而圆，眼大。"
+    ],
+    "reproduction": "雄鱼口孵卵。",
+    "behavior": "群聚于珊瑚枝间，夜行觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Sphaeramia nematoptera",
+        "url": "https://www.fishbase.se/summary/5778"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278349"
+      }
+    ]
+  },
+  "sp_pterapogon_kauderni": {
+    "range": "印尼邦盖群岛特有种（及少数引入点）。",
+    "size": "最大全长约 8 厘米。",
+    "recognition": [
+      "体银具两条黑横带和白色斑点。",
+      "鳍延长，第二背鳍和尾鳍具白点。"
+    ],
+    "reproduction": "雄鱼口孵卵，繁殖力低。",
+    "behavior": "群聚于海胆棘间或珊瑚丛。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pterapogon kauderni",
+        "url": "https://www.fishbase.se/summary/15426"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282494"
+      }
+    ]
+  },
+  "sp_pomatomus_saltatrix": {
+    "range": "全球温带至亚热带海域，除东太平洋中部。",
+    "size": "最大全长约 1.2 米。",
+    "recognition": [
+      "体蓝绿背、银白腹。",
+      "口大具单列锐利犬齿。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "大群追逐捕食，是重要游钓鱼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pomatomus saltatrix",
+        "url": "https://www.fishbase.se/summary/364"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151482"
+      }
+    ]
+  },
+  "sp_mene_maculata": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "体极侧扁呈三角形，腹缘锐利。",
+      "口小上位可伸缩，体银白。"
+    ],
+    "reproduction": "",
+    "behavior": "表层群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Mene maculata",
+        "url": "https://www.fishbase.se/summary/390"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218450"
+      }
+    ]
+  },
+  "sp_nematistius_pectoralis": {
+    "range": "东太平洋，从加利福尼亚湾到秘鲁。",
+    "size": "最大全长约 1.6 米。",
+    "recognition": [
+      "背鳍前部七根鳍棘延长如丝。",
+      "体银灰具两条深色纵带。"
+    ],
+    "reproduction": "",
+    "behavior": "近岸活跃捕食者，善跳跃。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Nematistius pectoralis",
+        "url": "https://www.fishbase.se/summary/3550"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281664"
+      }
+    ]
+  },
+  "sp_lobotes_surinamensis": {
+    "range": "全球热带至亚热带海域。",
+    "size": "最大全长约 1.1 米。",
+    "recognition": [
+      "背鳍和臀鳍软条部后延似额外尾鳍。",
+      "体高侧扁，褐至银灰。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "常侧躺漂浮于浮物旁拟态落叶。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Lobotes surinamensis",
+        "url": "https://www.fishbase.se/summary/1077"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126973"
+      }
+    ]
+  },
+  "sp_drepane_punctata": {
+    "range": "印度—西太平洋，中国沿海常见。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "体高极侧扁呈菱形，银白具数列黑斑。",
+      "背鳍和臀鳍镰状。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖至中层，喜沙泥底。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Drepane punctata",
+        "url": "https://www.fishbase.se/summary/454"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220046"
+      }
+    ]
+  },
+  "sp_branchiostegus_japonicus": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 45 厘米。",
+    "recognition": [
+      "头方钝，眼上位。",
+      "体粉红至橙红，尾鳍具黄色纵纹。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖，掘沙筑洞。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Branchiostegus japonicus",
+        "url": "https://www.fishbase.se/summary/4593"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276739"
+      }
+    ]
+  },
+  "sp_cookeolus_japonicus": {
+    "range": "全球热带至亚热带，包括中国沿海和日本。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "眼特大呈红色。",
+      "体红，背鳍和臀鳍具白缘。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "夜行性，白天隐伏礁洞。",
+    "lookalike": "与 Priacanthus 属相似，红目大眼鲷尾鳍截形。",
+    "sources": [
+      {
+        "label": "FishBase · Cookeolus japonicus",
+        "url": "https://www.fishbase.se/summary/3517"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127003"
+      }
+    ]
+  },
+  "sp_girella_punctata": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "体灰白具密集小黑斑。",
+      "口小，齿愈合呈喙状。"
+    ],
+    "reproduction": "在近岸岩礁产卵。",
+    "behavior": "底栖岩礁刮食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Girella punctata",
+        "url": "https://www.fishbase.se/summary/6537"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280866"
+      }
+    ]
+  },
+  "sp_platax_teira": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体高极侧扁，背臀鳍延长如翼。",
+      "体银灰具数条深色横带。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "幼鱼漂浮拟态落叶，成鱼礁区活动。",
+    "lookalike": "与圆眼燕鱼相似，尖翅燕鱼体更高、鳍更长。",
+    "sources": [
+      {
+        "label": "FishBase · Platax teira",
+        "url": "https://www.fishbase.se/summary/5739"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218710"
+      }
+    ]
+  },
+  "sp_platax_pinnatus": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "幼鱼体黑褐具橙红边缘。",
+      "成体银灰具深色横带，体高侧扁。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "幼鱼拟态漂浮毒虫，成鱼礁区活动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Platax pinnatus",
+        "url": "https://www.fishbase.se/summary/5738"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218712"
+      }
+    ]
+  },
+  "sp_chaetodipterus_faber": {
+    "range": "西大西洋，从美国到巴西。",
+    "size": "最大全长约 90 厘米。",
+    "recognition": [
+      "体高极侧扁如圆盘，具黑横带。",
+      "口小，背臀鳍前部延长。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "群游于礁区和沉船旁。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Chaetodipterus faber",
+        "url": "https://www.fishbase.se/summary/1024"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159703"
+      }
+    ]
+  },
+  "sp_acanthopagrus_latus": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "腹鳍、臀鳍和尾鳍下叶黄色。",
+      "体银灰侧扁，背鳍棘强。"
+    ],
+    "reproduction": "先雄后雌的性转变鱼类。",
+    "behavior": "底栖岩礁和河口觅食。",
+    "lookalike": "与黑棘鲷（Acanthopagrus schlegelii）相似，黄鳍棘鲷鳍黄色。",
+    "sources": [
+      {
+        "label": "FishBase · Acanthopagrus latus",
+        "url": "https://www.fishbase.se/summary/6356"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218587"
+      }
+    ]
+  },
+  "sp_nemipterus_virgatus": {
+    "range": "印度—西太平洋，中国南海和东海常见。",
+    "size": "最大全长约 35 厘米。",
+    "recognition": [
+      "体粉红具数条黄色纵线。",
+      "尾鳍上叶延长成黄色丝状。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖群游，是重要经济鱼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Nemipterus virgatus",
+        "url": "https://www.fishbase.se/summary/396"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278133"
+      }
+    ]
+  },
+  "sp_lethrinus_nebulosus": {
+    "range": "印度—太平洋热带礁区。",
+    "size": "最大全长约 80 厘米。",
+    "recognition": [
+      "体侧具蓝色小斑点和纵纹。",
+      "颊部无鳞，口中等具犬齿。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "底栖礁区觅食，夜行性。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Lethrinus nebulosus",
+        "url": "https://www.fishbase.se/summary/1846"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212081"
+      }
+    ]
+  },
+  "sp_lutjanus_analis": {
+    "range": "西大西洋，从美国到巴西。",
+    "size": "最大全长约 90 厘米。",
+    "recognition": [
+      "体侧中部有一明显黑斑。",
+      "臀鳍和尾鳍下叶鲜红。"
+    ],
+    "reproduction": "在礁区集群产卵。",
+    "behavior": "底栖礁区捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Lutjanus analis",
+        "url": "https://www.fishbase.se/summary/1403"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159792"
+      }
+    ]
+  },
+  "sp_lutjanus_griseus": {
+    "range": "西大西洋，从美国到巴西。",
+    "size": "最大全长约 90 厘米。",
+    "recognition": [
+      "体灰褐至红褐。",
+      "幼鱼体侧具深色纵带。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "幼鱼在红树林和河口育幼。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Lutjanus griseus",
+        "url": "https://www.fishbase.se/summary/266"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159797"
+      }
+    ]
+  },
+  "sp_seriola_dumerili": {
+    "range": "全球热带至亚热带海域。",
+    "size": "最大全长约 1.9 米。",
+    "recognition": [
+      "体侧具琥珀色纵带贯眼。",
+      "尾鳍深叉，体延长。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "礁区和外海活跃捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Seriola dumerili",
+        "url": "https://www.fishbase.se/summary/1005"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126816"
+      }
+    ]
+  },
+  "sp_trachinotus_carolinus": {
+    "range": "西大西洋，从美国到巴西。",
+    "size": "最大全长约 60 厘米。",
+    "recognition": [
+      "体高侧扁银白，鳍黄色。",
+      "口小，尾鳍深叉。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "近岸沙底群游觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Trachinotus carolinus",
+        "url": "https://www.fishbase.se/summary/380"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159652"
+      }
+    ]
+  },
+  "sp_selene_setapinnis": {
+    "range": "西大西洋，从美国到乌拉圭。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "眼位置极高，口极下位。",
+      "体极侧扁银白，背臀鳍镰状。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖至中层群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Selene setapinnis",
+        "url": "https://www.fishbase.se/summary/378"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159647"
+      }
+    ]
+  },
+  "sp_alectis_ciliaris": {
+    "range": "全球热带海域。",
+    "size": "最大全长约 1.5 米。",
+    "recognition": [
+      "幼鱼背臀鳍鳍条极长如丝。",
+      "体极侧扁银白。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "幼鱼表层漂浮拟态，成鱼近岸活动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Alectis ciliaris",
+        "url": "https://www.fishbase.se/summary/988"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159629"
+      }
+    ]
+  },
+  "sp_elagatis_bipinnulata": {
+    "range": "全球热带外海。",
+    "size": "最大全长约 1.2 米。",
+    "recognition": [
+      "体侧具蓝黄相间的纵带。",
+      "背鳍和臀鳍后方有游离小鳍。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "表层群游捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Elagatis bipinnulata",
+        "url": "https://www.fishbase.se/summary/412"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126809"
+      }
+    ]
+  },
+  "sp_naucrates_ductor": {
+    "range": "全球热带外海。",
+    "size": "最大全长约 70 厘米。",
+    "recognition": [
+      "体具 5 至 7 条深色横带。",
+      "常伴随鲨鱼或海龟游动。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "与大型海洋动物共生，取食寄生虫和残食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Naucrates ductor",
+        "url": "https://www.fishbase.se/summary/998"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126811"
+      }
+    ]
+  },
+  "sp_gnathanodon_speciosus": {
+    "range": "印度—太平洋热带海域。",
+    "size": "最大全长约 1.2 米。",
+    "recognition": [
+      "幼鱼金黄具黑色横带。",
+      "成体银灰，口可伸缩无齿。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "幼鱼常伴随大型动物，成鱼礁区觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Gnathanodon speciosus",
+        "url": "https://www.fishbase.se/summary/4464"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218429"
+      }
+    ]
+  },
+  "sp_kajikia_audax": {
+    "range": "全球热带至亚热带外海。",
+    "size": "最大全长约 4 米。",
+    "recognition": [
+      "体侧具多条蓝色横带（兴奋时明显）。",
+      "吻长如枪，背鳍高大。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "表层高速捕食者，善跳跃。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Kajikia audax",
+        "url": "https://www.fishbase.se/summary/223"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712907"
+      }
+    ]
+  },
+  "sp_istiompax_indica": {
+    "range": "印度—太平洋热带外海。",
+    "size": "最大全长约 4.6 米，重可达 750 千克。",
+    "recognition": [
+      "胸鳍僵硬不能平贴体侧。",
+      "体背深蓝黑，吻长如枪。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "表层高速捕食者。",
+    "lookalike": "与蓝枪鱼相似，黑枪鱼胸鳍不能贴体。",
+    "sources": [
+      {
+        "label": "FishBase · Istiompax indica",
+        "url": "https://www.fishbase.se/summary/217"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712905"
+      }
+    ]
+  },
+  "sp_thunnus_maccoyii": {
+    "range": "南半球温带海域，环绕南大洋。",
+    "size": "最大全长约 2.4 米，重可达 260 千克。",
+    "recognition": [
+      "体纺锤形，尾柄细具隆脊。",
+      "第二背鳍和臀鳍黄色。"
+    ],
+    "reproduction": "在热带产卵场产卵。",
+    "behavior": "长距离洄游，可维持体温高于水温。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Thunnus maccoyii",
+        "url": "https://www.fishbase.se/summary/145"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219720"
+      }
+    ]
+  },
+  "sp_euthynnus_affinis": {
+    "range": "印度—太平洋热带海域。",
+    "size": "最大全长约 1 米。",
+    "recognition": [
+      "背部具深色虫状或斜纹斑。",
+      "胸鳍和腹鳍基部之间有黑斑。"
+    ],
+    "reproduction": "在热带产卵。",
+    "behavior": "近岸至外海群游捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Euthynnus affinis",
+        "url": "https://www.fishbase.se/summary/96"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219708"
+      }
+    ]
+  },
+  "sp_sarda_sarda": {
+    "range": "大西洋两岸和地中海、黑海。",
+    "size": "最大全长约 80 厘米。",
+    "recognition": [
+      "体背具多条深色斜纹。",
+      "体纺锤形，尾柄细。"
+    ],
+    "reproduction": "在热带和亚热带产卵。",
+    "behavior": "洄游性群游捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Sarda sarda",
+        "url": "https://www.fishbase.se/summary/115"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127021"
+      }
+    ]
+  },
+  "sp_scomberomorus_cavalla": {
+    "range": "西大西洋，从美国到巴西。",
+    "size": "最大全长约 1.8 米。",
+    "recognition": [
+      "体侧具黄色至青铜色斑点。",
+      "侧线在第二背鳍后急剧下弯。"
+    ],
+    "reproduction": "在外海产卵。",
+    "behavior": "近岸至外海快速捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Scomberomorus cavalla",
+        "url": "https://www.fishbase.se/summary/120"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159340"
+      }
+    ]
+  },
+  "sp_rastrelliger_kanagurta": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 35 厘米。",
+    "recognition": [
+      "鳃耙细长如羽毛状。",
+      "体背具数条深色纵纹。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "近岸群游滤食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Rastrelliger kanagurta",
+        "url": "https://www.fishbase.se/summary/111"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127020"
+      }
+    ]
+  },
+  "sp_lepidocybium_flavobrunneum": {
+    "range": "全球热带至温带大洋中深层。",
+    "size": "最大全长约 2 米。",
+    "recognition": [
+      "体深褐延长，尾柄具两条隆脊。",
+      "鳞细小具棘感。"
+    ],
+    "reproduction": "在大洋产卵。",
+    "behavior": "中深层独游或小群捕食。",
+    "lookalike": "与油鱼（Ruvettus pretiosus）相似，异鳞蛇鲭尾柄隆脊更明显。",
+    "sources": [
+      {
+        "label": "FishBase · Lepidocybium flavobrunneum",
+        "url": "https://www.fishbase.se/summary/1042"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126863"
+      }
+    ]
+  },
+  "sp_ruvettus_pretiosus": {
+    "range": "全球热带至温带大洋中深层。",
+    "size": "最大全长约 2 米。",
+    "recognition": [
+      "体延长，皮肤粗糙具小棘鳞。",
+      "腹鳍和臀鳍位置靠后。"
+    ],
+    "reproduction": "在大洋产卵。",
+    "behavior": "中深层捕食者。",
+    "lookalike": "与异鳞蛇鲭相似，油鱼鳞更粗糙、尾柄隆脊较弱。",
+    "sources": [
+      {
+        "label": "FishBase · Ruvettus pretiosus",
+        "url": "https://www.fishbase.se/summary/1044"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126867"
+      }
+    ]
+  },
+  "sp_trichiurus_lepturus": {
+    "range": "全球热带至温带海域。",
+    "size": "最大全长约 2.3 米。",
+    "recognition": [
+      "体极延长如带，银白色。",
+      "口大具倒钩牙，无腹鳍和尾鳍（尾端尖细）。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "昼夜垂直移动，夜间上浮捕食。",
+    "lookalike": "与日本带鱼（Trichiurus japonicus）极相似，分类有争议。",
+    "sources": [
+      {
+        "label": "FishBase · Trichiurus lepturus",
+        "url": "https://www.fishbase.se/summary/1288"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127089"
+      }
+    ]
+  },
+  "sp_aphanopus_carbo": {
+    "range": "东大西洋大陆坡深水。",
+    "size": "最大全长约 1.7 米。",
+    "recognition": [
+      "体深黑延长如带。",
+      "尾鳍明显叉形（区别于带鱼属）。"
+    ],
+    "reproduction": "在深水產卵。",
+    "behavior": "深水中层捕食，昼夜垂直移动。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Aphanopus carbo",
+        "url": "https://www.fishbase.se/summary/646"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127085"
+      }
+    ]
+  },
+  "sp_sphyraena_jello": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 1.5 米。",
+    "recognition": [
+      "体侧具多条深色横带。",
+      "体延长梭形，口大具犬齿。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "近岸和礁区伏击捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Sphyraena jello",
+        "url": "https://www.fishbase.se/summary/4827"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212045"
+      }
+    ]
+  },
+  "sp_eleutheronema_tetradactylum": {
+    "range": "印度—西太平洋，中国沿海常见。",
+    "size": "最大全长约 2 米。",
+    "recognition": [
+      "胸鳍下方有四根游离丝状鳍条。",
+      "体延长银灰，吻圆钝突出。"
+    ],
+    "reproduction": "先雄后雌的性转变鱼类。",
+    "behavior": "近岸和河口底栖至中层觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Eleutheronema tetradactylum",
+        "url": "https://www.fishbase.se/summary/340"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280639"
+      }
+    ]
+  },
+  "sp_polynemus_paradiseus": {
+    "range": "印度—西太平洋河口和淡水下游。",
+    "size": "最大全长约 30 厘米。",
+    "recognition": [
+      "胸鳍下方五根游离鳍条极长如丝。",
+      "体银白延长。"
+    ],
+    "reproduction": "在河口产卵。",
+    "behavior": "河口和淡水下游底栖觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Polynemus paradiseus",
+        "url": "https://www.fishbase.se/summary/8318"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276918"
+      }
+    ]
+  },
+  "sp_centropomus_undecimalis": {
+    "range": "西大西洋，从美国到巴西。",
+    "size": "最大全长约 1.4 米。",
+    "recognition": [
+      "侧线黑色明显延伸到尾鳍后缘。",
+      "背鳍两枚分离，体银白。"
+    ],
+    "reproduction": "先雄后雌的性转变鱼类。",
+    "behavior": "河口和红树林伏击捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Centropomus undecimalis",
+        "url": "https://www.fishbase.se/summary/345"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280068"
+      }
+    ]
+  },
+  "sp_lates_niloticus": {
+    "range": "非洲尼罗河、乍得湖等流域，引入维多利亚湖。",
+    "size": "最大全长约 2 米，重可达 200 千克。",
+    "recognition": [
+      "体型巨大，口大上位。",
+      "体银灰，背鳍两枚。"
+    ],
+    "reproduction": "在浅水产卵。",
+    "behavior": "顶级淡水捕食者。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Lates niloticus",
+        "url": "https://www.fishbase.se/summary/347"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218165"
+      }
+    ]
+  },
+  "sp_siniperca_chuatsi": {
+    "range": "中国东部各大水系，从黑龙江到珠江。",
+    "size": "最大全长约 70 厘米。",
+    "recognition": [
+      "体高侧扁，具不规则深褐斑块。",
+      "口大，下颌突出，背鳍棘强。"
+    ],
+    "reproduction": "在夏季产漂流性卵。",
+    "behavior": "底栖伏击，专食活鱼。",
+    "lookalike": "与大眼鳜相似，鳜鱼体斑更大更不规则。",
+    "sources": [
+      {
+        "label": "FishBase · Siniperca chuatsi",
+        "url": "https://www.fishbase.se/summary/28054"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021545"
+      }
+    ]
+  },
+  "sp_coreoperca_herzi": {
+    "range": "朝鲜半岛和中国东北、华东部分溪流。",
+    "size": "最大全长约 20 厘米。",
+    "recognition": [
+      "体具数条深色横带。",
+      "鳞少，体较圆长。"
+    ],
+    "reproduction": "在春季产卵。",
+    "behavior": "喜清澈冷水溪流，底栖伏击。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Coreoperca herzi",
+        "url": "https://www.fishbase.se/summary/54792"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019258"
+      }
+    ]
+  },
+  "sp_sander_canadensis": {
+    "range": "北美密西西比河流域和五大湖。",
+    "size": "最大全长约 70 厘米。",
+    "recognition": [
+      "背鳍具数列黑色斑点。",
+      "体侧具深色鞍状斑。"
+    ],
+    "reproduction": "在春季浅水产卵。",
+    "behavior": "底栖至中层捕食，耐浑水。",
+    "lookalike": "与梭鲈（Sander vitreus）相似，加拿大梭鲈背鳍有黑斑列。",
+    "sources": [
+      {
+        "label": "FishBase · Sander canadensis",
+        "url": "https://www.fishbase.se/summary/3515"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=723270"
+      }
+    ]
+  },
+  "sp_etheostoma_caeruleum": {
+    "range": "北美东部密西西比河和五大湖流域。",
+    "size": "最大全长约 8 厘米。",
+    "recognition": [
+      "雄鱼体侧具蓝橙相间的横带。",
+      "体小细长，喜急流。"
+    ],
+    "reproduction": "在春季沙砾产卵。",
+    "behavior": "底栖于急流沙砾间觅食昆虫。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Etheostoma caeruleum",
+        "url": "https://www.fishbase.se/summary/3405"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022036"
+      }
+    ]
+  },
+  "sp_etheostoma_nigrum": {
+    "range": "北美东部广泛分布。",
+    "size": "最大全长约 7 厘米。",
+    "recognition": [
+      "体侧具 W 形或 X 形黑斑。",
+      "体小，喜沙底。"
+    ],
+    "reproduction": "在沙砾产卵，雄鱼护巢。",
+    "behavior": "底栖于沙底觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Etheostoma nigrum",
+        "url": "https://www.fishbase.se/summary/3445"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=590491"
+      }
+    ]
+  },
+  "sp_morone_americana": {
+    "range": "北美大西洋沿岸，从加拿大到南卡罗来纳。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "体银白侧扁。",
+      "背鳍棘部和软条部相连。"
+    ],
+    "reproduction": "在春季溯河产卵。",
+    "behavior": "河口和淡水群游觅食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Morone americana",
+        "url": "https://www.fishbase.se/summary/355"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151177"
+      }
+    ]
+  },
+  "sp_maccullochella_peelii": {
+    "range": "澳大利亚墨累—达令河流域。",
+    "size": "最大全长约 1.8 米，重可达 113 千克。",
+    "recognition": [
+      "体绿褐具大理石状斑驳。",
+      "口大，体粗壮。"
+    ],
+    "reproduction": "在春季产卵于硬物表面，雄鱼护卵。",
+    "behavior": "底栖伏击捕食者，寿命长。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Maccullochella peelii",
+        "url": "https://www.fishbase.se/summary/10311"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991273"
+      }
+    ]
+  },
+  "sp_macquaria_ambigua": {
+    "range": "澳大利亚墨累—达令河流域。",
+    "size": "最大全长约 70 厘米。",
+    "recognition": [
+      "体金黄至银灰。",
+      "背鳍棘部发达，体高侧扁。"
+    ],
+    "reproduction": "在春季洪水期产卵。",
+    "behavior": "底栖至中层捕食，依赖洪水繁殖。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Macquaria ambigua",
+        "url": "https://www.fishbase.se/summary/10312"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020364"
+      }
+    ]
+  },
+  "sp_toxotes_chatareus": {
+    "range": "印度—西太平洋河口和红树林。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "体侧具七个大黑斑。",
+      "口上位，背鳍后位。"
+    ],
+    "reproduction": "在河口产卵。",
+    "behavior": "表层喷水击落昆虫。",
+    "lookalike": "与射水鱼（Toxotes jaculatrix）相似，七星种体斑更大更多。",
+    "sources": [
+      {
+        "label": "FishBase · Toxotes chatareus",
+        "url": "https://www.fishbase.se/summary/8079"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283020"
+      }
+    ]
+  },
+  "sp_selenotoca_multifasciata": {
+    "range": "印度—西太平洋河口。",
+    "size": "最大全长约 25 厘米。",
+    "recognition": [
+      "体银白具多条深色横带。",
+      "体高侧扁，背鳍棘强。"
+    ],
+    "reproduction": "在河口产卵。",
+    "behavior": "河口群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Selenotoca multifasciata",
+        "url": "https://www.fishbase.se/summary/12257"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282750"
+      }
+    ]
+  },
+  "sp_microcanthus_strigatus": {
+    "range": "西太平洋和印度洋，澳大利亚到日本。",
+    "size": "最大全长约 25 厘米。",
+    "recognition": [
+      "体具五条黑色斜横带。",
+      "体高侧扁，背鳍棘强。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "岩礁和河口群游。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Microcanthus strigatus",
+        "url": "https://www.fishbase.se/summary/7804"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281558"
+      }
+    ]
+  },
+  "sp_bothus_lunatus": {
+    "range": "西大西洋热带，包括加勒比。",
+    "size": "最大全长约 45 厘米。",
+    "recognition": [
+      "体具蓝色环状斑和斑点。",
+      "两眼位于左侧，体卵圆扁平。"
+    ],
+    "reproduction": "在礁区产卵。",
+    "behavior": "底栖伏击，能随底质变色。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Bothus lunatus",
+        "url": "https://www.fishbase.se/summary/978"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274187"
+      }
+    ]
+  },
+  "sp_hippoglossus_stenolepis": {
+    "range": "北太平洋，从日本到加利福尼亚。",
+    "size": "最大全长可达 2.5 米以上，重可达 200 千克。",
+    "recognition": [
+      "体型巨大，两眼位于右侧。",
+      "尾鳍微凹，体灰褐。"
+    ],
+    "reproduction": "在冬季大陆坡产卵。",
+    "behavior": "底栖顶级捕食者，长距离洄游。",
+    "lookalike": "与大西洋庸鲽相似，分布区不同。",
+    "sources": [
+      {
+        "label": "FishBase · Hippoglossus stenolepis",
+        "url": "https://www.fishbase.se/summary/514"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274290"
+      }
+    ]
+  },
+  "sp_reinhardtius_hippoglossoides": {
+    "range": "北大西洋和北冰洋冷水深水。",
+    "size": "最大全长约 1.2 米。",
+    "recognition": [
+      "体深褐至黑。",
+      "两眼位置介于左右之间（偏左）。"
+    ],
+    "reproduction": "在深水產卵。",
+    "behavior": "底栖至中层冷水捕食。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Reinhardtius hippoglossoides",
+        "url": "https://www.fishbase.se/summary/516"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127144"
+      }
+    ]
+  },
+  "sp_platichthys_stellatus": {
+    "range": "北太平洋，从日本到加利福尼亚。",
+    "size": "最大全长约 90 厘米。",
+    "recognition": [
+      "体具星状骨板（粗糙斑点）。",
+      "背鳍和臀鳍具黑白相间横斑。"
+    ],
+    "reproduction": "在冬季近岸产卵。",
+    "behavior": "底栖，耐低盐，常入河口。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Platichthys stellatus",
+        "url": "https://www.fishbase.se/summary/4249"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154781"
+      }
+    ]
+  },
+  "sp_kareius_bicoloratus": {
+    "range": "西北太平洋，中国、朝鲜半岛和日本沿海。",
+    "size": "最大全长约 50 厘米。",
+    "recognition": [
+      "体侧具数行明显的骨板突。",
+      "体褐斑驳，两眼右侧。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖岩礁和沙底伏击。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Platichthys bicoloratus",
+        "url": "https://www.fishbase.se/summary/8557"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305689"
+      }
+    ]
+  },
+  "sp_buglossidium_luteum": {
+    "range": "东北大西洋和地中海。",
+    "size": "最大全长约 15 厘米。",
+    "recognition": [
+      "体型小，体黄褐。",
+      "背鳍和臀鳍具数列黑斑。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖埋沙。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Buglossidium luteum",
+        "url": "https://www.fishbase.se/summary/53"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127153"
+      }
+    ]
+  },
+  "sp_pardachirus_pavoninus": {
+    "range": "印度—西太平洋热带海域。",
+    "size": "最大全长约 25 厘米。",
+    "recognition": [
+      "体具多数镶边眼状斑。",
+      "体卵圆，两眼右侧。"
+    ],
+    "reproduction": "在近岸产卵。",
+    "behavior": "底栖埋沙。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Pardachirus pavoninus",
+        "url": "https://www.fishbase.se/summary/8271"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278364"
+      }
+    ]
+  },
+  "sp_siniperca_knerii": {
+    "range": "中国长江以南水系。",
+    "size": "最大全长约 40 厘米。",
+    "recognition": [
+      "眼明显大于鳜鱼。",
+      "体斑较细碎，体较高。"
+    ],
+    "reproduction": "在夏季产卵。",
+    "behavior": "底栖伏击捕食。",
+    "lookalike": "与鳜鱼相似，大眼鳜眼更大、体斑更细。",
+    "sources": [
+      {
+        "label": "FishBase · Siniperca knerii",
+        "url": "https://www.fishbase.se/summary/55170"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282798"
+      }
+    ]
+  },
+  "sp_parambassis_ranga": {
+    "range": "印度、缅甸、泰国等南亚东南亚淡水。",
+    "size": "最大全长约 8 厘米。",
+    "recognition": [
+      "体完全透明，骨骼内脏可见。",
+      "背鳍两个，体高侧扁。"
+    ],
+    "reproduction": "在水草上产卵。",
+    "behavior": "群游于中层。",
+    "lookalike": "",
+    "sources": [
+      {
+        "label": "FishBase · Parambassis ranga",
+        "url": "https://www.fishbase.se/summary/10130"
+      },
+      {
+        "label": "WoRMS 分类",
+        "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282072"
       }
     ]
   }

@@ -26,7 +26,7 @@
 
   function speciesCard(fish, isLead, displayName, openProfile) {
     const photo = window.FISH_PHOTOS[fish.id];
-    const profile = window.FISH_PROFILES[fish.id];
+    const profile = window.FISH_PROFILES?.[fish.id];
     const family = window.FISH_TAXONOMY[fish.id].family.name;
     const waters = fish.habitats.map(value => habitatNames[value]).filter(Boolean);
     const title = displayName(fish);
@@ -49,7 +49,7 @@
     const direction = element('span', 'fc-open', '→');
     direction.setAttribute('aria-hidden', 'true');
     nameRow.append(element('strong', 'fc-name', title), direction);
-    const cue = profile.recognition[0] || fish.feature;
+    const cue = profile?.recognition[0] || fish.feature;
     info.append(classification, nameRow, element('i', 'fc-latin', fish.latin), element('span', 'fc-cue', cue));
     card.append(frame, info);
     return card;

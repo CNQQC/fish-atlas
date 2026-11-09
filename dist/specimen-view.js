@@ -46,9 +46,7 @@
     const fishList = window.FISH_DATA;
     const byId = new Map(fishList.map(fish => [fish.id, fish]));
     const taxonomy = window.FISH_TAXONOMY;
-    const profiles = window.FISH_PROFILES;
     const photos = window.FISH_PHOTOS;
-    const families = window.FISH_FAMILIES || {};
     const displayName = options.name || (fish => fish.name);
     let current;
     let activeTab = 'recognition';
@@ -102,13 +100,14 @@
         <p>摄影 / ${escape(p.author)}</p>${p.note ? `<p>${escape(p.note)}</p>` : ''}${p.changes ? `<p>${escape(p.changes)}</p>` : ''}
         <details class="sp-image-info"><summary>查看照片记录</summary>${imageInfo}<div class="sp-credit-links">${originals.join('')}</div></details></div>`;
     }
-    function select(fish) {
+    function select(fish, force = false) {
       if (!fish || !byId.has(fish.id)) return;
       const changed = current?.id !== fish.id;
       current = fish;
-      if (!changed && container.firstElementChild) return;
+      if (!changed && !force && container.firstElementChild) return;
       const t = taxonomy[fish.id];
-      const traits = profiles[fish.id].recognition.slice(0, 2);
+      const profile = window.FISH_PROFILES?.[fish.id];
+      const traits = profile ? profile.recognition.slice(0, 2) : [fish.feature];
       container.innerHTML = `<article class="sp-quick" aria-label="${escape(displayName(fish))}快览">
         <div class="sp-quick-media">${photoButton(fish, 'sp-quick-photo')}<span class="sp-selected-label">${isGenusPhoto(fish) ? '同属代表照' : '当前物种'}</span></div>
         <div class="sp-quick-body">
@@ -120,7 +119,7 @@
         </div></article>`;
     }
     function photoPane(fish) {
-      const profile = profiles[fish.id];
+      const profile = window.FISH_PROFILES[fish.id];
       const formalName = displayName(fish) !== fish.name ? `<p class="sp-formal">${escape(fish.name)}</p>` : '';
       return `<aside class="sp-dossier">
         ${photoButton(fish, 'sp-dossier-photo')}
@@ -140,13 +139,13 @@
     }
     function references(fish) {
       const t = taxonomy[fish.id];
-      const p = profiles[fish.id];
+      const p = window.FISH_PROFILES[fish.id];
       const extended = (p.sources || []).map(source => `<li>${link(source.url, source.label)}</li>`).join('');
       return section('分类与物种资料', `<ul class="sp-reference-list"><li>${link(t.source, '七级分类记录')}</li><li>${link(fish.source, '物种资料页')}</li></ul>`) +
         section('科普资料', `<ul class="sp-reference-list">${extended}</ul>`) + section('照片与许可', photoCredits(fish));
     }
     function tabContent(fish) {
-      const p = profiles[fish.id];
+      const p = window.FISH_PROFILES[fish.id];
       const t = taxonomy[fish.id];
       if (activeTab === 'taxonomy') {
         const path = fish.path?.join(' › ');
@@ -164,7 +163,7 @@
       const extra = simpleText(fish.feature) !== simpleText(cues.join('')) ? `<p class="sp-lede">${escape(fish.feature)}</p>` : '';
       const lookalike = p.lookalike ? section('相似鱼辨别', `<p>${escape(p.lookalike)}</p>`) : '';
       const myth = fish.myth && simpleText(fish.myth) !== simpleText(p.lookalike) ? section('容易混淆的地方', `<p>${escape(fish.myth)}</p>`) : '';
-      const kin = families[t.family.latin];
+      const kin = (window.FISH_FAMILIES || {})[t.family.latin];
       const family = kin ? section(`${t.family.name}的共同特征`, `<p class="sp-lede">${escape(kin.summary)}</p><ul class="sp-cues">${kin.traits.map(trait => `<li>${escape(trait)}</li>`).join('')}</ul>`) : '';
       return section('辨认要点', extra + `<ul class="sp-cues">${cues.map(cue => `<li>${escape(cue)}</li>`).join('')}</ul>`) + family + lookalike + myth;
     }
@@ -187,8 +186,9 @@
           <div class="sp-pane" id="${unique}-pane" role="tabpanel" tabindex="0"></div></div></div>`;
       renderTab();
     }
-    function open(fish) {
+    async function open(fish) {
       if (!fish || !byId.has(fish.id)) return;
+      await options.ensureData?.();
       select(fish);
       activeTab = 'recognition';
       renderRecord();
@@ -209,7 +209,8 @@
         <details class="sp-source-entry"><summary><span><strong>${escape(displayName(fish))}</strong><i lang="la">${escape(fish.latin)}</i></span><span class="sp-disclosure" aria-hidden="true">⌄</span></summary>
           <div class="sp-source-entry-body">${references(fish)}</div></details>`).join('') : '<p class="sp-no-match">没有匹配的鱼种。</p>';
     }
-    function sources() {
+    async function sources() {
+      await options.ensureData?.();
       sourceBook.innerHTML = `<div class="sp-dialog-header"><h2>资料与图片来源</h2>${closeButton('关闭来源')}</div>
         <div class="sp-source-shell"><p class="sp-method">七级分类采用 WoRMS 收录的 FishBase 分类记录，省略中间阶元。照片的摄影者、许可和处理说明可按鱼种查看。</p>
           <div class="sp-source-tools"><label><span>查找来源</span><input type="search" placeholder="鱼名、别名或学名" autocomplete="off"></label><span class="sp-source-count" aria-live="polite"></span></div>

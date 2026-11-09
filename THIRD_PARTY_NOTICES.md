@@ -6,7 +6,7 @@ The MIT grant covers original interface code and original documentation only. It
 
 ## 照片 / Photographs
 
-全部 627 条图片记录保存在 [`dist/photos-data.js`](dist/photos-data.js) 与 [`dist/assets/photos.json`](dist/assets/photos.json)。可阅读的完整清单见 [PHOTO_CREDITS.md](docs/PHOTO_CREDITS.md)。每条记录包含作者、原始页面、许可证及已知的修改说明。网页档案也展示这些信息。
+全部 832 条图片记录保存在 [`dist/photos-data.js`](dist/photos-data.js) 与 [`dist/assets/photos.json`](dist/assets/photos.json)。可阅读的完整清单见 [PHOTO_CREDITS.md](docs/PHOTO_CREDITS.md)。每条记录包含作者、原始页面、许可证及已知的修改说明。网页档案也展示这些信息。
 
 Each photograph retains its own license. Preserve the author, source, license link and modification notice when redistributing it. Some licenses require attribution or share-alike terms. Review the original image page for the governing terms and any updates.
 
@@ -51,3 +51,7 @@ README screenshots show the actual application. Photographs embedded in them ret
 ## 致谢 / Acknowledgements
 
 感谢照片作者、Wikimedia Commons 与 iNaturalist 社区，以及 WoRMS、FishBase 和各资料机构的维护者。链接与署名只用于说明内容出处，不表示相关机构对本项目作出背书。
+
+本次新增的 204 篇中文档案（expansion-7）参考 FishBase（Froese & Pauly 主编，2026 年 11 月查阅）与 WoRMS 分类记录，并作中文摘编；FishBase 资料适用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。照片来自 Wikimedia Commons，许可见图片署名清单；新增照片仅选用 CC0、公共领域、CC BY 与 CC BY-SA。
+
+The 204 profiles in this addition (expansion-7) summarize species facts from FishBase (Froese & Pauly, eds., accessed November 2026) and WoRMS taxonomy in Chinese. FishBase data carry CC BY-NC 4.0. Photographs are from Wikimedia Commons under CC0, public domain, CC BY or CC BY-SA; see the photo credits list.

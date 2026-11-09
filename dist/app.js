@@ -4,7 +4,6 @@
   const byId = id => document.getElementById(id);
   const fish = window.FISH_DATA;
   const taxonomy = window.FISH_TAXONOMY;
-  const profiles = window.FISH_PROFILES;
   const photos = window.FISH_PHOTOS;
   const fishById = new Map(fish.map(item => [item.id, item]));
   const ranks = ['kingdom', 'phylum', 'class', 'order', 'family', 'genus', 'species'];
@@ -39,12 +38,16 @@
     return String(text || '').normalize('NFKC').trim().toLowerCase();
   }
 
-  const searchIndex = new Map(fish.map(item => {
-    const groups = ranks.map(rank => taxonomy[item.id][rank]);
-    const terms = [name(item), item.name, item.latin, item.aliases, profiles[item.id].range];
-    groups.forEach(group => terms.push(group.name, group.latin));
-    return [item.id, normalized(terms.join(' '))];
-  }));
+  function buildSearchIndex() {
+    const profiles = window.FISH_PROFILES;
+    return new Map(fish.map(item => {
+      const groups = ranks.map(rank => taxonomy[item.id][rank]);
+      const terms = [name(item), item.name, item.latin, item.aliases, profiles?.[item.id]?.range];
+      groups.forEach(group => terms.push(group.name, group.latin));
+      return [item.id, normalized(terms.join(' '))];
+    }));
+  }
+  let searchIndex = buildSearchIndex();
 
   function matches(query) {
     const tokens = normalized(query).split(/\s+/).filter(Boolean);
@@ -79,8 +82,35 @@
   }
 
   const tree = window.createAtlasTree(byId('atlas-tree'), { name, onSelect: selectInTree });
-  const specimen = window.createSpecimenView(byId('specimen-panel'), { name, onSelect: selectFromProfile, onLocate: locateFish });
+  const specimen = window.createSpecimenView(byId('specimen-panel'), { name, onSelect: selectFromProfile, onLocate: locateFish, ensureData: ensureProfileData });
   const catalog = window.createAtlasCatalog(byId('atlas-catalog'), { name, onOpen: openProfile });
+
+  // 档案与科特征不参与首屏渲染，空闲时预取，打开档案前确保就绪。
+  const scriptLoads = new Map();
+  function loadData(src) {
+    if (!scriptLoads.has(src)) {
+      scriptLoads.set(src, new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.src = src;
+        script.onload = resolve;
+        script.onerror = () => { scriptLoads.delete(src); reject(new Error('加载失败：' + src)); };
+        document.head.append(script);
+      }));
+    }
+    return scriptLoads.get(src);
+  }
+  let profileData;
+  function ensureProfileData() {
+    if (!profileData) {
+      profileData = Promise.all([loadData('profiles.js?v=832-1'), loadData('families.js?v=832-1')]).then(() => {
+        searchIndex = buildSearchIndex();
+        if (state.view === 'tree') specimen.select(fishById.get(state.selected), true);
+        else renderCatalog(false);
+      });
+      profileData.catch(() => { profileData = null; });
+    }
+    return profileData;
+  }
 
   function saveLocation(push = false) {
     const url = new URL(window.location.href);
@@ -131,13 +161,13 @@
     specimen.select(fishById.get(state.selected));
   }
 
-  function renderCatalog() {
+  function renderCatalog(resetPage = true) {
     const items = matches(state.query).filter(item =>
       (!state.recent || item.collection === latestCollection) &&
       (state.water === 'all' || item.habitats.includes(state.water))
     );
     byId('recent-only').checked = state.recent;
-    catalog.update(items, true);
+    catalog.update(items, resetPage);
     byId('catalog-query').textContent = state.query ? '搜索 “' + state.query + '”' : '';
     byId('water-filters').querySelectorAll('button').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.water === state.water));
@@ -372,4 +402,6 @@
 
   prepareControls();
   readLocation();
+  const idle = window.requestIdleCallback || (callback => setTimeout(callback, 300));
+  idle(() => ensureProfileData().catch(() => {}), { timeout: 1500 });
 })();

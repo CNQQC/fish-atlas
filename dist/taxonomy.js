@@ -19463,5 +19463,6360 @@ window.FISH_TAXONOMY = {
       "latin": "Polypterus weeksii"
     },
     "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019148"
+  },
+  "sp_megachasma_pelagios": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "鼠鲨目",
+      "latin": "Lamniformes"
+    },
+    "family": {
+      "name": "巨口鲨科",
+      "latin": "Megachasmidae"
+    },
+    "genus": {
+      "name": "Megachasma属",
+      "latin": "Megachasma"
+    },
+    "species": {
+      "name": "巨口鲨",
+      "latin": "Megachasma pelagios"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281542"
+  },
+  "sp_mitsukurina_owstoni": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "鼠鲨目",
+      "latin": "Lamniformes"
+    },
+    "family": {
+      "name": "尖吻鲛科",
+      "latin": "Mitsukurinidae"
+    },
+    "genus": {
+      "name": "Mitsukurina属",
+      "latin": "Mitsukurina"
+    },
+    "species": {
+      "name": "欧氏尖吻鲛",
+      "latin": "Mitsukurina owstoni"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105842"
+  },
+  "sp_lamna_ditropis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "鼠鲨目",
+      "latin": "Lamniformes"
+    },
+    "family": {
+      "name": "鼠鲨科",
+      "latin": "Lamnidae"
+    },
+    "genus": {
+      "name": "鼠鲨属",
+      "latin": "Lamna"
+    },
+    "species": {
+      "name": "鲑鲨",
+      "latin": "Lamna ditropis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271421"
+  },
+  "sp_carcharhinus_falciformis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "真鲨目",
+      "latin": "Carcharhiniformes"
+    },
+    "family": {
+      "name": "真鲨科",
+      "latin": "Carcharhinidae"
+    },
+    "genus": {
+      "name": "真鲨属",
+      "latin": "Carcharhinus"
+    },
+    "species": {
+      "name": "镰形真鲨",
+      "latin": "Carcharhinus falciformis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105789"
+  },
+  "sp_sphyrna_zygaena": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "真鲨目",
+      "latin": "Carcharhiniformes"
+    },
+    "family": {
+      "name": "双髻鲨科",
+      "latin": "Sphyrnidae"
+    },
+    "genus": {
+      "name": "Sphyrna属",
+      "latin": "Sphyrna"
+    },
+    "species": {
+      "name": "平滑锤头鲨",
+      "latin": "Sphyrna zygaena"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105819"
+  },
+  "sp_alopias_superciliosus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "鼠鲨目",
+      "latin": "Lamniformes"
+    },
+    "family": {
+      "name": "长尾鲨科",
+      "latin": "Alopiidae"
+    },
+    "genus": {
+      "name": "长尾鲨属",
+      "latin": "Alopias"
+    },
+    "species": {
+      "name": "深海长尾鲨",
+      "latin": "Alopias superciliosus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105835"
+  },
+  "sp_pristis_pristis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "犁头鳐目",
+      "latin": "Rhinopristiformes"
+    },
+    "family": {
+      "name": "锯鳐科",
+      "latin": "Pristidae"
+    },
+    "genus": {
+      "name": "Pristis属",
+      "latin": "Pristis"
+    },
+    "species": {
+      "name": "小齿锯鳐",
+      "latin": "Pristis pristis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105849"
+  },
+  "sp_rhinobatos_rhinobatos": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "犁头鳐目",
+      "latin": "Rhinopristiformes"
+    },
+    "family": {
+      "name": "犁头鳐科",
+      "latin": "Rhinobatidae"
+    },
+    "genus": {
+      "name": "Rhinobatos属",
+      "latin": "Rhinobatos"
+    },
+    "species": {
+      "name": "圆犁头鳐",
+      "latin": "Rhinobatos rhinobatos"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105898"
+  },
+  "sp_himantura_uarnak": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "鲼形目",
+      "latin": "Myliobatiformes"
+    },
+    "family": {
+      "name": "魟科",
+      "latin": "Dasyatidae"
+    },
+    "genus": {
+      "name": "Himantura属",
+      "latin": "Himantura"
+    },
+    "species": {
+      "name": "花点魟",
+      "latin": "Himantura uarnak"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105854"
+  },
+  "sp_pastinachus_sephen": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "板鳃纲",
+      "latin": "Elasmobranchii"
+    },
+    "order": {
+      "name": "鲼形目",
+      "latin": "Myliobatiformes"
+    },
+    "family": {
+      "name": "魟科",
+      "latin": "Dasyatidae"
+    },
+    "genus": {
+      "name": "Pastinachus属",
+      "latin": "Pastinachus"
+    },
+    "species": {
+      "name": "牛尾魟",
+      "latin": "Pastinachus sephen"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217419"
+  },
+  "sp_muraena_helena": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "海鳝科",
+      "latin": "Muraenidae"
+    },
+    "genus": {
+      "name": "Muraena属",
+      "latin": "Muraena"
+    },
+    "species": {
+      "name": "地中海裸胸鳝",
+      "latin": "Muraena helena"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126303"
+  },
+  "sp_rhinomuraena_quaesita": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "海鳝科",
+      "latin": "Muraenidae"
+    },
+    "genus": {
+      "name": "Rhinomuraena属",
+      "latin": "Rhinomuraena"
+    },
+    "species": {
+      "name": "五彩鳗",
+      "latin": "Rhinomuraena quaesita"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217529"
+  },
+  "sp_enchelycore_pardalis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "海鳝科",
+      "latin": "Muraenidae"
+    },
+    "genus": {
+      "name": "Enchelycore属",
+      "latin": "Enchelycore"
+    },
+    "species": {
+      "name": "豹纹勾吻鳝",
+      "latin": "Enchelycore pardalis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217472"
+  },
+  "sp_conger_myriaster": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "糯鳗科",
+      "latin": "Congridae"
+    },
+    "genus": {
+      "name": "康吉鳗属",
+      "latin": "Conger"
+    },
+    "species": {
+      "name": "星康吉鳗",
+      "latin": "Conger myriaster"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271745"
+  },
+  "sp_gorgasia_preclara": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "糯鳗科",
+      "latin": "Congridae"
+    },
+    "genus": {
+      "name": "Gorgasia属",
+      "latin": "Gorgasia"
+    },
+    "species": {
+      "name": "华丽园鳗",
+      "latin": "Gorgasia preclara"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277881"
+  },
+  "sp_myrichthys_colubrinus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "蛇鳗科",
+      "latin": "Ophichthidae"
+    },
+    "genus": {
+      "name": "Myrichthys属",
+      "latin": "Myrichthys"
+    },
+    "species": {
+      "name": "斑竹花蛇鳗",
+      "latin": "Myrichthys colubrinus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217579"
+  },
+  "sp_muraenesox_cinereus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "海鳗科",
+      "latin": "Muraenesocidae"
+    },
+    "genus": {
+      "name": "Muraenesox属",
+      "latin": "Muraenesox"
+    },
+    "species": {
+      "name": "海鳗",
+      "latin": "Muraenesox cinereus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126296"
+  },
+  "sp_anguilla_australis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "鳗鲡科",
+      "latin": "Anguillidae"
+    },
+    "genus": {
+      "name": "鳗鲡属",
+      "latin": "Anguilla"
+    },
+    "species": {
+      "name": "澳洲鳗鲡",
+      "latin": "Anguilla australis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293541"
+  },
+  "sp_anguilla_reinhardtii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鳗鲡目",
+      "latin": "Anguilliformes"
+    },
+    "family": {
+      "name": "鳗鲡科",
+      "latin": "Anguillidae"
+    },
+    "genus": {
+      "name": "鳗鲡属",
+      "latin": "Anguilla"
+    },
+    "species": {
+      "name": "雷氏鳗鲡",
+      "latin": "Anguilla reinhardtii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271711"
+  },
+  "sp_elops_saurus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "海鲢目",
+      "latin": "Elopiformes"
+    },
+    "family": {
+      "name": "海鲢科",
+      "latin": "Elopidae"
+    },
+    "genus": {
+      "name": "Elops属",
+      "latin": "Elops"
+    },
+    "species": {
+      "name": "海鲢",
+      "latin": "Elops saurus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157875"
+  },
+  "sp_albula_vulpes": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "北梭鱼目",
+      "latin": "Albuliformes"
+    },
+    "family": {
+      "name": "北梭鱼科",
+      "latin": "Albulidae"
+    },
+    "genus": {
+      "name": "Albula属",
+      "latin": "Albula"
+    },
+    "species": {
+      "name": "北梭鱼",
+      "latin": "Albula vulpes"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212256"
+  },
+  "sp_tenualosa_ilisha": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "鰶科",
+      "latin": "Dorosomatidae"
+    },
+    "genus": {
+      "name": "Tenualosa属",
+      "latin": "Tenualosa"
+    },
+    "species": {
+      "name": "云鲥",
+      "latin": "Tenualosa ilisha"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278568"
+  },
+  "sp_clupea_pallasii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "鲱科",
+      "latin": "Clupeidae"
+    },
+    "genus": {
+      "name": "鲱属",
+      "latin": "Clupea"
+    },
+    "species": {
+      "name": "太平洋鲱",
+      "latin": "Clupea pallasii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151159"
+  },
+  "sp_sardinops_sagax": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "西鲱科",
+      "latin": "Alosidae"
+    },
+    "genus": {
+      "name": "Sardinops属",
+      "latin": "Sardinops"
+    },
+    "species": {
+      "name": "南美拟沙瑙鱼",
+      "latin": "Sardinops sagax"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217452"
+  },
+  "sp_sprattus_sprattus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "鲱科",
+      "latin": "Clupeidae"
+    },
+    "genus": {
+      "name": "Sprattus属",
+      "latin": "Sprattus"
+    },
+    "species": {
+      "name": "欧洲鲱",
+      "latin": "Sprattus sprattus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126425"
+  },
+  "sp_alosa_alosa": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "西鲱科",
+      "latin": "Alosidae"
+    },
+    "genus": {
+      "name": "Alosa属",
+      "latin": "Alosa"
+    },
+    "species": {
+      "name": "西鲱",
+      "latin": "Alosa alosa"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126413"
+  },
+  "sp_engraulis_ringens": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "鳀科",
+      "latin": "Engraulidae"
+    },
+    "genus": {
+      "name": "鳀属",
+      "latin": "Engraulis"
+    },
+    "species": {
+      "name": "秘鲁鳀",
+      "latin": "Engraulis ringens"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272287"
+  },
+  "sp_setipinna_taty": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "鳀科",
+      "latin": "Engraulidae"
+    },
+    "genus": {
+      "name": "Setipinna属",
+      "latin": "Setipinna"
+    },
+    "species": {
+      "name": "黄鲫",
+      "latin": "Setipinna taty"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282768"
+  },
+  "sp_chirocentrus_dorab": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲱形目",
+      "latin": "Clupeiformes"
+    },
+    "family": {
+      "name": "宝刀鱼科",
+      "latin": "Chirocentridae"
+    },
+    "genus": {
+      "name": "Chirocentrus属",
+      "latin": "Chirocentrus"
+    },
+    "species": {
+      "name": "宝刀鱼",
+      "latin": "Chirocentrus dorab"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212257"
+  },
+  "sp_osteoglossum_ferreirai": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "骨舌鱼科",
+      "latin": "Osteoglossidae"
+    },
+    "genus": {
+      "name": "Osteoglossum属",
+      "latin": "Osteoglossum"
+    },
+    "species": {
+      "name": "黑龙鱼",
+      "latin": "Osteoglossum ferreirai"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1007536"
+  },
+  "sp_scleropages_jardinii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "骨舌鱼科",
+      "latin": "Osteoglossidae"
+    },
+    "genus": {
+      "name": "硬仆骨舌鱼属",
+      "latin": "Scleropages"
+    },
+    "species": {
+      "name": "澳洲龙鱼",
+      "latin": "Scleropages jardinii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991306"
+  },
+  "sp_heterotis_niloticus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "Arapaimidae科",
+      "latin": "Arapaimidae"
+    },
+    "genus": {
+      "name": "Heterotis属",
+      "latin": "Heterotis"
+    },
+    "species": {
+      "name": "非洲龙鱼",
+      "latin": "Heterotis niloticus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=581703"
+  },
+  "sp_notopterus_notopterus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "弓背鱼科",
+      "latin": "Notopteridae"
+    },
+    "genus": {
+      "name": "Notopterus属",
+      "latin": "Notopterus"
+    },
+    "species": {
+      "name": "弓背鱼",
+      "latin": "Notopterus notopterus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281795"
+  },
+  "sp_chitala_chitala": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "弓背鱼科",
+      "latin": "Notopteridae"
+    },
+    "genus": {
+      "name": "Chitala属",
+      "latin": "Chitala"
+    },
+    "species": {
+      "name": "驼背鱼",
+      "latin": "Chitala chitala"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026796"
+  },
+  "sp_gymnarchus_niloticus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "裸臀鱼科",
+      "latin": "Gymnarchidae"
+    },
+    "genus": {
+      "name": "Gymnarchus属",
+      "latin": "Gymnarchus"
+    },
+    "species": {
+      "name": "裸臀鱼",
+      "latin": "Gymnarchus niloticus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022677"
+  },
+  "sp_mormyrus_rume": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "骨舌鱼目",
+      "latin": "Osteoglossiformes"
+    },
+    "family": {
+      "name": "象鼻鱼科",
+      "latin": "Mormyridae"
+    },
+    "genus": {
+      "name": "Mormyrus属",
+      "latin": "Mormyrus"
+    },
+    "species": {
+      "name": "长颌鱼",
+      "latin": "Mormyrus rume"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018696"
+  },
+  "sp_hiodon_alosoides": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "月眼鱼目",
+      "latin": "Hiodontiformes"
+    },
+    "family": {
+      "name": "月眼鱼科",
+      "latin": "Hiodontidae"
+    },
+    "genus": {
+      "name": "Hiodon属",
+      "latin": "Hiodon"
+    },
+    "species": {
+      "name": "金眼鱼",
+      "latin": "Hiodon alosoides"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=567532"
+  },
+  "sp_eigenmannia_virescens": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "裸背电鳗目",
+      "latin": "Gymnotiformes"
+    },
+    "family": {
+      "name": "玻璃电鳗科",
+      "latin": "Sternopygidae"
+    },
+    "genus": {
+      "name": "Eigenmannia属",
+      "latin": "Eigenmannia"
+    },
+    "species": {
+      "name": "透明线翎电鳗",
+      "latin": "Eigenmannia virescens"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021874"
+  },
+  "sp_apteronotus_albifrons": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "裸背电鳗目",
+      "latin": "Gymnotiformes"
+    },
+    "family": {
+      "name": "裸背电鳗科",
+      "latin": "Apteronotidae"
+    },
+    "genus": {
+      "name": "Apteronotus属",
+      "latin": "Apteronotus"
+    },
+    "species": {
+      "name": "黑魔鬼刀",
+      "latin": "Apteronotus albifrons"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022974"
+  },
+  "sp_gymnotus_carapo": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "裸背电鳗目",
+      "latin": "Gymnotiformes"
+    },
+    "family": {
+      "name": "裸臀电鳗科",
+      "latin": "Gymnotidae"
+    },
+    "genus": {
+      "name": "Gymnotus属",
+      "latin": "Gymnotus"
+    },
+    "species": {
+      "name": "带纹电鳗",
+      "latin": "Gymnotus carapo"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020602"
+  },
+  "sp_pangasianodon_gigas": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "Pangasiidae科",
+      "latin": "Pangasiidae"
+    },
+    "genus": {
+      "name": "Pangasianodon属",
+      "latin": "Pangasianodon"
+    },
+    "species": {
+      "name": "巨鲇",
+      "latin": "Pangasianodon gigas"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014277"
+  },
+  "sp_pangasius_pangasius": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "Pangasiidae科",
+      "latin": "Pangasiidae"
+    },
+    "genus": {
+      "name": "Pangasius属",
+      "latin": "Pangasius"
+    },
+    "species": {
+      "name": "巴丁鱼",
+      "latin": "Pangasius pangasius"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281982"
+  },
+  "sp_leiocassis_longirostris": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "鲿科",
+      "latin": "Bagridae"
+    },
+    "genus": {
+      "name": "Leiocassis属",
+      "latin": "Leiocassis"
+    },
+    "species": {
+      "name": "长吻鮠",
+      "latin": "Tachysurus dumerili"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1420786"
+  },
+  "sp_hemibagrus_wyckioides": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "鲿科",
+      "latin": "Bagridae"
+    },
+    "genus": {
+      "name": "Hemibagrus属",
+      "latin": "Hemibagrus"
+    },
+    "species": {
+      "name": "红尾护头鲿",
+      "latin": "Hemibagrus wyckioides"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014275"
+  },
+  "sp_clarias_batrachus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "胡子鲶科",
+      "latin": "Clariidae"
+    },
+    "genus": {
+      "name": "Clarias属",
+      "latin": "Clarias"
+    },
+    "species": {
+      "name": "胡鲇",
+      "latin": "Clarias batrachus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280201"
+  },
+  "sp_heteropneustes_fossilis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "囊鳃鲇科",
+      "latin": "Heteropneustidae"
+    },
+    "genus": {
+      "name": "Heteropneustes属",
+      "latin": "Heteropneustes"
+    },
+    "species": {
+      "name": "囊鳃鲇",
+      "latin": "Heteropneustes fossilis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281072"
+  },
+  "sp_malapterurus_electricus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "电鲇科",
+      "latin": "Malapteruridae"
+    },
+    "genus": {
+      "name": "Malapterurus属",
+      "latin": "Malapterurus"
+    },
+    "species": {
+      "name": "电鲇",
+      "latin": "Malapterurus electricus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023004"
+  },
+  "sp_synodontis_multipunctatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "倒立鲶科",
+      "latin": "Mochokidae"
+    },
+    "genus": {
+      "name": "歧须鮠属",
+      "latin": "Synodontis"
+    },
+    "species": {
+      "name": "多点歧须鲿",
+      "latin": "Synodontis multipunctatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019139"
+  },
+  "sp_platydoras_armatulus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "陶乐鲇科",
+      "latin": "Doradidae"
+    },
+    "genus": {
+      "name": "Platydoras属",
+      "latin": "Platydoras"
+    },
+    "species": {
+      "name": "条纹盾皮鲇",
+      "latin": "Platydoras armatulus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022364"
+  },
+  "sp_pseudoplatystoma_fasciatum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "长须鲶科",
+      "latin": "Pimelodidae"
+    },
+    "genus": {
+      "name": "Pseudoplatystoma属",
+      "latin": "Pseudoplatystoma"
+    },
+    "species": {
+      "name": "条纹鸭嘴鲇",
+      "latin": "Pseudoplatystoma fasciatum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=874261"
+  },
+  "sp_pseudoplatystoma_corruscans": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "长须鲶科",
+      "latin": "Pimelodidae"
+    },
+    "genus": {
+      "name": "Pseudoplatystoma属",
+      "latin": "Pseudoplatystoma"
+    },
+    "species": {
+      "name": "斑点鸭嘴鲇",
+      "latin": "Pseudoplatystoma corruscans"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026889"
+  },
+  "sp_hypostomus_plecostomus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "骨甲鲶科",
+      "latin": "Loricariidae"
+    },
+    "genus": {
+      "name": "Hypostomus属",
+      "latin": "Hypostomus"
+    },
+    "species": {
+      "name": "下口鲇",
+      "latin": "Hypostomus plecostomus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=862544"
+  },
+  "sp_otocinclus_vittatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "骨甲鲶科",
+      "latin": "Loricariidae"
+    },
+    "genus": {
+      "name": "Otocinclus属",
+      "latin": "Otocinclus"
+    },
+    "species": {
+      "name": "小精灵鱼",
+      "latin": "Otocinclus vittatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018560"
+  },
+  "sp_corydoras_panda": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "美鲇科",
+      "latin": "Callichthyidae"
+    },
+    "genus": {
+      "name": "Corydoras属",
+      "latin": "Corydoras"
+    },
+    "species": {
+      "name": "熊猫鼠",
+      "latin": "Corydoras panda"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013132"
+  },
+  "sp_corydoras_sterbai": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "美鲇科",
+      "latin": "Callichthyidae"
+    },
+    "genus": {
+      "name": "Corydoras属",
+      "latin": "Corydoras"
+    },
+    "species": {
+      "name": "斯特巴鼠",
+      "latin": "Corydoras sterbai"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1007681"
+  },
+  "sp_farlowella_acus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "骨甲鲶科",
+      "latin": "Loricariidae"
+    },
+    "genus": {
+      "name": "Farlowella属",
+      "latin": "Farlowella"
+    },
+    "species": {
+      "name": "管吻鲇",
+      "latin": "Farlowella acus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021664"
+  },
+  "sp_vandellia_cirrhosa": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "毛鼻鲇科",
+      "latin": "Trichomycteridae"
+    },
+    "genus": {
+      "name": "Vandellia属",
+      "latin": "Vandellia"
+    },
+    "species": {
+      "name": "寄生鲇",
+      "latin": "Vandellia cirrhosa"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019237"
+  },
+  "sp_chaca_chaca": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "蟾胡鲇科",
+      "latin": "Chacidae"
+    },
+    "genus": {
+      "name": "Chaca属",
+      "latin": "Chaca"
+    },
+    "species": {
+      "name": "蟾胡鲇",
+      "latin": "Chaca chaca"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026888"
+  },
+  "sp_bunocephalus_coracoideus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "班卓鲇科",
+      "latin": "Aspredinidae"
+    },
+    "genus": {
+      "name": "Bunocephalus属",
+      "latin": "Bunocephalus"
+    },
+    "species": {
+      "name": "班卓琴鲇",
+      "latin": "Bunocephalus coracoideus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014682"
+  },
+  "sp_pylodictis_olivaris": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲇形目",
+      "latin": "Siluriformes"
+    },
+    "family": {
+      "name": "鮰科",
+      "latin": "Ictaluridae"
+    },
+    "genus": {
+      "name": "Pylodictis属",
+      "latin": "Pylodictis"
+    },
+    "species": {
+      "name": "扁头鲇",
+      "latin": "Pylodictis olivaris"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=594798"
+  },
+  "sp_serrasalmus_rhombeus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "锯脂鲤科",
+      "latin": "Serrasalmidae"
+    },
+    "genus": {
+      "name": "Serrasalmus属",
+      "latin": "Serrasalmus"
+    },
+    "species": {
+      "name": "黑食人鱼",
+      "latin": "Serrasalmus rhombeus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013571"
+  },
+  "sp_piaractus_mesopotamicus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "锯脂鲤科",
+      "latin": "Serrasalmidae"
+    },
+    "genus": {
+      "name": "Piaractus属",
+      "latin": "Piaractus"
+    },
+    "species": {
+      "name": "短盖肥脂鲤",
+      "latin": "Piaractus mesopotamicus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019322"
+  },
+  "sp_metynnis_argenteus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "锯脂鲤科",
+      "latin": "Serrasalmidae"
+    },
+    "genus": {
+      "name": "Metynnis属",
+      "latin": "Metynnis"
+    },
+    "species": {
+      "name": "银板鱼",
+      "latin": "Metynnis argenteus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016606"
+  },
+  "sp_salminus_brasiliensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "鲑脂鲤科",
+      "latin": "Bryconidae"
+    },
+    "genus": {
+      "name": "Salminus属",
+      "latin": "Salminus"
+    },
+    "species": {
+      "name": "黄金河虎",
+      "latin": "Salminus brasiliensis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016624"
+  },
+  "sp_hydrolycus_scomberoides": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "犬齿脂鲤科",
+      "latin": "Cynodontidae"
+    },
+    "genus": {
+      "name": "Hydrolycus属",
+      "latin": "Hydrolycus"
+    },
+    "species": {
+      "name": "吸血鬼鱼",
+      "latin": "Hydrolycus scomberoides"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020901"
+  },
+  "sp_hoplias_malabaricus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "虎脂鲤科",
+      "latin": "Erythrinidae"
+    },
+    "genus": {
+      "name": "Hoplias属",
+      "latin": "Hoplias"
+    },
+    "species": {
+      "name": "虎脂鲤",
+      "latin": "Hoplias malabaricus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=874263"
+  },
+  "sp_gasteropelecus_sternicla": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "胸斧鱼科",
+      "latin": "Gasteropelecidae"
+    },
+    "genus": {
+      "name": "Gasteropelecus属",
+      "latin": "Gasteropelecus"
+    },
+    "species": {
+      "name": "银斧鱼",
+      "latin": "Gasteropelecus sternicla"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023060"
+  },
+  "sp_hyphessobrycon_amandae": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "Acestrorhamphidae 科",
+      "latin": "Acestrorhamphidae"
+    },
+    "genus": {
+      "name": "鲃脂鲤属",
+      "latin": "Hyphessobrycon"
+    },
+    "species": {
+      "name": "火焰灯",
+      "latin": "Hyphessobrycon amandae"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383837"
+  },
+  "sp_paracheirodon_simulans": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "Acestrorhamphidae 科",
+      "latin": "Acestrorhamphidae"
+    },
+    "genus": {
+      "name": "霓虹脂鲤属",
+      "latin": "Paracheirodon"
+    },
+    "species": {
+      "name": "绿莲灯",
+      "latin": "Paracheirodon simulans"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013641"
+  },
+  "sp_hemigrammus_rhodostomus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "Acestrorhamphidae 科",
+      "latin": "Acestrorhamphidae"
+    },
+    "genus": {
+      "name": "Hemigrammus属",
+      "latin": "Hemigrammus"
+    },
+    "species": {
+      "name": "红鼻剪刀",
+      "latin": "Petitella rhodostoma"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1605393"
+  },
+  "sp_thayeria_boehlkei": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "Acestrorhamphidae 科",
+      "latin": "Acestrorhamphidae"
+    },
+    "genus": {
+      "name": "Thayeria属",
+      "latin": "Thayeria"
+    },
+    "species": {
+      "name": "企鹅灯",
+      "latin": "Thayeria boehlkei"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013942"
+  },
+  "sp_pristella_maxillaris": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "Acestrorhamphidae 科",
+      "latin": "Acestrorhamphidae"
+    },
+    "genus": {
+      "name": "Pristella属",
+      "latin": "Pristella"
+    },
+    "species": {
+      "name": "X射线灯",
+      "latin": "Pristella maxillaris"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1467890"
+  },
+  "sp_distichodus_sexfasciatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "脂鲤目",
+      "latin": "Characiformes"
+    },
+    "family": {
+      "name": "复齿脂鲤科",
+      "latin": "Distichodontidae"
+    },
+    "genus": {
+      "name": "Distichodus属",
+      "latin": "Distichodus"
+    },
+    "species": {
+      "name": "六带复齿脂鲤",
+      "latin": "Distichodus sexfasciatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015098"
+  },
+  "sp_myxocyprinus_asiaticus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "亚口鱼科",
+      "latin": "Catostomidae"
+    },
+    "genus": {
+      "name": "Myxocyprinus属",
+      "latin": "Myxocyprinus"
+    },
+    "species": {
+      "name": "胭脂鱼",
+      "latin": "Myxocyprinus asiaticus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1389902"
+  },
+  "sp_catostomus_commersonii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "亚口鱼科",
+      "latin": "Catostomidae"
+    },
+    "genus": {
+      "name": "Catostomus属",
+      "latin": "Catostomus"
+    },
+    "species": {
+      "name": "康氏亚口鱼",
+      "latin": "Catostomus commersonii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158707"
+  },
+  "sp_elopichthys_bambusa": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Elopichthys属",
+      "latin": "Elopichthys"
+    },
+    "species": {
+      "name": "鳡鱼",
+      "latin": "Elopichthys bambusa"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022039"
+  },
+  "sp_cirrhinus_molitorella": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Cirrhinus属",
+      "latin": "Cirrhinus"
+    },
+    "species": {
+      "name": "鲮鱼",
+      "latin": "Cirrhinus molitorella"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026709"
+  },
+  "sp_crossocheilus_siamensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Crossocheilus属",
+      "latin": "Crossocheilus"
+    },
+    "species": {
+      "name": "黑线飞狐",
+      "latin": "Crossocheilus oblongus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014423"
+  },
+  "sp_gyrinocheilus_aymonieri": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "食藻鳅科",
+      "latin": "Gyrinocheilidae"
+    },
+    "genus": {
+      "name": "Gyrinocheilus属",
+      "latin": "Gyrinocheilus"
+    },
+    "species": {
+      "name": "清苔鼠",
+      "latin": "Gyrinocheilus aymonieri"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026903"
+  },
+  "sp_epalzeorhynchos_frenatum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "角吻鱼属",
+      "latin": "Epalzeorhynchos"
+    },
+    "species": {
+      "name": "彩虹鲨",
+      "latin": "Epalzeorhynchos frenatum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1470522"
+  },
+  "sp_labeo_chrysophekadion": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "野鲮属",
+      "latin": "Labeo"
+    },
+    "species": {
+      "name": "黑鲨",
+      "latin": "Labeo chrysophekadion"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020116"
+  },
+  "sp_catlocarpio_siamensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Catlocarpio属",
+      "latin": "Catlocarpio"
+    },
+    "species": {
+      "name": "巨暹罗鲤",
+      "latin": "Catlocarpio siamensis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019120"
+  },
+  "sp_tor_putitora": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Tor属",
+      "latin": "Tor"
+    },
+    "species": {
+      "name": "金吉罗",
+      "latin": "Tor putitora"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026593"
+  },
+  "sp_leptobarbus_hoevenii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Leptobarbus属",
+      "latin": "Leptobarbus"
+    },
+    "species": {
+      "name": "苏丹鱼",
+      "latin": "Leptobarbus hoevenii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021785"
+  },
+  "sp_dawkinsia_filamentosa": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Dawkinsia属",
+      "latin": "Dawkinsia"
+    },
+    "species": {
+      "name": "丝鳍鲃",
+      "latin": "Dawkinsia filamentosa"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021856"
+  },
+  "sp_pethia_nigrofasciata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "无须鲃属",
+      "latin": "Pethia"
+    },
+    "species": {
+      "name": "黑宝石鲃",
+      "latin": "Pethia nigrofasciata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020764"
+  },
+  "sp_rhodeus_sinensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "鳑鲏属",
+      "latin": "Rhodeus"
+    },
+    "species": {
+      "name": "中华鳑鲏",
+      "latin": "Rhodeus sinensis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275344"
+  },
+  "sp_rhodeus_ocellatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "鳑鲏属",
+      "latin": "Rhodeus"
+    },
+    "species": {
+      "name": "高体鳑鲏",
+      "latin": "Rhodeus ocellatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015520"
+  },
+  "sp_abbottina_rivularis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鮈科",
+      "latin": "Gobionidae"
+    },
+    "genus": {
+      "name": "Abbottina属",
+      "latin": "Abbottina"
+    },
+    "species": {
+      "name": "棒花鱼",
+      "latin": "Abbottina rivularis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018726"
+  },
+  "sp_hemibarbus_maculatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鮈科",
+      "latin": "Gobionidae"
+    },
+    "genus": {
+      "name": "Hemibarbus属",
+      "latin": "Hemibarbus"
+    },
+    "species": {
+      "name": "花䱻",
+      "latin": "Hemibarbus maculatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014993"
+  },
+  "sp_danio_choprae": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "丹鱼科",
+      "latin": "Danionidae"
+    },
+    "genus": {
+      "name": "斑马鱼属",
+      "latin": "Danio"
+    },
+    "species": {
+      "name": "火焰丹尼",
+      "latin": "Danio choprae"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016028"
+  },
+  "sp_devario_aequipinnatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "丹鱼科",
+      "latin": "Danionidae"
+    },
+    "genus": {
+      "name": "Devario属",
+      "latin": "Devario"
+    },
+    "species": {
+      "name": "大丹鱼",
+      "latin": "Devario aequipinnatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026864"
+  },
+  "sp_paramisgurnus_dabryanus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鳅科",
+      "latin": "Cobitidae"
+    },
+    "genus": {
+      "name": "Paramisgurnus属",
+      "latin": "Paramisgurnus"
+    },
+    "species": {
+      "name": "大鳞副泥鳅",
+      "latin": "Paramisgurnus dabryanus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020151"
+  },
+  "sp_cobitis_taenia": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鳅科",
+      "latin": "Cobitidae"
+    },
+    "genus": {
+      "name": "Cobitis属",
+      "latin": "Cobitis"
+    },
+    "species": {
+      "name": "花鳅",
+      "latin": "Cobitis taenia"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154373"
+  },
+  "sp_botia_almorhae": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "沙鳅科",
+      "latin": "Botiidae"
+    },
+    "genus": {
+      "name": "Botia属",
+      "latin": "Botia"
+    },
+    "species": {
+      "name": "网纹沙鳅",
+      "latin": "Botia almorhae"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021081"
+  },
+  "sp_yasuhikotakia_sidthimunki": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "沙鳅科",
+      "latin": "Botiidae"
+    },
+    "genus": {
+      "name": "Yasuhikotakia属",
+      "latin": "Yasuhikotakia"
+    },
+    "species": {
+      "name": "侏儒链沙鳅",
+      "latin": "Ambastaia sidthimunki"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013887"
+  },
+  "sp_sewellia_lineolata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "爬岩鳅科",
+      "latin": "Balitoridae"
+    },
+    "genus": {
+      "name": "Sewellia属",
+      "latin": "Sewellia"
+    },
+    "species": {
+      "name": "线纹西韦尔鳅",
+      "latin": "Sewellia lineolata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021995"
+  },
+  "sp_phoxinus_phoxinus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Phoxinus属",
+      "latin": "Phoxinus"
+    },
+    "species": {
+      "name": "欧洲鱥",
+      "latin": "Phoxinus phoxinus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154326"
+  },
+  "sp_notemigonus_crysoleucas": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲤形目",
+      "latin": "Cypriniformes"
+    },
+    "family": {
+      "name": "鲤科",
+      "latin": "Cyprinidae"
+    },
+    "genus": {
+      "name": "Notemigonus属",
+      "latin": "Notemigonus"
+    },
+    "species": {
+      "name": "金体美鳊",
+      "latin": "Notemigonus crysoleucas"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159989"
+  },
+  "sp_hucho_hucho": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "Hucho属",
+      "latin": "Hucho"
+    },
+    "species": {
+      "name": "多瑙哲罗鱼",
+      "latin": "Hucho hucho"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023062"
+  },
+  "sp_hucho_taimen": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "Hucho属",
+      "latin": "Hucho"
+    },
+    "species": {
+      "name": "哲罗鲑",
+      "latin": "Hucho taimen"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026969"
+  },
+  "sp_salvelinus_malma": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "Salvelinus属",
+      "latin": "Salvelinus"
+    },
+    "species": {
+      "name": "花羔红点鲑",
+      "latin": "Salvelinus malma"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254570"
+  },
+  "sp_salvelinus_confluentus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "Salvelinus属",
+      "latin": "Salvelinus"
+    },
+    "species": {
+      "name": "壮体红点鲑",
+      "latin": "Salvelinus confluentus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274352"
+  },
+  "sp_oncorhynchus_aguabonita": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "钩吻鲑属",
+      "latin": "Oncorhynchus"
+    },
+    "species": {
+      "name": "金鳟",
+      "latin": "Oncorhynchus aguabonita"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019567"
+  },
+  "sp_coregonus_clupeaformis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "Coregonus属",
+      "latin": "Coregonus"
+    },
+    "species": {
+      "name": "湖白鲑",
+      "latin": "Coregonus clupeaformis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158726"
+  },
+  "sp_thymallus_thymallus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲑形目",
+      "latin": "Salmoniformes"
+    },
+    "family": {
+      "name": "鲑科",
+      "latin": "Salmonidae"
+    },
+    "genus": {
+      "name": "茴鱼属",
+      "latin": "Thymallus"
+    },
+    "species": {
+      "name": "欧洲茴鱼",
+      "latin": "Thymallus thymallus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154375"
+  },
+  "sp_osmerus_mordax": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "胡瓜鱼目",
+      "latin": "Osmeriformes"
+    },
+    "family": {
+      "name": "胡瓜鱼科",
+      "latin": "Osmeridae"
+    },
+    "genus": {
+      "name": "Osmerus属",
+      "latin": "Osmerus"
+    },
+    "species": {
+      "name": "胡瓜鱼",
+      "latin": "Osmerus mordax"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126737"
+  },
+  "sp_hypomesus_nipponensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "胡瓜鱼目",
+      "latin": "Osmeriformes"
+    },
+    "family": {
+      "name": "胡瓜鱼科",
+      "latin": "Osmeridae"
+    },
+    "genus": {
+      "name": "Hypomesus属",
+      "latin": "Hypomesus"
+    },
+    "species": {
+      "name": "池沼公鱼",
+      "latin": "Hypomesus nipponensis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279421"
+  },
+  "sp_mallotus_villosus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "胡瓜鱼目",
+      "latin": "Osmeriformes"
+    },
+    "family": {
+      "name": "胡瓜鱼科",
+      "latin": "Osmeridae"
+    },
+    "genus": {
+      "name": "Mallotus属",
+      "latin": "Mallotus"
+    },
+    "species": {
+      "name": "毛鳞鱼",
+      "latin": "Mallotus villosus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126735"
+  },
+  "sp_spirinchus_lanceolatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "胡瓜鱼目",
+      "latin": "Osmeriformes"
+    },
+    "family": {
+      "name": "胡瓜鱼科",
+      "latin": "Osmeridae"
+    },
+    "genus": {
+      "name": "Spirinchus属",
+      "latin": "Spirinchus"
+    },
+    "species": {
+      "name": "柳叶鱼",
+      "latin": "Spirinchus lanceolatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282842"
+  },
+  "sp_galaxias_maculatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "南乳鱼目",
+      "latin": "Galaxiiformes"
+    },
+    "family": {
+      "name": "南乳鱼科",
+      "latin": "Galaxiidae"
+    },
+    "genus": {
+      "name": "Galaxias属",
+      "latin": "Galaxias"
+    },
+    "species": {
+      "name": "大斑南乳鱼",
+      "latin": "Galaxias maculatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280811"
+  },
+  "sp_esox_americanus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "狗鱼目",
+      "latin": "Esociformes"
+    },
+    "family": {
+      "name": "狗鱼科",
+      "latin": "Esocidae"
+    },
+    "genus": {
+      "name": "Esox属",
+      "latin": "Esox"
+    },
+    "species": {
+      "name": "红鳍狗鱼",
+      "latin": "Esox americanus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021987"
+  },
+  "sp_esox_niger": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "狗鱼目",
+      "latin": "Esociformes"
+    },
+    "family": {
+      "name": "狗鱼科",
+      "latin": "Esocidae"
+    },
+    "genus": {
+      "name": "Esox属",
+      "latin": "Esox"
+    },
+    "species": {
+      "name": "链纹狗鱼",
+      "latin": "Esox niger"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=888530"
+  },
+  "sp_umbra_limi": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "狗鱼目",
+      "latin": "Esociformes"
+    },
+    "family": {
+      "name": "泥狗鱼科",
+      "latin": "Umbridae"
+    },
+    "genus": {
+      "name": "Umbra属",
+      "latin": "Umbra"
+    },
+    "species": {
+      "name": "中央泥狗鱼",
+      "latin": "Umbra limi"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022375"
+  },
+  "sp_dallia_pectoralis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "狗鱼目",
+      "latin": "Esociformes"
+    },
+    "family": {
+      "name": "狗鱼科",
+      "latin": "Esocidae"
+    },
+    "genus": {
+      "name": "Dallia属",
+      "latin": "Dallia"
+    },
+    "species": {
+      "name": "阿拉斯加黑鱼",
+      "latin": "Dallia pectoralis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020019"
+  },
+  "sp_melanotaenia_boesemani": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "银汉鱼目",
+      "latin": "Atheriniformes"
+    },
+    "family": {
+      "name": "虹银汉鱼科",
+      "latin": "Melanotaeniidae"
+    },
+    "genus": {
+      "name": "Melanotaenia属",
+      "latin": "Melanotaenia"
+    },
+    "species": {
+      "name": "博氏虹银汉鱼",
+      "latin": "Melanotaenia boesemani"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012431"
+  },
+  "sp_menidia_menidia": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "银汉鱼目",
+      "latin": "Atheriniformes"
+    },
+    "family": {
+      "name": "美洲银汉鱼科",
+      "latin": "Atherinopsidae"
+    },
+    "genus": {
+      "name": "Menidia属",
+      "latin": "Menidia"
+    },
+    "species": {
+      "name": "大西洋美洲原银汉鱼",
+      "latin": "Menidia menidia"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159228"
+  },
+  "sp_pseudomugil_gertrudae": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "银汉鱼目",
+      "latin": "Atheriniformes"
+    },
+    "family": {
+      "name": "伪沼银汉鱼科",
+      "latin": "Pseudomugilidae"
+    },
+    "genus": {
+      "name": "Pseudomugil属",
+      "latin": "Pseudomugil"
+    },
+    "species": {
+      "name": "格氏伪沼银汉鱼",
+      "latin": "Pseudomugil gertrudae"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282447"
+  },
+  "sp_iriatherina_werneri": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "银汉鱼目",
+      "latin": "Atheriniformes"
+    },
+    "family": {
+      "name": "虹银汉鱼科",
+      "latin": "Melanotaeniidae"
+    },
+    "genus": {
+      "name": "Iriatherina属",
+      "latin": "Iriatherina"
+    },
+    "species": {
+      "name": "沃氏虹银汉鱼",
+      "latin": "Iriatherina werneri"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991270"
+  },
+  "sp_bedotia_geayi": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "银汉鱼目",
+      "latin": "Atheriniformes"
+    },
+    "family": {
+      "name": "床银汉鱼科",
+      "latin": "Bedotiidae"
+    },
+    "genus": {
+      "name": "Bedotia属",
+      "latin": "Bedotia"
+    },
+    "species": {
+      "name": "马达加斯加虹银汉鱼",
+      "latin": "Bedotia geayi"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383130"
+  },
+  "sp_opsanus_tau": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "蟾鱼目",
+      "latin": "Batrachoidiformes"
+    },
+    "family": {
+      "name": "蟾鱼科",
+      "latin": "Batrachoididae"
+    },
+    "genus": {
+      "name": "Opsanus属",
+      "latin": "Opsanus"
+    },
+    "species": {
+      "name": "蟾鱼",
+      "latin": "Opsanus tau"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158782"
+  },
+  "sp_porichthys_notatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "蟾鱼目",
+      "latin": "Batrachoidiformes"
+    },
+    "family": {
+      "name": "蟾鱼科",
+      "latin": "Batrachoididae"
+    },
+    "genus": {
+      "name": "Porichthys属",
+      "latin": "Porichthys"
+    },
+    "species": {
+      "name": "平鳍蟾鱼",
+      "latin": "Porichthys notatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275658"
+  },
+  "sp_carapus_acus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鼬鳚目",
+      "latin": "Ophidiiformes"
+    },
+    "family": {
+      "name": "潜鱼科",
+      "latin": "Carapidae"
+    },
+    "genus": {
+      "name": "Carapus属",
+      "latin": "Carapus"
+    },
+    "species": {
+      "name": "潜鱼",
+      "latin": "Carapus acus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126661"
+  },
+  "sp_beryx_splendens": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "金眼鲷目",
+      "latin": "Beryciformes"
+    },
+    "family": {
+      "name": "金眼鲷科",
+      "latin": "Berycidae"
+    },
+    "genus": {
+      "name": "Beryx属",
+      "latin": "Beryx"
+    },
+    "species": {
+      "name": "金眼鲷",
+      "latin": "Beryx splendens"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126395"
+  },
+  "sp_hoplostethus_atlanticus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "燧鲷目",
+      "latin": "Trachichthyiformes"
+    },
+    "family": {
+      "name": "胸棘鲷科",
+      "latin": "Trachichthyidae"
+    },
+    "genus": {
+      "name": "Hoplostethus属",
+      "latin": "Hoplostethus"
+    },
+    "species": {
+      "name": "大西洋胸棘鲷",
+      "latin": "Hoplostethus atlanticus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126402"
+  },
+  "sp_trachipterus_trachypterus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "月鱼目",
+      "latin": "Lampriformes"
+    },
+    "family": {
+      "name": "粗鳍鱼科",
+      "latin": "Trachipteridae"
+    },
+    "genus": {
+      "name": "Trachipterus属",
+      "latin": "Trachipterus"
+    },
+    "species": {
+      "name": "粗鳍鱼",
+      "latin": "Trachipterus trachypterus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126528"
+  },
+  "sp_myctophum_punctatum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "灯笼鱼目",
+      "latin": "Myctophiformes"
+    },
+    "family": {
+      "name": "灯笼鱼科",
+      "latin": "Myctophidae"
+    },
+    "genus": {
+      "name": "Myctophum属",
+      "latin": "Myctophum"
+    },
+    "species": {
+      "name": "点斑灯笼鱼",
+      "latin": "Myctophum punctatum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126627"
+  },
+  "sp_chauliodus_sloani": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "巨口鱼目",
+      "latin": "Stomiiformes"
+    },
+    "family": {
+      "name": "巨口鱼科",
+      "latin": "Stomiidae"
+    },
+    "genus": {
+      "name": "Chauliodus属",
+      "latin": "Chauliodus"
+    },
+    "species": {
+      "name": "斯氏蝰鱼",
+      "latin": "Chauliodus sloani"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127338"
+  },
+  "sp_argyropelecus_hemigymnus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "巨口鱼目",
+      "latin": "Stomiiformes"
+    },
+    "family": {
+      "name": "银斧鱼科",
+      "latin": "Sternoptychidae"
+    },
+    "genus": {
+      "name": "Argyropelecus属",
+      "latin": "Argyropelecus"
+    },
+    "species": {
+      "name": "半裸银斧鱼",
+      "latin": "Argyropelecus hemigymnus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127309"
+  },
+  "sp_melanocetus_johnsonii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鮟鱇目",
+      "latin": "Lophiiformes"
+    },
+    "family": {
+      "name": "黑角鮟鱇科",
+      "latin": "Melanocetidae"
+    },
+    "genus": {
+      "name": "Melanocetus属",
+      "latin": "Melanocetus"
+    },
+    "species": {
+      "name": "约氏黑角鮟鱇",
+      "latin": "Melanocetus johnsonii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126556"
+  },
+  "sp_antennarius_maculatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鮟鱇目",
+      "latin": "Lophiiformes"
+    },
+    "family": {
+      "name": "躄鱼科",
+      "latin": "Antennariidae"
+    },
+    "genus": {
+      "name": "Antennarius属",
+      "latin": "Antennarius"
+    },
+    "species": {
+      "name": "斑纹躄鱼",
+      "latin": "Antennarius maculatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217850"
+  },
+  "sp_lophius_americanus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鮟鱇目",
+      "latin": "Lophiiformes"
+    },
+    "family": {
+      "name": "鮟鱇科",
+      "latin": "Lophiidae"
+    },
+    "genus": {
+      "name": "鮟鱇属",
+      "latin": "Lophius"
+    },
+    "species": {
+      "name": "美洲鮟鱇",
+      "latin": "Lophius americanus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159184"
+  },
+  "sp_scorpaena_scrofa": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "鲉科",
+      "latin": "Scorpaenidae"
+    },
+    "genus": {
+      "name": "Scorpaena属",
+      "latin": "Scorpaena"
+    },
+    "species": {
+      "name": "红鲉",
+      "latin": "Scorpaena scrofa"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127248"
+  },
+  "sp_sebastes_schlegelii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "平鲉科",
+      "latin": "Sebastidae"
+    },
+    "genus": {
+      "name": "Sebastes属",
+      "latin": "Sebastes"
+    },
+    "species": {
+      "name": "许氏平鲉",
+      "latin": "Sebastes schlegelii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274849"
+  },
+  "sp_inimicus_japonicus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "毒鲉科",
+      "latin": "Synanceiidae"
+    },
+    "genus": {
+      "name": "Inimicus属",
+      "latin": "Inimicus"
+    },
+    "species": {
+      "name": "日本鬼鲉",
+      "latin": "Inimicus japonicus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212577"
+  },
+  "sp_platycephalus_indicus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "牛尾鱼科",
+      "latin": "Platycephalidae"
+    },
+    "genus": {
+      "name": "Platycephalus属",
+      "latin": "Platycephalus"
+    },
+    "species": {
+      "name": "印度牛尾鱼",
+      "latin": "Platycephalus indicus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127234"
+  },
+  "sp_dactyloptena_orientalis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "飞角鱼目",
+      "latin": "Dactylopteriformes"
+    },
+    "family": {
+      "name": "飞角鱼科",
+      "latin": "Dactylopteridae"
+    },
+    "genus": {
+      "name": "Dactyloptena属",
+      "latin": "Dactyloptena"
+    },
+    "species": {
+      "name": "东方飞角鱼",
+      "latin": "Dactyloptena orientalis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218158"
+  },
+  "sp_pegasus_volitans": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "飞角鱼目",
+      "latin": "Dactylopteriformes"
+    },
+    "family": {
+      "name": "海蛾鱼科",
+      "latin": "Pegasidae"
+    },
+    "genus": {
+      "name": "Pegasus属",
+      "latin": "Pegasus"
+    },
+    "species": {
+      "name": "飞海蛾鱼",
+      "latin": "Pegasus volitans"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218163"
+  },
+  "sp_myoxocephalus_scorpius": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "杜父鱼科",
+      "latin": "Cottidae"
+    },
+    "genus": {
+      "name": "Myoxocephalus属",
+      "latin": "Myoxocephalus"
+    },
+    "species": {
+      "name": "短角床杜父鱼",
+      "latin": "Myoxocephalus scorpius"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127203"
+  },
+  "sp_arctoscopus_japonicus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "毛齿鱼科",
+      "latin": "Trichodontidae"
+    },
+    "genus": {
+      "name": "Arctoscopus属",
+      "latin": "Arctoscopus"
+    },
+    "species": {
+      "name": "日本毛齿鱼",
+      "latin": "Arctoscopus japonicus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279686"
+  },
+  "sp_ammodytes_personatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "䲢形目",
+      "latin": "Uranoscopiformes"
+    },
+    "family": {
+      "name": "玉筋鱼科",
+      "latin": "Ammodytidae"
+    },
+    "genus": {
+      "name": "Ammodytes属",
+      "latin": "Ammodytes"
+    },
+    "species": {
+      "name": "日本玉筋鱼",
+      "latin": "Ammodytes personatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272967"
+  },
+  "sp_trachinus_draco": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "龙䲢科",
+      "latin": "Trachinidae"
+    },
+    "genus": {
+      "name": "Trachinus属",
+      "latin": "Trachinus"
+    },
+    "species": {
+      "name": "大龙䲢",
+      "latin": "Trachinus draco"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127082"
+  },
+  "sp_uranoscopus_scaber": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "䲢形目",
+      "latin": "Uranoscopiformes"
+    },
+    "family": {
+      "name": "瞻星鱼科",
+      "latin": "Uranoscopidae"
+    },
+    "genus": {
+      "name": "Uranoscopus属",
+      "latin": "Uranoscopus"
+    },
+    "species": {
+      "name": "瞻星鱼",
+      "latin": "Uranoscopus scaber"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127093"
+  },
+  "sp_sargocentron_spiniferum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "金鳞鱼目",
+      "latin": "Holocentriformes"
+    },
+    "family": {
+      "name": "金鳞鱼科",
+      "latin": "Holocentridae"
+    },
+    "genus": {
+      "name": "Sargocentron属",
+      "latin": "Sargocentron"
+    },
+    "species": {
+      "name": "棘鳞鱼",
+      "latin": "Sargocentron spiniferum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217950"
+  },
+  "sp_sphaeramia_nematoptera": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "天竺鲷目",
+      "latin": "Apogoniformes"
+    },
+    "family": {
+      "name": "天竺鲷科",
+      "latin": "Apogonidae"
+    },
+    "genus": {
+      "name": "Sphaeramia属",
+      "latin": "Sphaeramia"
+    },
+    "species": {
+      "name": "睡衣天竺鲷",
+      "latin": "Sphaeramia nematoptera"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278349"
+  },
+  "sp_pterapogon_kauderni": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "天竺鲷目",
+      "latin": "Apogoniformes"
+    },
+    "family": {
+      "name": "天竺鲷科",
+      "latin": "Apogonidae"
+    },
+    "genus": {
+      "name": "Pterapogon属",
+      "latin": "Pterapogon"
+    },
+    "species": {
+      "name": "邦盖天竺鲷",
+      "latin": "Pterapogon kauderni"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282494"
+  },
+  "sp_pomatomus_saltatrix": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "蓝鱼科",
+      "latin": "Pomatomidae"
+    },
+    "genus": {
+      "name": "Pomatomus属",
+      "latin": "Pomatomus"
+    },
+    "species": {
+      "name": "蓝鱼",
+      "latin": "Pomatomus saltatrix"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151482"
+  },
+  "sp_mene_maculata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "眼眶鱼科",
+      "latin": "Menidae"
+    },
+    "genus": {
+      "name": "Mene属",
+      "latin": "Mene"
+    },
+    "species": {
+      "name": "眼眶鱼",
+      "latin": "Mene maculata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218450"
+  },
+  "sp_nematistius_pectoralis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "公鸡鱼科",
+      "latin": "Nematistiidae"
+    },
+    "genus": {
+      "name": "Nematistius属",
+      "latin": "Nematistius"
+    },
+    "species": {
+      "name": "公鸡鱼",
+      "latin": "Nematistius pectoralis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281664"
+  },
+  "sp_lobotes_surinamensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "松鲷目",
+      "latin": "Lobotiformes"
+    },
+    "family": {
+      "name": "松鲷科",
+      "latin": "Lobotidae"
+    },
+    "genus": {
+      "name": "Lobotes属",
+      "latin": "Lobotes"
+    },
+    "species": {
+      "name": "大西洋松鲷",
+      "latin": "Lobotes surinamensis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126973"
+  },
+  "sp_drepane_punctata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "白鲳目",
+      "latin": "Ephippiformes"
+    },
+    "family": {
+      "name": "鸡笼鲳科",
+      "latin": "Drepaneidae"
+    },
+    "genus": {
+      "name": "Drepane属",
+      "latin": "Drepane"
+    },
+    "species": {
+      "name": "斑点鸡笼鲳",
+      "latin": "Drepane punctata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220046"
+  },
+  "sp_branchiostegus_japonicus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "目级归属未定",
+      "latin": "Eupercaria incertae sedis1"
+    },
+    "family": {
+      "name": "方头鱼科",
+      "latin": "Malacanthidae"
+    },
+    "genus": {
+      "name": "Branchiostegus属",
+      "latin": "Branchiostegus"
+    },
+    "species": {
+      "name": "日本方头鱼",
+      "latin": "Branchiostegus japonicus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276739"
+  },
+  "sp_cookeolus_japonicus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "大眼鲷目",
+      "latin": "Priacanthiformes"
+    },
+    "family": {
+      "name": "大眼鲷科",
+      "latin": "Priacanthidae"
+    },
+    "genus": {
+      "name": "Cookeolus属",
+      "latin": "Cookeolus"
+    },
+    "species": {
+      "name": "日本红目大眼鲷",
+      "latin": "Cookeolus japonicus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127003"
+  },
+  "sp_girella_punctata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "鱾科",
+      "latin": "Girellidae"
+    },
+    "genus": {
+      "name": "Girella属",
+      "latin": "Girella"
+    },
+    "species": {
+      "name": "斑鱾",
+      "latin": "Girella punctata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280866"
+  },
+  "sp_platax_teira": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "白鲳目",
+      "latin": "Ephippiformes"
+    },
+    "family": {
+      "name": "白鲳科",
+      "latin": "Ephippidae"
+    },
+    "genus": {
+      "name": "燕鱼属",
+      "latin": "Platax"
+    },
+    "species": {
+      "name": "尖翅燕鱼",
+      "latin": "Platax teira"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218710"
+  },
+  "sp_platax_pinnatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "白鲳目",
+      "latin": "Ephippiformes"
+    },
+    "family": {
+      "name": "白鲳科",
+      "latin": "Ephippidae"
+    },
+    "genus": {
+      "name": "燕鱼属",
+      "latin": "Platax"
+    },
+    "species": {
+      "name": "圆眼燕鱼",
+      "latin": "Platax pinnatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218712"
+  },
+  "sp_chaetodipterus_faber": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "白鲳目",
+      "latin": "Ephippiformes"
+    },
+    "family": {
+      "name": "白鲳科",
+      "latin": "Ephippidae"
+    },
+    "genus": {
+      "name": "Chaetodipterus属",
+      "latin": "Chaetodipterus"
+    },
+    "species": {
+      "name": "大西洋棘白鲳",
+      "latin": "Chaetodipterus faber"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159703"
+  },
+  "sp_acanthopagrus_latus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲷形目",
+      "latin": "Spariformes"
+    },
+    "family": {
+      "name": "鲷科",
+      "latin": "Sparidae"
+    },
+    "genus": {
+      "name": "棘鲷属",
+      "latin": "Acanthopagrus"
+    },
+    "species": {
+      "name": "黄鳍棘鲷",
+      "latin": "Acanthopagrus latus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218587"
+  },
+  "sp_nemipterus_virgatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲷形目",
+      "latin": "Spariformes"
+    },
+    "family": {
+      "name": "金线鱼科",
+      "latin": "Nemipteridae"
+    },
+    "genus": {
+      "name": "Nemipterus属",
+      "latin": "Nemipterus"
+    },
+    "species": {
+      "name": "金线鱼",
+      "latin": "Nemipterus virgatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278133"
+  },
+  "sp_lethrinus_nebulosus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲷形目",
+      "latin": "Spariformes"
+    },
+    "family": {
+      "name": "龙占鱼科",
+      "latin": "Lethrinidae"
+    },
+    "genus": {
+      "name": "Lethrinus属",
+      "latin": "Lethrinus"
+    },
+    "species": {
+      "name": "星斑裸颊鲷",
+      "latin": "Lethrinus nebulosus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212081"
+  },
+  "sp_lutjanus_analis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "目级归属未定",
+      "latin": "Eupercaria incertae sedis1"
+    },
+    "family": {
+      "name": "笛鲷科",
+      "latin": "Lutjanidae"
+    },
+    "genus": {
+      "name": "笛鲷属",
+      "latin": "Lutjanus"
+    },
+    "species": {
+      "name": "双色笛鲷",
+      "latin": "Lutjanus analis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159792"
+  },
+  "sp_lutjanus_griseus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "目级归属未定",
+      "latin": "Eupercaria incertae sedis1"
+    },
+    "family": {
+      "name": "笛鲷科",
+      "latin": "Lutjanidae"
+    },
+    "genus": {
+      "name": "笛鲷属",
+      "latin": "Lutjanus"
+    },
+    "species": {
+      "name": "灰笛鲷",
+      "latin": "Lutjanus griseus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159797"
+  },
+  "sp_seriola_dumerili": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "Seriola属",
+      "latin": "Seriola"
+    },
+    "species": {
+      "name": "高体鰤",
+      "latin": "Seriola dumerili"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126816"
+  },
+  "sp_trachinotus_carolinus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "鲳鲹属",
+      "latin": "Trachinotus"
+    },
+    "species": {
+      "name": "卡罗来纳鲳鲹",
+      "latin": "Trachinotus carolinus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159652"
+  },
+  "sp_selene_setapinnis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "Selene属",
+      "latin": "Selene"
+    },
+    "species": {
+      "name": "月鲹",
+      "latin": "Selene setapinnis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159647"
+  },
+  "sp_alectis_ciliaris": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "Alectis属",
+      "latin": "Alectis"
+    },
+    "species": {
+      "name": "丝鲹",
+      "latin": "Alectis ciliaris"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159629"
+  },
+  "sp_elagatis_bipinnulata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "Elagatis属",
+      "latin": "Elagatis"
+    },
+    "species": {
+      "name": "纺锤鰤",
+      "latin": "Elagatis bipinnulata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126809"
+  },
+  "sp_naucrates_ductor": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "Naucrates属",
+      "latin": "Naucrates"
+    },
+    "species": {
+      "name": "舟鰤",
+      "latin": "Naucrates ductor"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126811"
+  },
+  "sp_gnathanodon_speciosus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "鲹科",
+      "latin": "Carangidae"
+    },
+    "genus": {
+      "name": "Gnathanodon属",
+      "latin": "Gnathanodon"
+    },
+    "species": {
+      "name": "黄鹂无齿鲹",
+      "latin": "Gnathanodon speciosus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218429"
+  },
+  "sp_kajikia_audax": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "旗鱼科",
+      "latin": "Istiophoridae"
+    },
+    "genus": {
+      "name": "Kajikia属",
+      "latin": "Kajikia"
+    },
+    "species": {
+      "name": "条纹枪鱼",
+      "latin": "Kajikia audax"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712907"
+  },
+  "sp_istiompax_indica": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "旗鱼科",
+      "latin": "Istiophoridae"
+    },
+    "genus": {
+      "name": "Istiompax属",
+      "latin": "Istiompax"
+    },
+    "species": {
+      "name": "黑枪鱼",
+      "latin": "Istiompax indica"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=712905"
+  },
+  "sp_thunnus_maccoyii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "鲭科",
+      "latin": "Scombridae"
+    },
+    "genus": {
+      "name": "金枪鱼属",
+      "latin": "Thunnus"
+    },
+    "species": {
+      "name": "南方蓝鳍金枪鱼",
+      "latin": "Thunnus maccoyii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219720"
+  },
+  "sp_euthynnus_affinis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "鲭科",
+      "latin": "Scombridae"
+    },
+    "genus": {
+      "name": "Euthynnus属",
+      "latin": "Euthynnus"
+    },
+    "species": {
+      "name": "巴鲣",
+      "latin": "Euthynnus affinis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219708"
+  },
+  "sp_sarda_sarda": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "鲭科",
+      "latin": "Scombridae"
+    },
+    "genus": {
+      "name": "Sarda属",
+      "latin": "Sarda"
+    },
+    "species": {
+      "name": "大西洋狐鲣",
+      "latin": "Sarda sarda"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127021"
+  },
+  "sp_scomberomorus_cavalla": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "鲭科",
+      "latin": "Scombridae"
+    },
+    "genus": {
+      "name": "Scomberomorus属",
+      "latin": "Scomberomorus"
+    },
+    "species": {
+      "name": "大耳马鲛",
+      "latin": "Scomberomorus cavalla"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159340"
+  },
+  "sp_rastrelliger_kanagurta": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "鲭科",
+      "latin": "Scombridae"
+    },
+    "genus": {
+      "name": "Rastrelliger属",
+      "latin": "Rastrelliger"
+    },
+    "species": {
+      "name": "羽鳃鲐",
+      "latin": "Rastrelliger kanagurta"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127020"
+  },
+  "sp_lepidocybium_flavobrunneum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "异鳞蛇鲭科",
+      "latin": "Lepidocybiidae"
+    },
+    "genus": {
+      "name": "Lepidocybium属",
+      "latin": "Lepidocybium"
+    },
+    "species": {
+      "name": "异鳞蛇鲭",
+      "latin": "Lepidocybium flavobrunneum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126863"
+  },
+  "sp_ruvettus_pretiosus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "蛇鲭科",
+      "latin": "Gempylidae"
+    },
+    "genus": {
+      "name": "Ruvettus属",
+      "latin": "Ruvettus"
+    },
+    "species": {
+      "name": "油鱼",
+      "latin": "Ruvettus pretiosus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126867"
+  },
+  "sp_trichiurus_lepturus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "带鱼科",
+      "latin": "Trichiuridae"
+    },
+    "genus": {
+      "name": "带鱼属",
+      "latin": "Trichiurus"
+    },
+    "species": {
+      "name": "高鳍带鱼",
+      "latin": "Trichiurus lepturus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127089"
+  },
+  "sp_aphanopus_carbo": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲭形目",
+      "latin": "Scombriformes"
+    },
+    "family": {
+      "name": "带鱼科",
+      "latin": "Trichiuridae"
+    },
+    "genus": {
+      "name": "Aphanopus属",
+      "latin": "Aphanopus"
+    },
+    "species": {
+      "name": "黑等鳍叉尾带鱼",
+      "latin": "Aphanopus carbo"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127085"
+  },
+  "sp_sphyraena_jello": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "魣形目",
+      "latin": "Sphyraeniformes"
+    },
+    "family": {
+      "name": "魣科",
+      "latin": "Sphyraenidae"
+    },
+    "genus": {
+      "name": "魣属",
+      "latin": "Sphyraena"
+    },
+    "species": {
+      "name": "斑条魣",
+      "latin": "Sphyraena jello"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=212045"
+  },
+  "sp_eleutheronema_tetradactylum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "马鲅目",
+      "latin": "Polynemiformes"
+    },
+    "family": {
+      "name": "马鲅科",
+      "latin": "Polynemidae"
+    },
+    "genus": {
+      "name": "Eleutheronema属",
+      "latin": "Eleutheronema"
+    },
+    "species": {
+      "name": "四指马鲅",
+      "latin": "Eleutheronema tetradactylum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280639"
+  },
+  "sp_polynemus_paradiseus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "马鲅目",
+      "latin": "Polynemiformes"
+    },
+    "family": {
+      "name": "马鲅科",
+      "latin": "Polynemidae"
+    },
+    "genus": {
+      "name": "Polynemus属",
+      "latin": "Polynemus"
+    },
+    "species": {
+      "name": "天堂马鲅",
+      "latin": "Polynemus paradiseus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276918"
+  },
+  "sp_centropomus_undecimalis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "魣形目",
+      "latin": "Sphyraeniformes"
+    },
+    "family": {
+      "name": "锯盖鱼科",
+      "latin": "Centropomidae"
+    },
+    "genus": {
+      "name": "Centropomus属",
+      "latin": "Centropomus"
+    },
+    "species": {
+      "name": "锯盖鱼",
+      "latin": "Centropomus undecimalis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280068"
+  },
+  "sp_lates_niloticus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "魣形目",
+      "latin": "Sphyraeniformes"
+    },
+    "family": {
+      "name": "尖吻鲈科",
+      "latin": "Latidae"
+    },
+    "genus": {
+      "name": "Lates属",
+      "latin": "Lates"
+    },
+    "species": {
+      "name": "尼罗河鲈",
+      "latin": "Lates niloticus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218165"
+  },
+  "sp_siniperca_chuatsi": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "鳜科",
+      "latin": "Sinipercidae"
+    },
+    "genus": {
+      "name": "Siniperca属",
+      "latin": "Siniperca"
+    },
+    "species": {
+      "name": "鳜鱼",
+      "latin": "Siniperca chuatsi"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021545"
+  },
+  "sp_coreoperca_herzi": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "鳜科",
+      "latin": "Sinipercidae"
+    },
+    "genus": {
+      "name": "Coreoperca属",
+      "latin": "Coreoperca"
+    },
+    "species": {
+      "name": "朝鲜少鳞鳜",
+      "latin": "Coreoperca herzi"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019258"
+  },
+  "sp_sander_canadensis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "鲈科",
+      "latin": "Percidae"
+    },
+    "genus": {
+      "name": "Sander属",
+      "latin": "Sander"
+    },
+    "species": {
+      "name": "加拿大梭鲈",
+      "latin": "Sander canadensis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=723270"
+  },
+  "sp_etheostoma_caeruleum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "鲈科",
+      "latin": "Percidae"
+    },
+    "genus": {
+      "name": "Etheostoma属",
+      "latin": "Etheostoma"
+    },
+    "species": {
+      "name": "蓝镖鲈",
+      "latin": "Etheostoma caeruleum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1022036"
+  },
+  "sp_etheostoma_nigrum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲈形目",
+      "latin": "Perciformes"
+    },
+    "family": {
+      "name": "鲈科",
+      "latin": "Percidae"
+    },
+    "genus": {
+      "name": "Etheostoma属",
+      "latin": "Etheostoma"
+    },
+    "species": {
+      "name": "黑镖鲈",
+      "latin": "Etheostoma nigrum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=590491"
+  },
+  "sp_morone_americana": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "狼鲈目",
+      "latin": "Moroniformes"
+    },
+    "family": {
+      "name": "狼鲈科",
+      "latin": "Moronidae"
+    },
+    "genus": {
+      "name": "狼鲈属",
+      "latin": "Morone"
+    },
+    "species": {
+      "name": "美洲狼鲈",
+      "latin": "Morone americana"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151177"
+  },
+  "sp_maccullochella_peelii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "真鲈科",
+      "latin": "Percichthyidae"
+    },
+    "genus": {
+      "name": "Maccullochella属",
+      "latin": "Maccullochella"
+    },
+    "species": {
+      "name": "墨累河鳕",
+      "latin": "Maccullochella peelii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991273"
+  },
+  "sp_macquaria_ambigua": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "真鲈科",
+      "latin": "Percichthyidae"
+    },
+    "genus": {
+      "name": "Macquaria属",
+      "latin": "Macquaria"
+    },
+    "species": {
+      "name": "金鲈",
+      "latin": "Macquaria ambigua"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020364"
+  },
+  "sp_toxotes_chatareus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲹形目",
+      "latin": "Carangiformes"
+    },
+    "family": {
+      "name": "射水鱼科",
+      "latin": "Toxotidae"
+    },
+    "genus": {
+      "name": "射水鱼属",
+      "latin": "Toxotes"
+    },
+    "species": {
+      "name": "七星射水鱼",
+      "latin": "Toxotes chatareus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283020"
+  },
+  "sp_selenotoca_multifasciata": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "大眼鲷目",
+      "latin": "Priacanthiformes"
+    },
+    "family": {
+      "name": "金钱鱼科",
+      "latin": "Scatophagidae"
+    },
+    "genus": {
+      "name": "Selenotoca属",
+      "latin": "Selenotoca"
+    },
+    "species": {
+      "name": "多带金钱鱼",
+      "latin": "Selenotoca multifasciata"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282750"
+  },
+  "sp_microcanthus_strigatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "微棘鱼科",
+      "latin": "Microcanthidae"
+    },
+    "genus": {
+      "name": "Microcanthus属",
+      "latin": "Microcanthus"
+    },
+    "species": {
+      "name": "条纹微棘鱼",
+      "latin": "Microcanthus strigatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281558"
+  },
+  "sp_bothus_lunatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鲆科",
+      "latin": "Bothidae"
+    },
+    "genus": {
+      "name": "Bothus属",
+      "latin": "Bothus"
+    },
+    "species": {
+      "name": "孔雀鲆",
+      "latin": "Bothus lunatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274187"
+  },
+  "sp_hippoglossus_stenolepis": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鲽科",
+      "latin": "Pleuronectidae"
+    },
+    "genus": {
+      "name": "Hippoglossus属",
+      "latin": "Hippoglossus"
+    },
+    "species": {
+      "name": "狭鳞庸鲽",
+      "latin": "Hippoglossus stenolepis"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274290"
+  },
+  "sp_reinhardtius_hippoglossoides": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鲽科",
+      "latin": "Pleuronectidae"
+    },
+    "genus": {
+      "name": "Reinhardtius属",
+      "latin": "Reinhardtius"
+    },
+    "species": {
+      "name": "马舌鲽",
+      "latin": "Reinhardtius hippoglossoides"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127144"
+  },
+  "sp_platichthys_stellatus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鲽科",
+      "latin": "Pleuronectidae"
+    },
+    "genus": {
+      "name": "川鲽属",
+      "latin": "Platichthys"
+    },
+    "species": {
+      "name": "星斑川鲽",
+      "latin": "Platichthys stellatus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154781"
+  },
+  "sp_kareius_bicoloratus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鲽科",
+      "latin": "Pleuronectidae"
+    },
+    "genus": {
+      "name": "Kareius属",
+      "latin": "Kareius"
+    },
+    "species": {
+      "name": "石鲽",
+      "latin": "Platichthys bicoloratus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305689"
+  },
+  "sp_buglossidium_luteum": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鳎科",
+      "latin": "Soleidae"
+    },
+    "genus": {
+      "name": "Buglossidium属",
+      "latin": "Buglossidium"
+    },
+    "species": {
+      "name": "小鳎",
+      "latin": "Buglossidium luteum"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127153"
+  },
+  "sp_pardachirus_pavoninus": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲽形目",
+      "latin": "Pleuronectiformes"
+    },
+    "family": {
+      "name": "鳎科",
+      "latin": "Soleidae"
+    },
+    "genus": {
+      "name": "Pardachirus属",
+      "latin": "Pardachirus"
+    },
+    "species": {
+      "name": "孔雀鳎",
+      "latin": "Pardachirus pavoninus"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278364"
+  },
+  "sp_siniperca_knerii": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "太阳鱼目",
+      "latin": "Centrarchiformes"
+    },
+    "family": {
+      "name": "鳜科",
+      "latin": "Sinipercidae"
+    },
+    "genus": {
+      "name": "Siniperca属",
+      "latin": "Siniperca"
+    },
+    "species": {
+      "name": "大眼鳜",
+      "latin": "Siniperca knerii"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282798"
+  },
+  "sp_parambassis_ranga": {
+    "kingdom": {
+      "name": "动物界",
+      "latin": "Animalia"
+    },
+    "phylum": {
+      "name": "脊索动物门",
+      "latin": "Chordata"
+    },
+    "class": {
+      "name": "真骨鱼纲",
+      "latin": "Teleostei"
+    },
+    "order": {
+      "name": "鲻形目",
+      "latin": "Mugiliformes"
+    },
+    "family": {
+      "name": "双边鱼科",
+      "latin": "Ambassidae"
+    },
+    "genus": {
+      "name": "Parambassis属",
+      "latin": "Parambassis"
+    },
+    "species": {
+      "name": "印度玻璃鱼",
+      "latin": "Parambassis ranga"
+    },
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282072"
   }
 };

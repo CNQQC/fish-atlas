@@ -15570,5 +15570,5150 @@ window.FISH_DATA = [
       "维氏多鳍鱼"
     ],
     "source": "https://www.fishbase.se/summary/8114"
+  },
+  {
+    "id": "sp_megachasma_pelagios",
+    "name": "巨口鲨",
+    "latin": "Megachasma pelagios",
+    "aliases": "megamouth shark 巨口鲛",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带至温带海域的深层水体，常随昼夜垂直移动。",
+    "feature": "口极大且位于吻端，唇缘有发光器；体软而松，是罕见的滤食性鲨鱼。",
+    "diet": "滤食浮游动物、水母和小型鱿鱼。",
+    "myth": "1976 年才首次被发现，是鲨鱼类群中最晚被认识的大型成员之一。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "鼠鲨目",
+      "巨口鲨科",
+      "Megachasma属",
+      "巨口鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/5909"
+  },
+  {
+    "id": "sp_mitsukurina_owstoni",
+    "name": "欧氏尖吻鲛",
+    "latin": "Mitsukurina owstoni",
+    "aliases": "goblin shark 哥布林鲨 尖吻鲛",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大陆坡和海底山附近的深水，通常 270 至 960 米。",
+    "feature": "吻长而扁如剑，颌可向前弹射捕食；体色粉红，是尖吻鲛科现生唯一成员。",
+    "diet": "捕食鱼类、甲壳类和头足类，靠可向前弹射伸出的双颌攫取猎物。",
+    "myth": "被称为“活化石”，其科系可追溯到约 1.25 亿年前。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "鼠鲨目",
+      "尖吻鲛科",
+      "Mitsukurina属",
+      "欧氏尖吻鲛"
+    ],
+    "source": "https://www.fishbase.se/summary/5910"
+  },
+  {
+    "id": "sp_lamna_ditropis",
+    "name": "鲑鲨",
+    "latin": "Lamna ditropis",
+    "aliases": "salmon shark 太平洋鼠鲨",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北太平洋温带至亚北极海域，包括日本海、鄂霍次克海和白令海。",
+    "feature": "体型似大白鲨但较小，胸鳍腋部有黑色斑块；具温血能力。",
+    "diet": "捕食鲑鱼、鳕鱼、鱿鱼和其他鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "鼠鲨目",
+      "鼠鲨科",
+      "鼠鲨属",
+      "鲑鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/755"
+  },
+  {
+    "id": "sp_carcharhinus_falciformis",
+    "name": "镰形真鲨",
+    "latin": "Carcharhinus falciformis",
+    "aliases": "silky shark 丝鲨 镰状真鲨",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带外海和大陆架边缘，常远离海岸。",
+    "feature": "体细长流线，皮肤光滑；第二背鳍小，游离后缘长。",
+    "diet": "捕食硬骨鱼、鱿鱼和甲壳类，也吃鳐鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "真鲨目",
+      "真鲨科",
+      "真鲨属",
+      "镰形真鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/868"
+  },
+  {
+    "id": "sp_sphyrna_zygaena",
+    "name": "平滑锤头鲨",
+    "latin": "Sphyrna zygaena",
+    "aliases": "smooth hammerhead 平滑双髻鲨",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球温带和热带近岸至外海，常进入海湾。",
+    "feature": "头翼前缘平滑圆弧、中央无凹刻，区别于其他锤头鲨。",
+    "diet": "捕食鱼类、甲壳类、头足类，也吃鳐鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "真鲨目",
+      "双髻鲨科",
+      "Sphyrna属",
+      "平滑锤头鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/917"
+  },
+  {
+    "id": "sp_alopias_superciliosus",
+    "name": "深海长尾鲨",
+    "latin": "Alopias superciliosus",
+    "aliases": "bigeye thresher 大眼长尾鲨",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和温带外海，白天栖于深水，夜间上浮。",
+    "feature": "眼极大并向上延伸；尾鳍上叶极长，约占体长一半。",
+    "diet": "用长尾击晕鱼群后捕食鱼类和鱿鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "鼠鲨目",
+      "长尾鲨科",
+      "长尾鲨属",
+      "深海长尾鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/2534"
+  },
+  {
+    "id": "sp_pristis_pristis",
+    "name": "小齿锯鳐",
+    "latin": "Pristis pristis",
+    "aliases": "largetooth sawfish 锯鳐",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "热带近岸、河口和河流下游，幼鱼常在淡水育幼。",
+    "feature": "吻部延长成锯状，两侧有锐利吻齿；体型似鲨但属鳐类。",
+    "diet": "用吻锯翻掘底泥并击伤鱼群，捕食鱼类和甲壳类。",
+    "myth": "名字里有“鳐”，却是鳐总目中形似鲨鱼的成员；所有锯鳐都极危。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "犁头鳐目",
+      "锯鳐科",
+      "Pristis属",
+      "小齿锯鳐"
+    ],
+    "source": "https://www.fishbase.se/summary/8940"
+  },
+  {
+    "id": "sp_rhinobatos_rhinobatos",
+    "name": "圆犁头鳐",
+    "latin": "Rhinobatos rhinobatos",
+    "aliases": "common guitarfish 吉他鱼 犁头鳐",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东大西洋和地中海的沙泥底近岸浅海。",
+    "feature": "体前部扁平如鳐、后部似鲨，吻圆钝呈犁头状。",
+    "diet": "捕食底栖甲壳类、贝类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "犁头鳐目",
+      "犁头鳐科",
+      "Rhinobatos属",
+      "圆犁头鳐"
+    ],
+    "source": "https://www.fishbase.se/summary/5016"
+  },
+  {
+    "id": "sp_himantura_uarnak",
+    "name": "花点魟",
+    "latin": "Himantura uarnak",
+    "aliases": "reticulate whipray 网纹魟 花点土魟",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋热带近岸沙底和河口。",
+    "feature": "体盘菱形，背面布满豹纹状花斑；尾细长如鞭。",
+    "diet": "捕食底栖甲壳类、贝类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "鲼形目",
+      "魟科",
+      "Himantura属",
+      "花点魟"
+    ],
+    "source": "https://www.fishbase.se/summary/5507"
+  },
+  {
+    "id": "sp_pastinachus_sephen",
+    "name": "牛尾魟",
+    "latin": "Pastinachus sephen",
+    "aliases": "cowtail stingray 黄魟 牛尾土魟",
+    "group": "软骨鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋热带近岸沙泥底，常进入河口。",
+    "feature": "尾下有一道明显的皮褶如牛尾；体盘近菱形。",
+    "diet": "捕食贝类、甲壳类和蠕虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "板鳃纲",
+      "鲼形目",
+      "魟科",
+      "Pastinachus属",
+      "牛尾魟"
+    ],
+    "source": "https://www.fishbase.se/summary/8203"
+  },
+  {
+    "id": "sp_muraena_helena",
+    "name": "地中海裸胸鳝",
+    "latin": "Muraena helena",
+    "aliases": "Mediterranean moray 地中海 moray",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "地中海和东大西洋的岩礁区，藏身洞穴和缝隙。",
+    "feature": "体似蛇无鳞，褐底具黄色虫状斑纹；口大牙利。",
+    "diet": "捕食鱼类、章鱼和甲壳类，夜间主动觅食。",
+    "myth": "古罗马人曾视其为美味并加以养殖。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "海鳝科",
+      "Muraena属",
+      "地中海裸胸鳝"
+    ],
+    "source": "https://www.fishbase.se/summary/1729"
+  },
+  {
+    "id": "sp_rhinomuraena_quaesita",
+    "name": "五彩鳗",
+    "latin": "Rhinomuraena quaesita",
+    "aliases": "ribbon eel 丝带鳗 管鼻鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋珊瑚礁区的沙底洞穴。",
+    "feature": "体色随性别变化：幼体黑、雄鱼蓝、雌鱼黄；鼻端有叶状突。",
+    "diet": "捕食小鱼和甲壳类，张口待猎物经过。",
+    "myth": "先雄后雌，一生会经历黑、蓝、黄三种体色。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "海鳝科",
+      "Rhinomuraena属",
+      "五彩鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/8594"
+  },
+  {
+    "id": "sp_enchelycore_pardalis",
+    "name": "豹纹勾吻鳝",
+    "latin": "Enchelycore pardalis",
+    "aliases": "dragon moray 豹纹 moray 勾吻鳝",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋岩礁和珊瑚礁区。",
+    "feature": "颌弯曲不能闭合，齿外露；体具豹纹斑，眼上方有须状突。",
+    "diet": "捕食鱼类和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "海鳝科",
+      "Enchelycore属",
+      "豹纹勾吻鳝"
+    ],
+    "source": "https://www.fishbase.se/summary/7451"
+  },
+  {
+    "id": "sp_conger_myriaster",
+    "name": "星康吉鳗",
+    "latin": "Conger myriaster",
+    "aliases": "starspotted conger 星鳗 沙鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸沙泥底和岩礁，包括黄海、东海和日本海。",
+    "feature": "体侧侧线孔呈白色星点状排列；体灰褐，腹部白。",
+    "diet": "捕食小鱼、甲壳类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "糯鳗科",
+      "康吉鳗属",
+      "星康吉鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/302"
+  },
+  {
+    "id": "sp_gorgasia_preclara",
+    "name": "华丽园鳗",
+    "latin": "Gorgasia preclara",
+    "aliases": "splendid garden eel 花园鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋热带沙底斜坡，成群栖于洞穴。",
+    "feature": "体细长，白底具橙褐色横斑；群栖时如草丛随风摇摆。",
+    "diet": "滤食水流中的浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "糯鳗科",
+      "Gorgasia属",
+      "华丽园鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/12704"
+  },
+  {
+    "id": "sp_myrichthys_colubrinus",
+    "name": "斑竹花蛇鳗",
+    "latin": "Myrichthys colubrinus",
+    "aliases": "snake eel 花蛇鳗 斑竹蛇鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋热带礁区沙底和珊瑚缝隙。",
+    "feature": "体白底具黑色宽横带，似竹节；尾端尖硬用于掘沙。",
+    "diet": "捕食甲壳类和小鱼。",
+    "myth": "外形拟态有毒的海蛇以避敌。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "蛇鳗科",
+      "Myrichthys属",
+      "斑竹花蛇鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/8053"
+  },
+  {
+    "id": "sp_muraenesox_cinereus",
+    "name": "海鳗",
+    "latin": "Muraenesox cinereus",
+    "aliases": "daggertooth pike conger 海鳗鲡 门鳝",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸沙泥底，也进入河口。",
+    "feature": "口大、颌齿锐利呈犬齿状；体长似鳗，背鳍起点在鳃孔上方。",
+    "diet": "凶猛捕食鱼类、甲壳类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "海鳗科",
+      "Muraenesox属",
+      "海鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/298"
+  },
+  {
+    "id": "sp_anguilla_australis",
+    "name": "澳洲鳗鲡",
+    "latin": "Anguilla australis",
+    "aliases": "shortfin eel 短鳍鳗鲡",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "migrate",
+      "fresh"
+    ],
+    "habitat": "澳大利亚东部、新西兰和西南太平洋的河流，繁殖时降海。",
+    "feature": "体圆长似蛇，背鳍起点距鳃孔较远；体色橄榄绿至褐。",
+    "diet": "捕食鱼类、甲壳类、昆虫和水生无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "鳗鲡科",
+      "鳗鲡属",
+      "澳洲鳗鲡"
+    ],
+    "source": "https://www.fishbase.se/summary/297"
+  },
+  {
+    "id": "sp_anguilla_reinhardtii",
+    "name": "雷氏鳗鲡",
+    "latin": "Anguilla reinhardtii",
+    "aliases": "longfin eel 长鳍鳗鲡 花鳗鲡",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "migrate",
+      "fresh"
+    ],
+    "habitat": "澳大利亚东部和新几内亚的河流与河口。",
+    "feature": "背鳍起点远在臀鳍之前，体常具大理石状斑纹。",
+    "diet": "捕食鱼类、甲壳类、蛙类和水鸟雏鸟。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鳗鲡目",
+      "鳗鲡科",
+      "鳗鲡属",
+      "雷氏鳗鲡"
+    ],
+    "source": "https://www.fishbase.se/summary/7512"
+  },
+  {
+    "id": "sp_elops_saurus",
+    "name": "海鲢",
+    "latin": "Elops saurus",
+    "aliases": "ladyfish 海鲢鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "热带和亚热带近岸、河口和潟湖，幼鱼进入淡水。",
+    "feature": "体细长银白，口大上位；受惊常跃出水面。",
+    "diet": "捕食小鱼和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "海鲢目",
+      "海鲢科",
+      "Elops属",
+      "海鲢"
+    ],
+    "source": "https://www.fishbase.se/summary/175"
+  },
+  {
+    "id": "sp_albula_vulpes",
+    "name": "北梭鱼",
+    "latin": "Albula vulpes",
+    "aliases": "bonefish 狐鲣",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "热带近岸浅滩、潟湖和沙底，幼鱼在潮间带。",
+    "feature": "体银白流线，吻尖；是著名的游钓鱼。",
+    "diet": "用吻掘沙捕食甲壳类、蠕虫和贝类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "北梭鱼目",
+      "北梭鱼科",
+      "Albula属",
+      "北梭鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/228"
+  },
+  {
+    "id": "sp_tenualosa_ilisha",
+    "name": "云鲥",
+    "latin": "Tenualosa ilisha",
+    "aliases": "hilsa 伊利莎鲥 印度鲥",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "migrate",
+      "fresh"
+    ],
+    "habitat": "印度洋北部沿海和恒河、布拉马普特拉河等大河，溯河产卵。",
+    "feature": "体侧扁银白，腹缘有棱鳞；是南亚重要食用鱼。",
+    "diet": "滤食浮游植物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "鰶科",
+      "Tenualosa属",
+      "云鲥"
+    ],
+    "source": "https://www.fishbase.se/summary/1596"
+  },
+  {
+    "id": "sp_clupea_pallasii",
+    "name": "太平洋鲱",
+    "latin": "Clupea pallasii",
+    "aliases": "Pacific herring 太平洋青鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北太平洋温带近岸和大陆架，成群活动。",
+    "feature": "体侧扁银白，腹缘棱鳞弱；是重要饵料鱼。",
+    "diet": "滤食浮游动物和小型甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "鲱科",
+      "鲱属",
+      "太平洋鲱"
+    ],
+    "source": "https://www.fishbase.se/summary/1520"
+  },
+  {
+    "id": "sp_sardinops_sagax",
+    "name": "南美拟沙瑙鱼",
+    "latin": "Sardinops sagax",
+    "aliases": "South American pilchard 南美沙丁鱼 秘鲁沙丁鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东南太平洋和西南大西洋的上升流海域，成大群。",
+    "feature": "体侧扁银白，体侧有一列暗色斑点；鳃盖有放射纹。",
+    "diet": "滤食浮游植物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "西鲱科",
+      "Sardinops属",
+      "南美拟沙瑙鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1477"
+  },
+  {
+    "id": "sp_sprattus_sprattus",
+    "name": "欧洲鲱",
+    "latin": "Sprattus sprattus",
+    "aliases": "European sprat  sprat 黍鲱",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东北大西洋、北海和波罗的海的近岸群游小鱼。",
+    "feature": "体小银白，腹缘棱鳞明显；腹部棱鳞尖锐。",
+    "diet": "滤食浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "鲱科",
+      "Sprattus属",
+      "欧洲鲱"
+    ],
+    "source": "https://www.fishbase.se/summary/1357"
+  },
+  {
+    "id": "sp_alosa_alosa",
+    "name": "西鲱",
+    "latin": "Alosa alosa",
+    "aliases": "allis shad 阿利斯鲥",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "migrate",
+      "fresh"
+    ],
+    "habitat": "东北大西洋近岸，溯河到河流产卵。",
+    "feature": "体侧扁银白，体侧常有一列暗斑；上颌缺刻深。",
+    "diet": "滤食浮游动物和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "西鲱科",
+      "Alosa属",
+      "西鲱"
+    ],
+    "source": "https://www.fishbase.se/summary/101"
+  },
+  {
+    "id": "sp_engraulis_ringens",
+    "name": "秘鲁鳀",
+    "latin": "Engraulis ringens",
+    "aliases": "Peruvian anchoveta 秘鲁鳀鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东南太平洋秘鲁和智利沿岸上升流区，成极大群。",
+    "feature": "体小细长银白，吻圆钝突出；是世界产量最高的鱼之一。",
+    "diet": "滤食浮游植物和浮游动物。",
+    "myth": "支撑全球最大的单一物种渔业（鱼粉业）。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "鳀科",
+      "鳀属",
+      "秘鲁鳀"
+    ],
+    "source": "https://www.fishbase.se/summary/4"
+  },
+  {
+    "id": "sp_setipinna_taty",
+    "name": "黄鲫",
+    "latin": "Setipinna taty",
+    "aliases": "hairfin anchovy 黄鲫子鱼 毛口鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸和河口浅海。",
+    "feature": "体侧扁银白，第一胸鳍鳍条延长成丝；口大。",
+    "diet": "滤食浮游动物和小型甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "鳀科",
+      "Setipinna属",
+      "黄鲫"
+    ],
+    "source": "https://www.fishbase.se/summary/611"
+  },
+  {
+    "id": "sp_chirocentrus_dorab",
+    "name": "宝刀鱼",
+    "latin": "Chirocentrus dorab",
+    "aliases": "dorab wolf herring 宝刀 西刀",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋热带近岸表层。",
+    "feature": "体延长侧扁如刀，口大、下颌突出并具犬齿。",
+    "diet": "凶猛捕食其他鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲱形目",
+      "宝刀鱼科",
+      "Chirocentrus属",
+      "宝刀鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/6358"
+  },
+  {
+    "id": "sp_osteoglossum_ferreirai",
+    "name": "黑龙鱼",
+    "latin": "Osteoglossum ferreirai",
+    "aliases": "black arowana 黑骨舌鱼 费氏骨舌鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河支流和内格罗河的黑水流域。",
+    "feature": "幼体黑底具白色或黄色条纹，成体转为银灰；口大上位。",
+    "diet": "捕食小鱼、甲壳类和落水的昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "骨舌鱼科",
+      "Osteoglossum属",
+      "黑龙鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/8117"
+  },
+  {
+    "id": "sp_scleropages_jardinii",
+    "name": "澳洲龙鱼",
+    "latin": "Scleropages jardinii",
+    "aliases": "Australian arowana 珍珠龙鱼 澳洲硬仆骨舌鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "澳大利亚北部和新几内亚的河流与泛滥平原。",
+    "feature": "体侧鳞片具粉红或橙色月牙斑；体型较亚洲龙鱼粗壮。",
+    "diet": "捕食鱼类、甲壳类、昆虫和小型脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "骨舌鱼科",
+      "硬仆骨舌鱼属",
+      "澳洲龙鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/7536"
+  },
+  {
+    "id": "sp_heterotis_niloticus",
+    "name": "非洲龙鱼",
+    "latin": "Heterotis niloticus",
+    "aliases": "African arowana 非洲骨舌鱼 尼罗河龙鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲撒哈拉以南的河流、湖泊和沼泽。",
+    "feature": "体圆长，背臀鳍后位；能滤食也能捕食，具辅助呼吸能力。",
+    "diet": "滤食浮游生物，也吃昆虫、小鱼和植物碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "Arapaimidae科",
+      "Heterotis属",
+      "非洲龙鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2388"
+  },
+  {
+    "id": "sp_notopterus_notopterus",
+    "name": "弓背鱼",
+    "latin": "Notopterus notopterus",
+    "aliases": "featherback 弓背羽鳃鱼 印度刀鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚和东南亚的河流、湖泊和泛滥区。",
+    "feature": "体侧扁如刀，背鳍小如羽，臀鳍极长与尾鳍相连。",
+    "diet": "捕食小鱼、甲壳类和水生昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "弓背鱼科",
+      "Notopterus属",
+      "弓背鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/7990"
+  },
+  {
+    "id": "sp_chitala_chitala",
+    "name": "驼背鱼",
+    "latin": "Chitala chitala",
+    "aliases": "clown knifefish 驼背羽鳃鱼 花刀鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚的河流和湖泊，喜缓流和静水。",
+    "feature": "体侧有一列镶白边的黑色圆斑；背部隆起如驼峰。",
+    "diet": "捕食小鱼、甲壳类和水生昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "弓背鱼科",
+      "Chitala属",
+      "驼背鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2078"
+  },
+  {
+    "id": "sp_gymnarchus_niloticus",
+    "name": "裸臀鱼",
+    "latin": "Gymnarchus niloticus",
+    "aliases": "aba 阿巴鱼 裸臀电鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲尼罗河、乍得湖和尼日尔河的沼泽与缓流。",
+    "feature": "无腹鳍、尾鳍和臀鳍，靠极长的背鳍波状游动；能发电定位。",
+    "diet": "捕食小鱼和甲壳类。",
+    "myth": "与南美电鳗目趋同演化，同样靠弱电定位，但分属不同目。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "裸臀鱼科",
+      "Gymnarchus属",
+      "裸臀鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4519"
+  },
+  {
+    "id": "sp_mormyrus_rume",
+    "name": "长颌鱼",
+    "latin": "Mormyrus rume",
+    "aliases": "mormyrid 鲁氏长颌鱼 象鼻鱼近缘",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲西部和中部的河流底层。",
+    "feature": "吻延长下弯如象鼻；具发电器官用于电定位。",
+    "diet": "用吻探掘底泥捕食蠕虫、昆虫幼虫和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "骨舌鱼目",
+      "象鼻鱼科",
+      "Mormyrus属",
+      "长颌鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2397"
+  },
+  {
+    "id": "sp_hiodon_alosoides",
+    "name": "金眼鱼",
+    "latin": "Hiodon alosoides",
+    "aliases": "goldeye 月眼鱼 金目鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美中部浑浊的大河和湖泊。",
+    "feature": "眼大呈金黄色，适应浑水；体银白似鲱。",
+    "diet": "捕食水生昆虫、小鱼和落水的陆生昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "月眼鱼目",
+      "月眼鱼科",
+      "Hiodon属",
+      "金眼鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2666"
+  },
+  {
+    "id": "sp_eigenmannia_virescens",
+    "name": "透明线翎电鳗",
+    "latin": "Eigenmannia virescens",
+    "aliases": "glass knifefish 玻璃刀鱼 线翎电鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和奥里诺科河的缓流与泛滥区。",
+    "feature": "体半透明，臀鳍极长；靠弱电脉冲导航和通讯。",
+    "diet": "捕食水生昆虫幼虫和小型甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "裸背电鳗目",
+      "玻璃电鳗科",
+      "Eigenmannia属",
+      "透明线翎电鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/12221"
+  },
+  {
+    "id": "sp_apteronotus_albifrons",
+    "name": "黑魔鬼刀",
+    "latin": "Apteronotus albifrons",
+    "aliases": "black ghost knifefish 黑鬼鱼 线翎电鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河流域的缓流和静水底层。",
+    "feature": "体全黑如丝绒，尾端有白色环带；无背鳍，靠臀鳍波动游动。",
+    "diet": "捕食水生昆虫、蠕虫和小型甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "裸背电鳗目",
+      "裸背电鳗科",
+      "Apteronotus属",
+      "黑魔鬼刀"
+    ],
+    "source": "https://www.fishbase.se/summary/12220"
+  },
+  {
+    "id": "sp_gymnotus_carapo",
+    "name": "带纹电鳗",
+    "latin": "Gymnotus carapo",
+    "aliases": "banded knifefish 卡拉波电鳗",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美从墨西哥到阿根廷的淡水缓流和沼泽。",
+    "feature": "体圆长具深色横带或斑纹；能发较强电脉冲。",
+    "diet": "捕食小鱼、甲壳类和水生昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "裸背电鳗目",
+      "裸臀电鳗科",
+      "Gymnotus属",
+      "带纹电鳗"
+    ],
+    "source": "https://www.fishbase.se/summary/10915"
+  },
+  {
+    "id": "sp_pangasianodon_gigas",
+    "name": "巨鲇",
+    "latin": "Pangasianodon gigas",
+    "aliases": "Mekong giant catfish 湄公河巨鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚马公河（湄公河）干流和大型支流。",
+    "feature": "体型巨大无须，眼低位；是现存最大的纯淡水鱼之一。",
+    "diet": "成体主要滤食浮游生物和藻类，幼体吃浮游动物。",
+    "myth": "极危物种，野生种群因筑坝和捕捞急剧下降。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "Pangasiidae科",
+      "Pangasianodon属",
+      "巨鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/6192"
+  },
+  {
+    "id": "sp_pangasius_pangasius",
+    "name": "巴丁鱼",
+    "latin": "Pangasius pangasius",
+    "aliases": "yellowtail catfish 巴丁 巨无齿𩷑近缘",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚和东南亚的大河与河口，幼鱼在淡水。",
+    "feature": "体粗壮，尾鳍黄色；具两对须。",
+    "diet": "杂食偏肉食，吃鱼、甲壳类和植物碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "Pangasiidae科",
+      "Pangasius属",
+      "巴丁鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/292"
+  },
+  {
+    "id": "sp_leiocassis_longirostris",
+    "name": "长吻鮠",
+    "latin": "Tachysurus dumerili",
+    "aliases": "longsnout catfish 江团 肥沱",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国长江、黄河和珠江等水系的底层。",
+    "feature": "吻显著突出如锥；体粉红灰白，脂鳍短。",
+    "diet": "捕食小鱼、虾类和水生昆虫。",
+    "myth": "“江团”是长江名贵食用鱼，鳔肥厚。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "鲿科",
+      "Leiocassis属",
+      "长吻鮠"
+    ],
+    "source": "https://www.fishbase.se/summary/50980"
+  },
+  {
+    "id": "sp_hemibagrus_wyckioides",
+    "name": "红尾护头鲿",
+    "latin": "Hemibagrus wyckioides",
+    "aliases": "Asian redtail catfish 红尾猫 招财猫鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚湄公河和湄南河的大河底层。",
+    "feature": "体灰黑，尾鳍鲜红；头宽扁，须长。",
+    "diet": "凶猛肉食，吃鱼、虾和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "鲿科",
+      "Hemibagrus属",
+      "红尾护头鲿"
+    ],
+    "source": "https://www.fishbase.se/summary/26973"
+  },
+  {
+    "id": "sp_clarias_batrachus",
+    "name": "胡鲇",
+    "latin": "Clarias batrachus",
+    "aliases": "walking catfish 步行鲇 塘虱",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚和东南亚的池塘、稻田、沟渠和沼泽。",
+    "feature": "具鳃上器可呼吸空气，能靠胸鳍在陆地短距离移动。",
+    "diet": "杂食，吃小鱼、昆虫、蠕虫和有机碎屑。",
+    "myth": "能在雨后离水“行走”迁移到新的水体。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "胡子鲶科",
+      "Clarias属",
+      "胡鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/3054"
+  },
+  {
+    "id": "sp_heteropneustes_fossilis",
+    "name": "囊鳃鲇",
+    "latin": "Heteropneustes fossilis",
+    "aliases": "stinging catfish  singhi 囊鳃鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚的池塘、沟渠、稻田和沼泽等静水。",
+    "feature": "具长管状空气囊辅助呼吸；胸鳍棘有毒腺。",
+    "diet": "杂食偏肉食，吃昆虫、蠕虫和小鱼。",
+    "myth": "胸鳍棘刺伤会引起剧痛。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "囊鳃鲇科",
+      "Heteropneustes属",
+      "囊鳃鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/4885"
+  },
+  {
+    "id": "sp_malapterurus_electricus",
+    "name": "电鲇",
+    "latin": "Malapterurus electricus",
+    "aliases": "electric catfish 电猫",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲撒哈拉以南的河流和湖泊底层。",
+    "feature": "皮下有发电层，可放出高达 350 伏的电击；体圆胖无鳞。",
+    "diet": "捕食小鱼和无脊椎动物，先电击再吞食。",
+    "myth": "古埃及壁画中已有电鲇形象，被认为是最早被记录的发电鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "电鲇科",
+      "Malapterurus属",
+      "电鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/2087"
+  },
+  {
+    "id": "sp_synodontis_multipunctatus",
+    "name": "多点歧须鲿",
+    "latin": "Synodontis multipunctatus",
+    "aliases": "cuckoo catfish 杜鹃鲇 多点倒立鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲坦噶尼喀湖的岩礁和沙底。",
+    "feature": "体具黑色圆斑；会把卵混入慈鲷口中让其代孵（巢寄生）。",
+    "diet": "吃昆虫、甲壳类和慈鲷的卵。",
+    "myth": "是著名的“杜鹃式”巢寄生鱼，利用口孵慈鲷抚育后代。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "倒立鲶科",
+      "歧须鮠属",
+      "多点歧须鲿"
+    ],
+    "source": "https://www.fishbase.se/summary/9596"
+  },
+  {
+    "id": "sp_platydoras_armatulus",
+    "name": "条纹盾皮鲇",
+    "latin": "Platydoras armatulus",
+    "aliases": "striped raphael catfish 条纹拉斐尔鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和奥里诺科河的缓流底层。",
+    "feature": "体侧有一条浅色纵带；体被骨板，能发声。",
+    "diet": "杂食，吃昆虫、甲壳类、蠕虫和植物碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "陶乐鲇科",
+      "Platydoras属",
+      "条纹盾皮鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/47627"
+  },
+  {
+    "id": "sp_pseudoplatystoma_fasciatum",
+    "name": "条纹鸭嘴鲇",
+    "latin": "Pseudoplatystoma fasciatum",
+    "aliases": "barred sorubim 条纹苏鲁宾鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和奥里诺科河的大河底层。",
+    "feature": "头扁长如鸭嘴，体具黑色横带或条纹；是大型游钓鱼。",
+    "diet": "凶猛捕食鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "长须鲶科",
+      "Pseudoplatystoma属",
+      "条纹鸭嘴鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/6410"
+  },
+  {
+    "id": "sp_pseudoplatystoma_corruscans",
+    "name": "斑点鸭嘴鲇",
+    "latin": "Pseudoplatystoma corruscans",
+    "aliases": "spotted sorubim 斑点苏鲁宾鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美巴拉那河和巴拉圭河流域的大河。",
+    "feature": "头扁长，体具黑色圆斑；体型大。",
+    "diet": "捕食鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "长须鲶科",
+      "Pseudoplatystoma属",
+      "斑点鸭嘴鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/8674"
+  },
+  {
+    "id": "sp_hypostomus_plecostomus",
+    "name": "下口鲇",
+    "latin": "Hypostomus plecostomus",
+    "aliases": "suckermouth catfish 清道夫 琵琶鼠",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美河流底层，已被广泛引入世界各地。",
+    "feature": "口下位成吸盘状，体被骨板；常吸附刮食藻类。",
+    "diet": "刮食藻类、生物膜和有机碎屑，也吃动物性食物。",
+    "myth": "作为“清道夫”被引入多地，已成为入侵物种。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "骨甲鲶科",
+      "Hypostomus属",
+      "下口鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/3057"
+  },
+  {
+    "id": "sp_otocinclus_vittatus",
+    "name": "小精灵鱼",
+    "latin": "Otocinclus vittatus",
+    "aliases": "dwarf otocinclus 小精灵 耳斑鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美河流和水草丰茂的静水。",
+    "feature": "体型小，口下位吸盘状；是著名的食藻观赏鱼。",
+    "diet": "刮食藻类和生物膜。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "骨甲鲶科",
+      "Otocinclus属",
+      "小精灵鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/50462"
+  },
+  {
+    "id": "sp_corydoras_panda",
+    "name": "熊猫鼠",
+    "latin": "Corydoras panda",
+    "aliases": "panda cory 熊猫兵鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "秘鲁亚马逊河支流的缓流底层。",
+    "feature": "体白具黑斑，眼和背鳍、尾柄的黑斑似熊猫配色。",
+    "diet": "觅食底泥中的蠕虫、昆虫幼虫和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "美鲇科",
+      "Corydoras属",
+      "熊猫鼠"
+    ],
+    "source": "https://www.fishbase.se/summary/12188"
+  },
+  {
+    "id": "sp_corydoras_sterbai",
+    "name": "斯特巴鼠",
+    "latin": "Corydoras sterbai",
+    "aliases": "Sterba's cory 斯特巴兵鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "巴西和玻利维亚的瓜波雷河等缓流底层。",
+    "feature": "头具白色虫状斑，鳍橙红；是受欢迎的观赏鼠鱼。",
+    "diet": "觅食底栖无脊椎动物和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "美鲇科",
+      "Corydoras属",
+      "斯特巴鼠"
+    ],
+    "source": "https://www.fishbase.se/summary/46235"
+  },
+  {
+    "id": "sp_farlowella_acus",
+    "name": "管吻鲇",
+    "latin": "Farlowella acus",
+    "aliases": "twig catfish 枝牙鲇 管吻锉甲鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美委内瑞拉和圭亚那的河流底层。",
+    "feature": "体极细长如树枝，吻延长成管；拟态枯枝。",
+    "diet": "刮食藻类和生物膜。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "骨甲鲶科",
+      "Farlowella属",
+      "管吻鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/11280"
+  },
+  {
+    "id": "sp_vandellia_cirrhosa",
+    "name": "寄生鲇",
+    "latin": "Vandellia cirrhosa",
+    "aliases": "candiru 牙签鱼 寄生毛鼻鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河流域的沙底河流。",
+    "feature": "体小半透明，鳃盖具倒棘；会钻入大鱼鳃腔吸血。",
+    "diet": "寄生吸血，附着于大鱼鳃部取食血液。",
+    "myth": "传闻会误入人体尿道，但实际记录极少且多被夸大。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "毛鼻鲇科",
+      "Vandellia属",
+      "寄生鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/8811"
+  },
+  {
+    "id": "sp_chaca_chaca",
+    "name": "蟾胡鲇",
+    "latin": "Chaca chaca",
+    "aliases": "frogmouth catfish 蟾 方形头鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚和东南亚的静水或缓流底层。",
+    "feature": "头极宽扁如蟾，体似枯叶；伏击捕食。",
+    "diet": "伏击吞食小鱼和虾。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "蟾胡鲇科",
+      "Chaca属",
+      "蟾胡鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/10258"
+  },
+  {
+    "id": "sp_bunocephalus_coracoideus",
+    "name": "班卓琴鲇",
+    "latin": "Bunocephalus coracoideus",
+    "aliases": "banjo catfish 班卓 吉他鲇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和奥里诺科河的沙泥底静水。",
+    "feature": "体前部宽扁如班卓琴，后部细；拟态枯叶。",
+    "diet": "觅食底栖无脊椎动物和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "班卓鲇科",
+      "Bunocephalus属",
+      "班卓琴鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/12152"
+  },
+  {
+    "id": "sp_pylodictis_olivaris",
+    "name": "扁头鲇",
+    "latin": "Pylodictis olivaris",
+    "aliases": "flathead catfish 扁头 黄猫",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美中部大河的深潭和倒木附近。",
+    "feature": "头极扁，下颌突出；体黄褐具斑驳。",
+    "diet": "几乎专食活鱼，是顶级淡水捕食者。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲇形目",
+      "鮰科",
+      "Pylodictis属",
+      "扁头鲇"
+    ],
+    "source": "https://www.fishbase.se/summary/3051"
+  },
+  {
+    "id": "sp_serrasalmus_rhombeus",
+    "name": "黑食人鱼",
+    "latin": "Serrasalmus rhombeus",
+    "aliases": "black piranha 黑锯脂鲤 菱锯脂鲤",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和圭亚那河流的缓流与泛滥区。",
+    "feature": "体高而侧扁，成体深灰至黑；下颌强壮具三角形利齿。",
+    "diet": "肉食，捕食鱼类，也吃腐肉和落水果实。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "锯脂鲤科",
+      "Serrasalmus属",
+      "黑食人鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/11970"
+  },
+  {
+    "id": "sp_piaractus_mesopotamicus",
+    "name": "短盖肥脂鲤",
+    "latin": "Piaractus mesopotamicus",
+    "aliases": "small-scaled pacu  pacu 淡水白鲳",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美巴拉那河和巴拉圭河流域的河流与泛滥区。",
+    "feature": "体高侧扁似鲳，成体银灰至黑；齿似人臼齿。",
+    "diet": "杂食偏植食，吃果实、种子、藻类和动物性食物。",
+    "myth": "被作为“淡水白鲳”引入多地养殖。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "锯脂鲤科",
+      "Piaractus属",
+      "短盖肥脂鲤"
+    ],
+    "source": "https://www.fishbase.se/summary/55383"
+  },
+  {
+    "id": "sp_metynnis_argenteus",
+    "name": "银板鱼",
+    "latin": "Metynnis argenteus",
+    "aliases": "silver dollar 银美元鱼 银 Metynnis",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和圭亚那河流的缓流。",
+    "feature": "体极侧扁近圆形，银白如硬币；性情温和。",
+    "diet": "偏植食，吃藻类、植物和少量动物性食物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "锯脂鲤科",
+      "Metynnis属",
+      "银板鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/25518"
+  },
+  {
+    "id": "sp_salminus_brasiliensis",
+    "name": "黄金河虎",
+    "latin": "Salminus brasiliensis",
+    "aliases": "dourado  golden dorado 巴西黄金鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美巴拉那河、巴拉圭河和乌拉圭河的急流。",
+    "feature": "体金黄具橙色鳍，头大牙利；是顶级游钓鱼。",
+    "diet": "凶猛捕食其他鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "鲑脂鲤科",
+      "Salminus属",
+      "黄金河虎"
+    ],
+    "source": "https://www.fishbase.se/summary/56329"
+  },
+  {
+    "id": "sp_hydrolycus_scomberoides",
+    "name": "吸血鬼鱼",
+    "latin": "Hydrolycus scomberoides",
+    "aliases": "payara  vampire fish 巨水狼脂鲤",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和奥里诺科河的急流。",
+    "feature": "下颌有两根极长犬齿，上颌有对应孔洞容纳。",
+    "diet": "捕食鱼类，用长牙刺穿猎物。",
+    "myth": "因两根獠牙被称为“吸血鬼鱼”。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "犬齿脂鲤科",
+      "Hydrolycus属",
+      "吸血鬼鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/6419"
+  },
+  {
+    "id": "sp_hoplias_malabaricus",
+    "name": "虎脂鲤",
+    "latin": "Hoplias malabaricus",
+    "aliases": "wolf fish  trahira 虎鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中美到南美阿根廷的静水和缓流。",
+    "feature": "体圆长似鳢，口大牙利；耐低氧。",
+    "diet": "伏击捕食鱼类、甲壳类和两栖类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "虎脂鲤科",
+      "Hoplias属",
+      "虎脂鲤"
+    ],
+    "source": "https://www.fishbase.se/summary/4757"
+  },
+  {
+    "id": "sp_gasteropelecus_sternicla",
+    "name": "银斧鱼",
+    "latin": "Gasteropelecus sternicla",
+    "aliases": "silver hatchetfish 胸斧鱼 银斧",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和圭亚那的静水表层。",
+    "feature": "胸部极度膨大如斧刃，胸鳍发达；能跃出水面滑翔。",
+    "diet": "捕食水面昆虫和落水的陆生昆虫。",
+    "myth": "能拍动胸鳍跃出水面短距离滑翔以逃避敌害。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "胸斧鱼科",
+      "Gasteropelecus属",
+      "银斧鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/10725"
+  },
+  {
+    "id": "sp_hyphessobrycon_amandae",
+    "name": "火焰灯",
+    "latin": "Hyphessobrycon amandae",
+    "aliases": "ember tetra  ember 火精灵灯",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "巴西阿拉瓜亚河流域的黑水溪流。",
+    "feature": "体小通体橙红如余烬；性情温和。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "Acestrorhamphidae 科",
+      "鲃脂鲤属",
+      "火焰灯"
+    ],
+    "source": "https://www.fishbase.se/summary/12376"
+  },
+  {
+    "id": "sp_paracheirodon_simulans",
+    "name": "绿莲灯",
+    "latin": "Paracheirodon simulans",
+    "aliases": "green neon tetra 绿霓虹灯 模拟 Paracheirodon",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美内格罗河和奥里诺科河上游的黑水。",
+    "feature": "体侧蓝绿纵带更偏绿，腹部红色较浅；体型比红绿灯更小。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "Acestrorhamphidae 科",
+      "霓虹脂鲤属",
+      "绿莲灯"
+    ],
+    "source": "https://www.fishbase.se/summary/12394"
+  },
+  {
+    "id": "sp_hemigrammus_rhodostomus",
+    "name": "红鼻剪刀",
+    "latin": "Petitella rhodostoma",
+    "aliases": "rummy-nose tetra 红鼻灯 红头剪刀",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河下游的缓流和黑水。",
+    "feature": "头部鲜红，尾鳍具黑白相间斑纹；对水质敏感。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "头部红色深浅可作为水质健康的指示。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "Acestrorhamphidae 科",
+      "Hemigrammus属",
+      "红鼻剪刀"
+    ],
+    "source": "https://www.fishbase.se/summary/12370"
+  },
+  {
+    "id": "sp_thayeria_boehlkei",
+    "name": "企鹅灯",
+    "latin": "Thayeria boehlkei",
+    "aliases": "penguin tetra 企鹅鱼 博氏 Thayeria",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河和托坎廷斯河的缓流。",
+    "feature": "体侧有一条黑色纵带延伸至尾鳍下叶；游姿头向上倾斜。",
+    "diet": "吃小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "Acestrorhamphidae 科",
+      "Thayeria属",
+      "企鹅灯"
+    ],
+    "source": "https://www.fishbase.se/summary/10716"
+  },
+  {
+    "id": "sp_pristella_maxillaris",
+    "name": "X射线灯",
+    "latin": "Pristella maxillaris",
+    "aliases": "X-ray tetra 透明灯 玻璃拉拉灯",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南美亚马逊河下游和圭亚那的缓流与河口。",
+    "feature": "体半透明可见骨骼，背鳍和臀鳍具黑白黄斑。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "体透明如 X 光片，故称 X 射线灯。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "Acestrorhamphidae 科",
+      "Pristella属",
+      "X射线灯"
+    ],
+    "source": "https://www.fishbase.se/summary/10697"
+  },
+  {
+    "id": "sp_distichodus_sexfasciatus",
+    "name": "六带复齿脂鲤",
+    "latin": "Distichodus sexfasciatus",
+    "aliases": "sixbar distichodus 六带 Distichodus",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲刚果河下游的急流和岩礁。",
+    "feature": "体具六条黑色横带，鳍橙红；口小具双列齿。",
+    "diet": "刮食藻类和植物，也吃小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "脂鲤目",
+      "复齿脂鲤科",
+      "Distichodus属",
+      "六带复齿脂鲤"
+    ],
+    "source": "https://www.fishbase.se/summary/10787"
+  },
+  {
+    "id": "sp_myxocyprinus_asiaticus",
+    "name": "胭脂鱼",
+    "latin": "Myxocyprinus asiaticus",
+    "aliases": "Chinese high-fin banded shark 一帆风顺 黄排",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国长江和闽江等水系的底层。",
+    "feature": "幼鱼背鳍极高如帆，体具三条黑横带；成体背鳍降低、体色胭脂红。",
+    "diet": "底栖吸食底泥中的无脊椎动物和有机碎屑。",
+    "myth": "幼鱼观赏名“一帆风顺”，是中国特有珍稀保护鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "亚口鱼科",
+      "Myxocyprinus属",
+      "胭脂鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/12304"
+  },
+  {
+    "id": "sp_catostomus_commersonii",
+    "name": "康氏亚口鱼",
+    "latin": "Catostomus commersonii",
+    "aliases": "white sucker 白亚口鱼 康氏 sucker",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美东部的河流和湖泊底层。",
+    "feature": "口下位呈吸盘状，唇厚；体圆长灰褐。",
+    "diet": "吸食底泥中的无脊椎动物和有机碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "亚口鱼科",
+      "Catostomus属",
+      "康氏亚口鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2965"
+  },
+  {
+    "id": "sp_elopichthys_bambusa",
+    "name": "鳡鱼",
+    "latin": "Elopichthys bambusa",
+    "aliases": "yellowcheek 鳡 黄钻",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国东部各大水系的中上层。",
+    "feature": "体延长似梭，头尖口大；是凶猛的淡水掠食鱼。",
+    "diet": "几乎专食其他鱼类，捕食能力强。",
+    "myth": "俗称“水老虎”，是淡水养殖业的害鱼但也是游钓对象。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Elopichthys属",
+      "鳡鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/12068"
+  },
+  {
+    "id": "sp_cirrhinus_molitorella",
+    "name": "鲮鱼",
+    "latin": "Cirrhinus molitorella",
+    "aliases": "mud carp 土鲮 鲮公",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国南方和东南亚的河流与池塘底层。",
+    "feature": "口下位，须两对；体银白，是华南重要养殖鱼。",
+    "diet": "刮食藻类、有机碎屑和底栖生物。",
+    "myth": "是华南“四大家鱼”之外的重要养殖种，不耐低温。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Cirrhinus属",
+      "鲮鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/49051"
+  },
+  {
+    "id": "sp_crossocheilus_siamensis",
+    "name": "黑线飞狐",
+    "latin": "Crossocheilus oblongus",
+    "aliases": "Siamese algae eater 黑线狐 食藻鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚泰国和马来半岛的河流与溪流。",
+    "feature": "体侧有一条贯穿到尾鳍的黑色纵带；是著名食藻鱼。",
+    "diet": "刮食藻类，尤其喜食黑毛藻。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Crossocheilus属",
+      "黑线飞狐"
+    ],
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014423"
+  },
+  {
+    "id": "sp_gyrinocheilus_aymonieri",
+    "name": "清苔鼠",
+    "latin": "Gyrinocheilus aymonieri",
+    "aliases": "Chinese algae eater 食藻鳅 金苔鼠",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚和中国南方的急流溪流。",
+    "feature": "口下位成吸盘状，可吸附岩石；幼鱼食藻，成鱼偏杂食。",
+    "diet": "幼鱼刮食藻类，成鱼也吃碎屑和动物性食物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "食藻鳅科",
+      "Gyrinocheilus属",
+      "清苔鼠"
+    ],
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026903"
+  },
+  {
+    "id": "sp_epalzeorhynchos_frenatum",
+    "name": "彩虹鲨",
+    "latin": "Epalzeorhynchos frenatum",
+    "aliases": "rainbow shark 红鳍鲨 彩虹野鲮",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚泰国和马来半岛的河流。",
+    "feature": "体灰黑，各鳍鲜红；体型似鲨但属鲤科。",
+    "diet": "杂食，吃藻类、碎屑和小型无脊椎动物。",
+    "myth": "名字里有“鲨”，却是鲤形目的淡水鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "角吻鱼属",
+      "彩虹鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/12069"
+  },
+  {
+    "id": "sp_labeo_chrysophekadion",
+    "name": "黑鲨",
+    "latin": "Labeo chrysophekadion",
+    "aliases": "black shark minnow 黑野鲮 黑 Labeo",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚湄公河和湄南河的大河。",
+    "feature": "体全黑，背鳍高大如鲨；体型大。",
+    "diet": "杂食，吃藻类、碎屑和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "野鲮属",
+      "黑鲨"
+    ],
+    "source": "https://www.fishbase.se/summary/12102"
+  },
+  {
+    "id": "sp_catlocarpio_siamensis",
+    "name": "巨暹罗鲤",
+    "latin": "Catlocarpio siamensis",
+    "aliases": "giant barb 巨鲤 暹罗巨鲤",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚湄公河的大河和泛滥区。",
+    "feature": "头大无须，体型巨大；是现存最大的鲤科鱼之一。",
+    "diet": "杂食偏植食，吃藻类、浮游植物和果实。",
+    "myth": "极危物种，野生种群稀少。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Catlocarpio属",
+      "巨暹罗鲤"
+    ],
+    "source": "https://www.fishbase.se/summary/12060"
+  },
+  {
+    "id": "sp_tor_putitora",
+    "name": "金吉罗",
+    "latin": "Tor putitora",
+    "aliases": "golden mahseer 喜马拉雅金吉罗 金 Mahseer",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚喜马拉雅山麓的急流河流。",
+    "feature": "体金黄，鳞大具金属光泽；是著名游钓鱼。",
+    "diet": "杂食，吃藻类、昆虫、小鱼和果实。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Tor属",
+      "金吉罗"
+    ],
+    "source": "https://www.fishbase.se/summary/9194"
+  },
+  {
+    "id": "sp_leptobarbus_hoevenii",
+    "name": "苏丹鱼",
+    "latin": "Leptobarbus hoevenii",
+    "aliases": "sultan barb 苏丹 barb 霍氏细须鲃",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "东南亚泰国、马来半岛和印尼的河流与沼泽。",
+    "feature": "体银白，鳍橙红；眼上半红色。",
+    "diet": "杂食，吃植物、昆虫和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Leptobarbus属",
+      "苏丹鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4797"
+  },
+  {
+    "id": "sp_dawkinsia_filamentosa",
+    "name": "丝鳍鲃",
+    "latin": "Dawkinsia filamentosa",
+    "aliases": "filament barb 丝鳍 Dawkinsia",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "印度南部和斯里兰卡的河流。",
+    "feature": "雄鱼背鳍鳍条延长成丝；体侧有黑斑。",
+    "diet": "杂食，吃藻类、昆虫和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Dawkinsia属",
+      "丝鳍鲃"
+    ],
+    "source": "https://www.fishbase.se/summary/4473"
+  },
+  {
+    "id": "sp_pethia_nigrofasciata",
+    "name": "黑宝石鲃",
+    "latin": "Pethia nigrofasciata",
+    "aliases": "black ruby barb 黑红宝石鲃",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "斯里兰卡的溪流和河流。",
+    "feature": "雄鱼繁殖期体色深红至紫黑，具金属光泽。",
+    "diet": "杂食，吃藻类、昆虫和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "无须鲃属",
+      "黑宝石鲃"
+    ],
+    "source": "https://www.fishbase.se/summary/6144"
+  },
+  {
+    "id": "sp_rhodeus_sinensis",
+    "name": "中华鳑鲏",
+    "latin": "Rhodeus sinensis",
+    "aliases": "Chinese bitterling 中华鳑 鳑鲏",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国东部和朝鲜半岛的静水与缓流。",
+    "feature": "体高而极侧扁，繁殖期雄鱼婚姻色艳丽；雌鱼具产卵管。",
+    "diet": "吃藻类、浮游生物和有机碎屑。",
+    "myth": "雌鱼把卵产入河蚌体内孵化，与河蚌共生。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "鳑鲏属",
+      "中华鳑鲏"
+    ],
+    "source": "https://www.fishbase.se/summary/54926"
+  },
+  {
+    "id": "sp_rhodeus_ocellatus",
+    "name": "高体鳑鲏",
+    "latin": "Rhodeus ocellatus",
+    "aliases": "rosy bitterling 高体鳑 牛屎鲫",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国南方、台湾和东南亚的静水与缓流。",
+    "feature": "体高而极侧扁，繁殖期雄鱼体色红艳；雌鱼具产卵管。",
+    "diet": "吃藻类、浮游生物和有机碎屑。",
+    "myth": "与河蚌共生繁殖，雌鱼将卵产入蚌体。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "鳑鲏属",
+      "高体鳑鲏"
+    ],
+    "source": "https://www.fishbase.se/summary/4784"
+  },
+  {
+    "id": "sp_abbottina_rivularis",
+    "name": "棒花鱼",
+    "latin": "Abbottina rivularis",
+    "aliases": "Amur false gudgeon 棒花 沙锤",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国东部、朝鲜半岛和日本的河流底层。",
+    "feature": "体圆长，头尖，体侧有一列黑斑；口下位具须。",
+    "diet": "觅食底栖无脊椎动物和有机碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鮈科",
+      "Abbottina属",
+      "棒花鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/22903"
+  },
+  {
+    "id": "sp_hemibarbus_maculatus",
+    "name": "花䱻",
+    "latin": "Hemibarbus maculatus",
+    "aliases": "spotted steed 花骨鱼 麻花鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国东部和东南亚的河流底层。",
+    "feature": "体侧具多数黑色斑点；须两对，口下位。",
+    "diet": "觅食底栖无脊椎动物、虾类和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鮈科",
+      "Hemibarbus属",
+      "花䱻"
+    ],
+    "source": "https://www.fishbase.se/summary/4752"
+  },
+  {
+    "id": "sp_danio_choprae",
+    "name": "火焰丹尼",
+    "latin": "Danio choprae",
+    "aliases": "glowlight danio  Chopra danio 火 Danio",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "缅甸伊洛瓦底江流域的清澈溪流。",
+    "feature": "体侧有橙红纵带和蓝绿光泽；体型小。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "丹鱼科",
+      "斑马鱼属",
+      "火焰丹尼"
+    ],
+    "source": "https://www.fishbase.se/summary/24366"
+  },
+  {
+    "id": "sp_devario_aequipinnatus",
+    "name": "大丹鱼",
+    "latin": "Devario aequipinnatus",
+    "aliases": "giant danio  giant danio 大德瓦丹",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚印度、斯里兰卡和缅甸的河流。",
+    "feature": "体较高，具蓝黄相间纵带；体型比斑马鱼大。",
+    "diet": "吃昆虫和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "丹鱼科",
+      "Devario属",
+      "大丹鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/10829"
+  },
+  {
+    "id": "sp_paramisgurnus_dabryanus",
+    "name": "大鳞副泥鳅",
+    "latin": "Paramisgurnus dabryanus",
+    "aliases": "largescale loach 大鳞泥鳅 副泥鳅",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国东部和朝鲜半岛的静水与缓流底层。",
+    "feature": "鳞比泥鳅大，体侧具不规则黑斑；口须五对。",
+    "diet": "觅食底栖无脊椎动物和有机碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鳅科",
+      "Paramisgurnus属",
+      "大鳞副泥鳅"
+    ],
+    "source": "https://www.fishbase.se/summary/17244"
+  },
+  {
+    "id": "sp_cobitis_taenia",
+    "name": "花鳅",
+    "latin": "Cobitis taenia",
+    "aliases": "spined loach 欧洲花鳅",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "欧洲和西伯利亚的河流与湖泊底层。",
+    "feature": "体细长具纵列黑斑；眼下有一根可竖立的棘。",
+    "diet": "觅食底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鳅科",
+      "Cobitis属",
+      "花鳅"
+    ],
+    "source": "https://www.fishbase.se/summary/6378"
+  },
+  {
+    "id": "sp_botia_almorhae",
+    "name": "网纹沙鳅",
+    "latin": "Botia almorhae",
+    "aliases": "yo-yo loach 悠悠球沙鳅 网纹 Botia",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚印度和巴基斯坦的河流底层。",
+    "feature": "体具网状或 Y 形黑纹；眼下有棘。",
+    "diet": "觅食螺类、昆虫幼虫和底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "沙鳅科",
+      "Botia属",
+      "网纹沙鳅"
+    ],
+    "source": "https://www.fishbase.se/summary/24687"
+  },
+  {
+    "id": "sp_yasuhikotakia_sidthimunki",
+    "name": "侏儒链沙鳅",
+    "latin": "Ambastaia sidthimunki",
+    "aliases": "dwarf chain loach 链纹沙鳅 小精灵沙鳅",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "泰国和缅甸的溪流与河流。",
+    "feature": "体侧具链状相连的黑斑；体型小。",
+    "diet": "觅食螺类和底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "沙鳅科",
+      "Yasuhikotakia属",
+      "侏儒链沙鳅"
+    ],
+    "source": "https://www.fishbase.se/summary/10910"
+  },
+  {
+    "id": "sp_sewellia_lineolata",
+    "name": "线纹西韦尔鳅",
+    "latin": "Sewellia lineolata",
+    "aliases": "reticulated hillstream loach 网纹爬岩鳅",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "越南的急流溪流。",
+    "feature": "体极扁平如琵琶，具网状花纹；胸腹鳍平展吸附岩石。",
+    "diet": "刮食藻类和生物膜。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "爬岩鳅科",
+      "Sewellia属",
+      "线纹西韦尔鳅"
+    ],
+    "source": "https://www.fishbase.se/summary/26831"
+  },
+  {
+    "id": "sp_phoxinus_phoxinus",
+    "name": "欧洲鱥",
+    "latin": "Phoxinus phoxinus",
+    "aliases": "European minnow 欧洲米诺鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "欧洲和西伯利亚的清澈溪流与湖泊。",
+    "feature": "体小细长，繁殖期雄鱼腹部鲜红；喜冷水。",
+    "diet": "吃昆虫、甲壳类和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Phoxinus属",
+      "欧洲鱥"
+    ],
+    "source": "https://www.fishbase.se/summary/4661"
+  },
+  {
+    "id": "sp_notemigonus_crysoleucas",
+    "name": "金体美鳊",
+    "latin": "Notemigonus crysoleucas",
+    "aliases": "golden shiner 金 shiner 金体美鳊鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美东部的静水和缓流。",
+    "feature": "体侧扁金黄，侧线明显下弯；常作饵料鱼。",
+    "diet": "杂食，吃浮游生物、昆虫和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲤形目",
+      "鲤科",
+      "Notemigonus属",
+      "金体美鳊"
+    ],
+    "source": "https://www.fishbase.se/summary/276"
+  },
+  {
+    "id": "sp_hucho_hucho",
+    "name": "多瑙哲罗鱼",
+    "latin": "Hucho hucho",
+    "aliases": "huchen 多瑙河哲罗鲑",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "欧洲多瑙河流域的冷水急流。",
+    "feature": "体延长似鳟，体侧具 X 形或星状黑斑；是大型淡水鲑。",
+    "diet": "捕食鱼类和大型无脊椎动物。",
+    "myth": "濒危物种，仅存于多瑙河部分支流。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "Hucho属",
+      "多瑙哲罗鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4664"
+  },
+  {
+    "id": "sp_hucho_taimen",
+    "name": "哲罗鲑",
+    "latin": "Hucho taimen",
+    "aliases": "taimen 哲罗鱼 大红鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中亚和东北亚的冷水河流与湖泊。",
+    "feature": "体型巨大的淡水鲑，体侧具小十字斑；繁殖期体色变红。",
+    "diet": "捕食鱼类、蛙类甚至水鸟和小型哺乳动物。",
+    "myth": "是现存最大的鲑科鱼之一，传说有吞食水鸟的记录。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "Hucho属",
+      "哲罗鲑"
+    ],
+    "source": "https://www.fishbase.se/summary/8681"
+  },
+  {
+    "id": "sp_salvelinus_malma",
+    "name": "花羔红点鲑",
+    "latin": "Salvelinus malma",
+    "aliases": "Dolly Varden 花羔红点鲑 多莉瓦登",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "北太平洋沿岸的冷水河流和近海，部分个体入海。",
+    "feature": "体具浅色（粉白）斑点于深色底上，区别于鳟的深斑浅底。",
+    "diet": "吃昆虫、甲壳类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "Salvelinus属",
+      "花羔红点鲑"
+    ],
+    "source": "https://www.fishbase.se/summary/2691"
+  },
+  {
+    "id": "sp_salvelinus_confluentus",
+    "name": "壮体红点鲑",
+    "latin": "Salvelinus confluentus",
+    "aliases": "bull trout 牛鳟 壮体鲑",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "北美西北部的冷水河流和湖泊。",
+    "feature": "体具浅色斑点，头大；是濒危的冷水指示种。",
+    "diet": "捕食鱼类和大型无脊椎动物。",
+    "myth": "对水温和栖息地破碎化极敏感，是保护生物学旗舰种。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "Salvelinus属",
+      "壮体红点鲑"
+    ],
+    "source": "https://www.fishbase.se/summary/2690"
+  },
+  {
+    "id": "sp_oncorhynchus_aguabonita",
+    "name": "金鳟",
+    "latin": "Oncorhynchus aguabonita",
+    "aliases": "golden trout 加州金鳟",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "美国加州内华达山脉的高海拔冷水溪流。",
+    "feature": "体金黄至橙红，体侧具玫瑰色纵带；是高海拔特有种。",
+    "diet": "吃昆虫和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "钩吻鲑属",
+      "金鳟"
+    ],
+    "source": "https://www.fishbase.se/summary/2686"
+  },
+  {
+    "id": "sp_coregonus_clupeaformis",
+    "name": "湖白鲑",
+    "latin": "Coregonus clupeaformis",
+    "aliases": "lake whitefish 湖白鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美北部的冷水湖泊和河流。",
+    "feature": "体银白似鲱，口小；是重要食用和游钓鱼。",
+    "diet": "吃底栖无脊椎动物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "Coregonus属",
+      "湖白鲑"
+    ],
+    "source": "https://www.fishbase.se/summary/234"
+  },
+  {
+    "id": "sp_thymallus_thymallus",
+    "name": "欧洲茴鱼",
+    "latin": "Thymallus thymallus",
+    "aliases": "European grayling 欧洲茴 灰林鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "欧洲和西伯利亚的冷水急流。",
+    "feature": "背鳍高大如帆，具彩色斑点；体具茴香味。",
+    "diet": "吃昆虫、甲壳类和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲑形目",
+      "鲑科",
+      "茴鱼属",
+      "欧洲茴鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4605"
+  },
+  {
+    "id": "sp_osmerus_mordax",
+    "name": "胡瓜鱼",
+    "latin": "Osmerus mordax",
+    "aliases": "rainbow smelt 彩虹胡瓜鱼 美洲胡瓜鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "北美东北部的冷水湖泊和近海，部分溯河。",
+    "feature": "体小银白，具黄瓜般气味；口大具犬齿。",
+    "diet": "吃浮游动物和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "胡瓜鱼目",
+      "胡瓜鱼科",
+      "Osmerus属",
+      "胡瓜鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/253"
+  },
+  {
+    "id": "sp_hypomesus_nipponensis",
+    "name": "池沼公鱼",
+    "latin": "Hypomesus nipponensis",
+    "aliases": "pond smelt 日本公鱼 池沼公鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "西北太平洋沿岸和引入的冷水湖泊。",
+    "feature": "体小银白半透明；是重要饵料和食用鱼。",
+    "diet": "吃浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "胡瓜鱼目",
+      "胡瓜鱼科",
+      "Hypomesus属",
+      "池沼公鱼"
+    ],
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279421"
+  },
+  {
+    "id": "sp_mallotus_villosus",
+    "name": "毛鳞鱼",
+    "latin": "Mallotus villosus",
+    "aliases": "capelin 毛鳞 胡瓜鱼近缘",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北大西洋和北太平洋的冷水海域。",
+    "feature": "体小银白，雄鱼繁殖期体侧具绒毛状鳞带。",
+    "diet": "吃浮游动物。",
+    "myth": "是鳕鱼、海鸟和鲸的重要饵料鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "胡瓜鱼目",
+      "胡瓜鱼科",
+      "Mallotus属",
+      "毛鳞鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/252"
+  },
+  {
+    "id": "sp_spirinchus_lanceolatus",
+    "name": "柳叶鱼",
+    "latin": "Spirinchus lanceolatus",
+    "aliases": "shishamo 柳叶 多春鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "西北太平洋北海道沿岸，溯河产卵。",
+    "feature": "体小似柳叶，雌鱼腹内多卵；是著名食用鱼。",
+    "diet": "吃浮游动物。",
+    "myth": "“多春鱼”因雌鱼满腹鱼卵而得名。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "胡瓜鱼目",
+      "胡瓜鱼科",
+      "Spirinchus属",
+      "柳叶鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/6557"
+  },
+  {
+    "id": "sp_galaxias_maculatus",
+    "name": "大斑南乳鱼",
+    "latin": "Galaxias maculatus",
+    "aliases": "inanga  common galaxias 大斑 galaxias",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "南半球澳大利亚、新西兰和南美的冷水河流与河口。",
+    "feature": "体小无鳞，具金色或银色斑纹；幼鱼入海育肥。",
+    "diet": "吃昆虫和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "南乳鱼目",
+      "南乳鱼科",
+      "Galaxias属",
+      "大斑南乳鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/7579"
+  },
+  {
+    "id": "sp_esox_americanus",
+    "name": "红鳍狗鱼",
+    "latin": "Esox americanus",
+    "aliases": "redfin pickerel 美洲小狗鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美东部的静水和缓流沼泽。",
+    "feature": "体小似狗鱼，鳍橙红；体侧具虫状纹。",
+    "diet": "伏击捕食小鱼和昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "狗鱼目",
+      "狗鱼科",
+      "Esox属",
+      "红鳍狗鱼"
+    ],
+    "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021987"
+  },
+  {
+    "id": "sp_esox_niger",
+    "name": "链纹狗鱼",
+    "latin": "Esox niger",
+    "aliases": "chain pickerel 链纹狗鱼 链狗鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美东部的静水和缓流。",
+    "feature": "体侧具链状相连的深色网纹；鳍橙黄。",
+    "diet": "伏击捕食鱼类、昆虫和两栖类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "狗鱼目",
+      "狗鱼科",
+      "Esox属",
+      "链纹狗鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2712"
+  },
+  {
+    "id": "sp_umbra_limi",
+    "name": "中央泥狗鱼",
+    "latin": "Umbra limi",
+    "aliases": "central mudminnow 泥狗鱼 中央 Umbra",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美中部的沼泽、沟渠和静水。",
+    "feature": "体小圆长似鳉，耐低氧和干旱；尾鳍圆。",
+    "diet": "吃昆虫、甲壳类和小型无脊椎动物。",
+    "myth": "能在缺氧甚至短暂干旱的泥中存活。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "狗鱼目",
+      "泥狗鱼科",
+      "Umbra属",
+      "中央泥狗鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2707"
+  },
+  {
+    "id": "sp_dallia_pectoralis",
+    "name": "阿拉斯加黑鱼",
+    "latin": "Dallia pectoralis",
+    "aliases": "Alaska blackfish 阿拉斯加黑 黑鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "阿拉斯加和西伯利亚的沼泽与缓流。",
+    "feature": "体小圆长深褐，耐极低氧；靠食管呼吸空气。",
+    "diet": "吃昆虫、甲壳类和小型无脊椎动物。",
+    "myth": "能在冰封缺氧水体中靠呼吸空气存活。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "狗鱼目",
+      "狗鱼科",
+      "Dallia属",
+      "阿拉斯加黑鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/2705"
+  },
+  {
+    "id": "sp_melanotaenia_boesemani",
+    "name": "博氏虹银汉鱼",
+    "latin": "Melanotaenia boesemani",
+    "aliases": "Boeseman's rainbowfish 博氏彩虹鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "印尼西巴布亚阿亚马拉湖区的清澈湖泊。",
+    "feature": "体前半蓝灰、后半橙黄，两色分明；是著名观赏鱼。",
+    "diet": "吃昆虫、浮游动物和藻类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "银汉鱼目",
+      "虹银汉鱼科",
+      "Melanotaenia属",
+      "博氏虹银汉鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/10489"
+  },
+  {
+    "id": "sp_menidia_menidia",
+    "name": "大西洋美洲原银汉鱼",
+    "latin": "Menidia menidia",
+    "aliases": "Atlantic silverside 大西洋银汉鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "北美大西洋沿岸的河口、潟湖和近岸浅水。",
+    "feature": "体侧有一条宽阔的银色纵带；体小半透明。",
+    "diet": "吃浮游动物和小型无脊椎动物。",
+    "myth": "是发育生物学和生态毒理学的常用模式生物。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "银汉鱼目",
+      "美洲银汉鱼科",
+      "Menidia属",
+      "大西洋美洲原银汉鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/339"
+  },
+  {
+    "id": "sp_pseudomugil_gertrudae",
+    "name": "格氏伪沼银汉鱼",
+    "latin": "Pseudomugil gertrudae",
+    "aliases": "Gertrude's blue-eye 格氏蓝眼鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "澳大利亚北部和新几内亚的沼泽与缓流。",
+    "feature": "体小半透明，鳍具黄黑斑点和丝状延长；眼蓝色。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "银汉鱼目",
+      "伪沼银汉鱼科",
+      "Pseudomugil属",
+      "格氏伪沼银汉鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/22749"
+  },
+  {
+    "id": "sp_iriatherina_werneri",
+    "name": "沃氏虹银汉鱼",
+    "latin": "Iriatherina werneri",
+    "aliases": "threadfin rainbowfish 丝鳍彩虹鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "澳大利亚北部和新几内亚的沼泽与缓流。",
+    "feature": "雄鱼第一背鳍和臀鳍鳍条极度延长如丝；体小。",
+    "diet": "吃小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "银汉鱼目",
+      "虹银汉鱼科",
+      "Iriatherina属",
+      "沃氏虹银汉鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/22673"
+  },
+  {
+    "id": "sp_bedotia_geayi",
+    "name": "马达加斯加虹银汉鱼",
+    "latin": "Bedotia geayi",
+    "aliases": "Malagasy rainbowfish 马达加斯加彩虹鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "马达加斯加东部的清澈溪流。",
+    "feature": "体侧具红色纵带和金属光泽；尾鳍边缘红色。",
+    "diet": "吃昆虫和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "银汉鱼目",
+      "床银汉鱼科",
+      "Bedotia属",
+      "马达加斯加虹银汉鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/9883"
+  },
+  {
+    "id": "sp_opsanus_tau",
+    "name": "蟾鱼",
+    "latin": "Opsanus tau",
+    "aliases": "oyster toadfish 牡蛎蟾鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北美大西洋沿岸的河口和近岸底层。",
+    "feature": "头宽扁似蟾，口大；雄鱼会发出“咕咕”声求偶。",
+    "diet": "伏击捕食甲壳类、贝类和小鱼。",
+    "myth": "雄鱼求偶时的“船笛声”是著名的鱼类发声研究模型。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "蟾鱼目",
+      "蟾鱼科",
+      "Opsanus属",
+      "蟾鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/3069"
+  },
+  {
+    "id": "sp_porichthys_notatus",
+    "name": "平鳍蟾鱼",
+    "latin": "Porichthys notatus",
+    "aliases": "plainfin midshipman 平鳍_midshipman鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北美太平洋沿岸的潮间带和近岸底层。",
+    "feature": "体侧和腹部具发光器（photophores）；雄鱼发声求偶。",
+    "diet": "捕食甲壳类、蠕虫和小鱼。",
+    "myth": "雄鱼夜间“哼鸣”求偶，是神经行为学研究模型。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "蟾鱼目",
+      "蟾鱼科",
+      "Porichthys属",
+      "平鳍蟾鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/3071"
+  },
+  {
+    "id": "sp_carapus_acus",
+    "name": "潜鱼",
+    "latin": "Carapus acus",
+    "aliases": "pearlfish 珍珠鱼 海参潜鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东大西洋和地中海的近岸，寄居于海参体内。",
+    "feature": "体细长半透明如珍珠；幼体寄生在海参泄殖腔内。",
+    "diet": "取食宿主海参的生殖腺和内脏。",
+    "myth": "寄生在海参体内，是著名的共生/寄生鱼类。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鼬鳚目",
+      "潜鱼科",
+      "Carapus属",
+      "潜鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1785"
+  },
+  {
+    "id": "sp_beryx_splendens",
+    "name": "金眼鲷",
+    "latin": "Beryx splendens",
+    "aliases": "alfonsino 阿方西诺 红金眼鲷",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带至温带的大陆坡和海底山深水。",
+    "feature": "体鲜红，眼大；是深水食用鱼。",
+    "diet": "捕食甲壳类、小鱼和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "金眼鲷目",
+      "金眼鲷科",
+      "Beryx属",
+      "金眼鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/1320"
+  },
+  {
+    "id": "sp_hoplostethus_atlanticus",
+    "name": "大西洋胸棘鲷",
+    "latin": "Hoplostethus atlanticus",
+    "aliases": "orange roughy 橙连鳍鲑 深海罗非",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大陆坡和海底山的冷水深水，通常 500 至 1500 米。",
+    "feature": "体橙红，头具黏液腔和棘；寿命极长。",
+    "diet": "捕食甲壳类、小鱼和头足类。",
+    "myth": "寿命可超过 100 年，生长极慢，易被过度捕捞。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "燧鲷目",
+      "胸棘鲷科",
+      "Hoplostethus属",
+      "大西洋胸棘鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/334"
+  },
+  {
+    "id": "sp_trachipterus_trachypterus",
+    "name": "粗鳍鱼",
+    "latin": "Trachipterus trachypterus",
+    "aliases": "ribbonfish 带鱼近缘 地中海粗鳍鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大洋的中深层，幼体在表层。",
+    "feature": "体极延长如带，背鳍红色丝状；幼体具极长鳍条。",
+    "diet": "捕食小鱼和头足类。",
+    "myth": "与皇带鱼同目，是“海蛇”传说的可能原型之一。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "月鱼目",
+      "粗鳍鱼科",
+      "Trachipterus属",
+      "粗鳍鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1777"
+  },
+  {
+    "id": "sp_myctophum_punctatum",
+    "name": "点斑灯笼鱼",
+    "latin": "Myctophum punctatum",
+    "aliases": "lanternfish 灯笼鱼 点斑 Myctophum",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大洋的中层，昼夜垂直迁移。",
+    "feature": "体侧和腹部具成排发光器；是深海生物量最大的鱼之一。",
+    "diet": "吃浮游动物。",
+    "myth": "灯笼鱼 collectively 构成深海最大的鱼类生物量。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "灯笼鱼目",
+      "灯笼鱼科",
+      "Myctophum属",
+      "点斑灯笼鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1328"
+  },
+  {
+    "id": "sp_chauliodus_sloani",
+    "name": "斯氏蝰鱼",
+    "latin": "Chauliodus sloani",
+    "aliases": "Sloane's viperfish 蝰鱼  viperfish",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大洋的中深层。",
+    "feature": "牙齿极长如獠牙，不能闭口；第一背鳍鳍条延长成钓饵状。",
+    "diet": "伏击捕食小鱼和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "巨口鱼目",
+      "巨口鱼科",
+      "Chauliodus属",
+      "斯氏蝰鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1786"
+  },
+  {
+    "id": "sp_argyropelecus_hemigymnus",
+    "name": "半裸银斧鱼",
+    "latin": "Argyropelecus hemigymnus",
+    "aliases": "half-naked hatchetfish 银斧鱼 深海斧鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大洋的中层。",
+    "feature": "体极侧扁如斧，腹部具发光器；眼向上管状。",
+    "diet": "吃浮游动物。",
+    "myth": "用腹部发光器进行“反照明”伪装，消除自身剪影。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "巨口鱼目",
+      "银斧鱼科",
+      "Argyropelecus属",
+      "半裸银斧鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/6968"
+  },
+  {
+    "id": "sp_melanocetus_johnsonii",
+    "name": "约氏黑角鮟鱇",
+    "latin": "Melanocetus johnsonii",
+    "aliases": "humpback anglerfish 黑角鮟鱇 驼背鮟鱇",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球大洋的中深层。",
+    "feature": "雌鱼具发光钓饵（吻触手）；雄鱼极小寄生于雌鱼。",
+    "diet": "伏击吞食鱼类和甲壳类。",
+    "myth": "雄鱼找到雌鱼后咬附并融合血管，成为永久性寄生配偶。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鮟鱇目",
+      "黑角鮟鱇科",
+      "Melanocetus属",
+      "约氏黑角鮟鱇"
+    ],
+    "source": "https://www.fishbase.se/summary/2292"
+  },
+  {
+    "id": "sp_antennarius_maculatus",
+    "name": "斑纹躄鱼",
+    "latin": "Antennarius maculatus",
+    "aliases": "warty frogfish 躄鱼 五脚虎",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋珊瑚礁区的岩礁和海绵间。",
+    "feature": "体具疣突拟态海绵或岩石；用“钓竿”诱捕猎物。",
+    "diet": "伏击吞食小鱼和甲壳类。",
+    "myth": "是伪装大师，能随环境改变体色。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鮟鱇目",
+      "躄鱼科",
+      "Antennarius属",
+      "斑纹躄鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/9259"
+  },
+  {
+    "id": "sp_lophius_americanus",
+    "name": "美洲鮟鱇",
+    "latin": "Lophius americanus",
+    "aliases": "American angler 美洲 monkfish  goosefish",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋大陆架的沙泥底。",
+    "feature": "头极宽扁，口大具牙；用钓饵诱捕猎物。",
+    "diet": "伏击吞食鱼类、甲壳类和海鸟。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鮟鱇目",
+      "鮟鱇科",
+      "鮟鱇属",
+      "美洲鮟鱇"
+    ],
+    "source": "https://www.fishbase.se/summary/532"
+  },
+  {
+    "id": "sp_scorpaena_scrofa",
+    "name": "红鲉",
+    "latin": "Scorpaena scrofa",
+    "aliases": "red scorpionfish 大鲉 红石狗公",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "地中海和东大西洋的岩礁和沙泥底。",
+    "feature": "体红褐具斑驳，头具棘和皮瓣；鳍棘有毒。",
+    "diet": "伏击捕食小鱼和甲壳类。",
+    "myth": "是地中海食用鱼汤（bouillabaisse）的传统原料。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "鲉科",
+      "Scorpaena属",
+      "红鲉"
+    ],
+    "source": "https://www.fishbase.se/summary/1759"
+  },
+  {
+    "id": "sp_sebastes_schlegelii",
+    "name": "许氏平鲉",
+    "latin": "Sebastes schlegelii",
+    "aliases": "black rockfish 黑鲉 黑头鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸岩礁，包括中国黄海、渤海和日本。",
+    "feature": "体灰黑具斑驳，头具棘；是近岸重要食用和游钓鱼。",
+    "diet": "捕食小鱼、甲壳类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "平鲉科",
+      "Sebastes属",
+      "许氏平鲉"
+    ],
+    "source": "https://www.fishbase.se/summary/6534"
+  },
+  {
+    "id": "sp_inimicus_japonicus",
+    "name": "日本鬼鲉",
+    "latin": "Inimicus japonicus",
+    "aliases": "demon stinger 鬼鲉 老虎鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸沙泥底和岩礁。",
+    "feature": "体具疣突和皮瓣拟态岩石；胸鳍具游离鳍条如“手指”。",
+    "diet": "伏击吞食小鱼和甲壳类。",
+    "myth": "背鳍棘剧毒，被刺剧痛。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "毒鲉科",
+      "Inimicus属",
+      "日本鬼鲉"
+    ],
+    "source": "https://www.fishbase.se/summary/6386"
+  },
+  {
+    "id": "sp_platycephalus_indicus",
+    "name": "印度牛尾鱼",
+    "latin": "Platycephalus indicus",
+    "aliases": "bartail flathead 牛尾 竹甲",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸沙泥底和河口。",
+    "feature": "头极扁平具棘，体向后渐细如牛尾。",
+    "diet": "伏击捕食小鱼和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "牛尾鱼科",
+      "Platycephalus属",
+      "印度牛尾鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/950"
+  },
+  {
+    "id": "sp_dactyloptena_orientalis",
+    "name": "东方飞角鱼",
+    "latin": "Dactyloptena orientalis",
+    "aliases": "flying gurnard 飞角鱼 豹鲂鮄",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋近岸沙底。",
+    "feature": "胸鳍极大如翼，展开似蝴蝶；用游离鳍条在海底“行走”。",
+    "diet": "觅食底栖甲壳类和蠕虫。",
+    "myth": "虽名“飞”角鱼，但胸鳍主要用于展示和海底支撑，不能真正飞行。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "飞角鱼目",
+      "飞角鱼科",
+      "Dactyloptena属",
+      "东方飞角鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4485"
+  },
+  {
+    "id": "sp_pegasus_volitans",
+    "name": "飞海蛾鱼",
+    "latin": "Pegasus volitans",
+    "aliases": "sea moth 海蛾鱼 海蛾",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸沙泥底。",
+    "feature": "体被骨环如铠甲，胸鳍水平展开如翼；吻突出。",
+    "diet": "觅食底栖小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "飞角鱼目",
+      "海蛾鱼科",
+      "Pegasus属",
+      "飞海蛾鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4609"
+  },
+  {
+    "id": "sp_myoxocephalus_scorpius",
+    "name": "短角床杜父鱼",
+    "latin": "Myoxocephalus scorpius",
+    "aliases": "shorthorn sculpin 短角杜父鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北大西洋和北冰洋近岸岩礁和沙底。",
+    "feature": "头大具棘，体褐斑驳；胸鳍宽大。",
+    "diet": "伏击捕食甲壳类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "杜父鱼科",
+      "Myoxocephalus属",
+      "短角床杜父鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1329"
+  },
+  {
+    "id": "sp_arctoscopus_japonicus",
+    "name": "日本毛齿鱼",
+    "latin": "Arctoscopus japonicus",
+    "aliases": "sailfin sandfish  hatahata 叉牙鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋日本海和黄海北部的沙底。",
+    "feature": "体侧扁，背鳍高大；口大具毛状齿。",
+    "diet": "捕食甲壳类和底栖无脊椎动物。",
+    "myth": "是日本秋田“ hatahata ”料理和鱼露（shottsuru）的原料。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "毛齿鱼科",
+      "Arctoscopus属",
+      "日本毛齿鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/463"
+  },
+  {
+    "id": "sp_ammodytes_personatus",
+    "name": "日本玉筋鱼",
+    "latin": "Ammodytes personatus",
+    "aliases": "Japanese sandeel 玉筋鱼 面条鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸沙底，包括黄海、渤海和日本海。",
+    "feature": "体极细长如针，下颌突出；夏眠于沙中。",
+    "diet": "滤食浮游动物。",
+    "myth": "夏季会钻入沙中夏眠以躲避高温和食物短缺。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "䲢形目",
+      "玉筋鱼科",
+      "Ammodytes属",
+      "日本玉筋鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/487"
+  },
+  {
+    "id": "sp_trachinus_draco",
+    "name": "大龙䲢",
+    "latin": "Trachinus draco",
+    "aliases": "greater weever 大 weever 龙䲢",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东大西洋和地中海的沙底近岸。",
+    "feature": "背鳍和鳃盖具毒棘；常埋沙只露眼和口。",
+    "diet": "伏击捕食小鱼和甲壳类。",
+    "myth": "背鳍棘有毒，赤脚踩到会引起剧痛。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "龙䲢科",
+      "Trachinus属",
+      "大龙䲢"
+    ],
+    "source": "https://www.fishbase.se/summary/1363"
+  },
+  {
+    "id": "sp_uranoscopus_scaber",
+    "name": "瞻星鱼",
+    "latin": "Uranoscopus scaber",
+    "aliases": "stargazer 瞻星 星鰧",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "地中海和东大西洋的沙泥底。",
+    "feature": "眼位于头顶朝上（“瞻星”）；具发电器官和毒棘。",
+    "diet": "伏击吞食小鱼和甲壳类。",
+    "myth": "眼朝上而得名“瞻星”，部分种类能放电。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "䲢形目",
+      "瞻星鱼科",
+      "Uranoscopus属",
+      "瞻星鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1779"
+  },
+  {
+    "id": "sp_sargocentron_spiniferum",
+    "name": "棘鳞鱼",
+    "latin": "Sargocentron spiniferum",
+    "aliases": "sabre squirrelfish 长棘鳞鱼 铁甲兵",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋珊瑚礁区的洞穴和礁缝。",
+    "feature": "体红具银白纵纹，前鳃盖具强棘；眼大夜行。",
+    "diet": "捕食甲壳类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "金鳞鱼目",
+      "金鳞鱼科",
+      "Sargocentron属",
+      "棘鳞鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/6507"
+  },
+  {
+    "id": "sp_sphaeramia_nematoptera",
+    "name": "睡衣天竺鲷",
+    "latin": "Sphaeramia nematoptera",
+    "aliases": "pajama cardinalfish 睡衣鱼 圆天竺鲷",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋礁区的潟湖和珊瑚丛。",
+    "feature": "体前半银绿、后半橙红具黑斑，似穿睡衣；雄鱼口孵。",
+    "diet": "吃浮游动物和小型甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "天竺鲷目",
+      "天竺鲷科",
+      "Sphaeramia属",
+      "睡衣天竺鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/5778"
+  },
+  {
+    "id": "sp_pterapogon_kauderni",
+    "name": "邦盖天竺鲷",
+    "latin": "Pterapogon kauderni",
+    "aliases": "Banggai cardinalfish 邦盖 cardinal 班加天竺鲷",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印尼邦盖群岛的礁区和海胆棘间。",
+    "feature": "体银具黑横带和白点，鳍延长优雅；雄鱼口孵。",
+    "diet": "吃浮游动物。",
+    "myth": "分布极窄，因观赏贸易濒危，是保育旗舰种。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "天竺鲷目",
+      "天竺鲷科",
+      "Pterapogon属",
+      "邦盖天竺鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/15426"
+  },
+  {
+    "id": "sp_pomatomus_saltatrix",
+    "name": "蓝鱼",
+    "latin": "Pomatomus saltatrix",
+    "aliases": "bluefish 蓝鲹 马鲛近缘",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球温带和亚热带近岸至外海。",
+    "feature": "体蓝绿银白，口大具利齿；是凶猛的群游捕食者。",
+    "diet": "捕食鱼类和头足类，常过度杀戮。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "蓝鱼科",
+      "Pomatomus属",
+      "蓝鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/364"
+  },
+  {
+    "id": "sp_mene_maculata",
+    "name": "眼眶鱼",
+    "latin": "Mene maculata",
+    "aliases": "moonfish 月鱼 眼镜鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸表层。",
+    "feature": "体极侧扁近三角形如刀，银白；口小可伸缩。",
+    "diet": "吃浮游动物和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "眼眶鱼科",
+      "Mene属",
+      "眼眶鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/390"
+  },
+  {
+    "id": "sp_nematistius_pectoralis",
+    "name": "公鸡鱼",
+    "latin": "Nematistius pectoralis",
+    "aliases": "roosterfish 丝鳍旗鱼 公鸡",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东太平洋热带近岸岩礁和沙底。",
+    "feature": "背鳍具七根延长如丝的鳍棘，似公鸡冠；是著名游钓鱼。",
+    "diet": "捕食小鱼和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "公鸡鱼科",
+      "Nematistius属",
+      "公鸡鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/3550"
+  },
+  {
+    "id": "sp_lobotes_surinamensis",
+    "name": "大西洋松鲷",
+    "latin": "Lobotes surinamensis",
+    "aliases": "Atlantic tripletail 三尾鱼 松鲷",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和亚热带近岸，常漂浮于浮木或藻丛旁。",
+    "feature": "背鳍和臀鳍后延似第二、第三尾鳍；拟态落叶。",
+    "diet": "捕食小鱼和甲壳类。",
+    "myth": "幼鱼拟态漂浮落叶，侧躺漂浮。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "松鲷目",
+      "松鲷科",
+      "Lobotes属",
+      "大西洋松鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/1077"
+  },
+  {
+    "id": "sp_drepane_punctata",
+    "name": "斑点鸡笼鲳",
+    "latin": "Drepane punctata",
+    "aliases": "spotted sicklefish 鸡笼鲳 镜鲳",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸沙泥底和河口。",
+    "feature": "体高而极侧扁似菱形，具数列黑斑；口小可伸缩。",
+    "diet": "吃底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "白鲳目",
+      "鸡笼鲳科",
+      "Drepane属",
+      "斑点鸡笼鲳"
+    ],
+    "source": "https://www.fishbase.se/summary/454"
+  },
+  {
+    "id": "sp_branchiostegus_japonicus",
+    "name": "日本方头鱼",
+    "latin": "Branchiostegus japonicus",
+    "aliases": "red tilefish 红马头鱼 方头鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸沙泥底。",
+    "feature": "头方钝如马头，体粉红至橙红；是食用鱼。",
+    "diet": "吃甲壳类、蠕虫和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "目级归属未定",
+      "方头鱼科",
+      "Branchiostegus属",
+      "日本方头鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/4593"
+  },
+  {
+    "id": "sp_cookeolus_japonicus",
+    "name": "日本红目大眼鲷",
+    "latin": "Cookeolus japonicus",
+    "aliases": "Japanese bigeye 红目鲢 大目仔",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和亚热带礁区及近岸底层。",
+    "feature": "眼极大呈红色，体红；夜行性。",
+    "diet": "捕食小鱼和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "大眼鲷目",
+      "大眼鲷科",
+      "Cookeolus属",
+      "日本红目大眼鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/3517"
+  },
+  {
+    "id": "sp_girella_punctata",
+    "name": "斑鱾",
+    "latin": "Girella punctata",
+    "aliases": "spotted knifejaw 斑石鲷 黑毛鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸岩礁。",
+    "feature": "体灰白具多数小黑斑；齿愈合似喙。",
+    "diet": "刮食藻类和底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "鱾科",
+      "Girella属",
+      "斑鱾"
+    ],
+    "source": "https://www.fishbase.se/summary/6537"
+  },
+  {
+    "id": "sp_platax_teira",
+    "name": "尖翅燕鱼",
+    "latin": "Platax teira",
+    "aliases": "longfin batfish 长鳍燕鱼 尖翅燕",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋礁区和潟湖。",
+    "feature": "体高极侧扁，背鳍和臀鳍延长如翼；幼鱼拟态落叶。",
+    "diet": "吃藻类、浮游生物和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "白鲳目",
+      "白鲳科",
+      "燕鱼属",
+      "尖翅燕鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/5739"
+  },
+  {
+    "id": "sp_platax_pinnatus",
+    "name": "圆眼燕鱼",
+    "latin": "Platax pinnatus",
+    "aliases": "dusky batfish 圆燕鱼 黑燕鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋礁区。",
+    "feature": "幼鱼体黑具橙边拟态毒虫；成体银灰具横带。",
+    "diet": "吃藻类和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "白鲳目",
+      "白鲳科",
+      "燕鱼属",
+      "圆眼燕鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/5738"
+  },
+  {
+    "id": "sp_chaetodipterus_faber",
+    "name": "大西洋棘白鲳",
+    "latin": "Chaetodipterus faber",
+    "aliases": "Atlantic spadefish 大西洋白鲳 铲鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋近岸礁区和沙底。",
+    "feature": "体高极侧扁如铲，具数条黑横带；幼鱼拟态落叶。",
+    "diet": "吃藻类、浮游生物和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "白鲳目",
+      "白鲳科",
+      "Chaetodipterus属",
+      "大西洋棘白鲳"
+    ],
+    "source": "https://www.fishbase.se/summary/1024"
+  },
+  {
+    "id": "sp_acanthopagrus_latus",
+    "name": "黄鳍棘鲷",
+    "latin": "Acanthopagrus latus",
+    "aliases": "yellowfin seabream 黄鳍鲷 黄脚立",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸岩礁和河口，幼鱼进入咸淡水。",
+    "feature": "体银灰，腹鳍和臀鳍黄色；是重要食用和养殖鱼。",
+    "diet": "吃甲壳类、贝类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲷形目",
+      "鲷科",
+      "棘鲷属",
+      "黄鳍棘鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/6356"
+  },
+  {
+    "id": "sp_nemipterus_virgatus",
+    "name": "金线鱼",
+    "latin": "Nemipterus virgatus",
+    "aliases": "golden threadfin bream 红衫鱼 金线鲢",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸沙泥底。",
+    "feature": "体粉红具黄色纵线，尾鳍上叶延长成金丝。",
+    "diet": "吃底栖无脊椎动物和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲷形目",
+      "金线鱼科",
+      "Nemipterus属",
+      "金线鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/396"
+  },
+  {
+    "id": "sp_lethrinus_nebulosus",
+    "name": "星斑裸颊鲷",
+    "latin": "Lethrinus nebulosus",
+    "aliases": "spangled emperor 星斑龙占 青嘴",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋礁区和沙底。",
+    "feature": "体灰绿具蓝色斑点和条纹；颊部无鳞。",
+    "diet": "吃甲壳类、贝类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲷形目",
+      "龙占鱼科",
+      "Lethrinus属",
+      "星斑裸颊鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/1846"
+  },
+  {
+    "id": "sp_lutjanus_analis",
+    "name": "双色笛鲷",
+    "latin": "Lutjanus analis",
+    "aliases": "mutton snapper 羊肉笛鲷 双色 snapper",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋礁区和沙底。",
+    "feature": "体侧有一黑斑，臀鳍和尾鳍下叶红色。",
+    "diet": "捕食鱼类、甲壳类和贝类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "目级归属未定",
+      "笛鲷科",
+      "笛鲷属",
+      "双色笛鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/1403"
+  },
+  {
+    "id": "sp_lutjanus_griseus",
+    "name": "灰笛鲷",
+    "latin": "Lutjanus griseus",
+    "aliases": "grey snapper 灰 snapper 红树林笛鲷",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋礁区和红树林，幼鱼在河口。",
+    "feature": "体灰褐至红，幼鱼喜红树林根系。",
+    "diet": "捕食鱼类、甲壳类和贝类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "目级归属未定",
+      "笛鲷科",
+      "笛鲷属",
+      "灰笛鲷"
+    ],
+    "source": "https://www.fishbase.se/summary/266"
+  },
+  {
+    "id": "sp_seriola_dumerili",
+    "name": "高体鰤",
+    "latin": "Seriola dumerili",
+    "aliases": "greater amberjack 红甘 章红",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和亚热带礁区及外海。",
+    "feature": "体延长具琥珀色纵带，是大型游钓鱼。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "Seriola属",
+      "高体鰤"
+    ],
+    "source": "https://www.fishbase.se/summary/1005"
+  },
+  {
+    "id": "sp_trachinotus_carolinus",
+    "name": "卡罗来纳鲳鲹",
+    "latin": "Trachinotus carolinus",
+    "aliases": "Florida pompano 佛罗里达鲳鲹 金鲳",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋近岸沙底和 surf 区。",
+    "feature": "体高侧扁银白，鳍黄色；是名贵食用鱼。",
+    "diet": "吃甲壳类、贝类和沙蚕。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "鲳鲹属",
+      "卡罗来纳鲳鲹"
+    ],
+    "source": "https://www.fishbase.se/summary/380"
+  },
+  {
+    "id": "sp_selene_setapinnis",
+    "name": "月鲹",
+    "latin": "Selene setapinnis",
+    "aliases": "lookdown 低头鱼 月鲹鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋近岸沙底和河口。",
+    "feature": "眼高位、口极下位似“低头”；体极侧扁银白。",
+    "diet": "吃底栖无脊椎动物和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "Selene属",
+      "月鲹"
+    ],
+    "source": "https://www.fishbase.se/summary/378"
+  },
+  {
+    "id": "sp_alectis_ciliaris",
+    "name": "丝鲹",
+    "latin": "Alectis ciliaris",
+    "aliases": "African pompano 丝鳍鲳鲹 镜鲳",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带近岸，幼鱼漂浮于表层。",
+    "feature": "幼鱼背臀鳍鳍条极长如丝，拟态水母；成体丝缩短。",
+    "diet": "吃浮游生物、甲壳类和小鱼。",
+    "myth": "幼鱼拟态漂浮水母或落叶以避敌。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "Alectis属",
+      "丝鲹"
+    ],
+    "source": "https://www.fishbase.se/summary/988"
+  },
+  {
+    "id": "sp_elagatis_bipinnulata",
+    "name": "纺锤鰤",
+    "latin": "Elagatis bipinnulata",
+    "aliases": "rainbow runner  rainbow runner 纺锤鲹",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带外海表层。",
+    "feature": "体延长具蓝黄相间纵带；尾柄具游离小鳍。",
+    "diet": "捕食小鱼和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "Elagatis属",
+      "纺锤鰤"
+    ],
+    "source": "https://www.fishbase.se/summary/412"
+  },
+  {
+    "id": "sp_naucrates_ductor",
+    "name": "舟鰤",
+    "latin": "Naucrates ductor",
+    "aliases": "pilot fish 引水鱼 向导鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带外海，常伴随鲨鱼、海龟和船只。",
+    "feature": "体具数条深色横带；常与大型动物共生。",
+    "diet": "吃寄生虫、碎屑和宿主剩余食物。",
+    "myth": "传说为鲨鱼“引水”导航，故称向导鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "Naucrates属",
+      "舟鰤"
+    ],
+    "source": "https://www.fishbase.se/summary/998"
+  },
+  {
+    "id": "sp_gnathanodon_speciosus",
+    "name": "黄鹂无齿鲹",
+    "latin": "Gnathanodon speciosus",
+    "aliases": "golden trevally 黄金鲹 黄鹂鲹",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋礁区和近岸。",
+    "feature": "幼鱼金黄具黑横带，成体银灰；口可伸缩无齿。",
+    "diet": "用可伸缩口吸食沙中无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "鲹科",
+      "Gnathanodon属",
+      "黄鹂无齿鲹"
+    ],
+    "source": "https://www.fishbase.se/summary/4464"
+  },
+  {
+    "id": "sp_kajikia_audax",
+    "name": "条纹枪鱼",
+    "latin": "Kajikia audax",
+    "aliases": "striped marlin 条纹马林鱼 条纹旗鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和亚热带外海。",
+    "feature": "体具蓝色横带，背鳍高大；是高速游钓鱼。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "旗鱼科",
+      "Kajikia属",
+      "条纹枪鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/223"
+  },
+  {
+    "id": "sp_istiompax_indica",
+    "name": "黑枪鱼",
+    "latin": "Istiompax indica",
+    "aliases": "black marlin 黑马林鱼 黑旗鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋热带外海。",
+    "feature": "体背深蓝黑，胸鳍僵硬不能贴体；是最大枪鱼之一。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "旗鱼科",
+      "Istiompax属",
+      "黑枪鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/217"
+  },
+  {
+    "id": "sp_thunnus_maccoyii",
+    "name": "南方蓝鳍金枪鱼",
+    "latin": "Thunnus maccoyii",
+    "aliases": "southern bluefin tuna 南方黑鲔",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "南半球温带和亚热带外海。",
+    "feature": "体纺锤形，鳍黄色；是极危的高价值食用鱼。",
+    "diet": "捕食鱼类、头足类和甲壳类。",
+    "myth": "因过度捕捞极危，受严格国际配额管理。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "鲭科",
+      "金枪鱼属",
+      "南方蓝鳍金枪鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/145"
+  },
+  {
+    "id": "sp_euthynnus_affinis",
+    "name": "巴鲣",
+    "latin": "Euthynnus affinis",
+    "aliases": "kawakawa  little tuna 巴 小鲔",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—太平洋热带近岸和外海。",
+    "feature": "体背具虫状斑纹，胸鳍基部有黑斑。",
+    "diet": "捕食小鱼、甲壳类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "鲭科",
+      "Euthynnus属",
+      "巴鲣"
+    ],
+    "source": "https://www.fishbase.se/summary/96"
+  },
+  {
+    "id": "sp_sarda_sarda",
+    "name": "大西洋狐鲣",
+    "latin": "Sarda sarda",
+    "aliases": "Atlantic bonito 大西洋鲣 狐",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "大西洋和地中海的温带至热带海域。",
+    "feature": "体背具深色斜纹；是洄游性鲔类近缘。",
+    "diet": "捕食小鱼和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "鲭科",
+      "Sarda属",
+      "大西洋狐鲣"
+    ],
+    "source": "https://www.fishbase.se/summary/115"
+  },
+  {
+    "id": "sp_scomberomorus_cavalla",
+    "name": "大耳马鲛",
+    "latin": "Scomberomorus cavalla",
+    "aliases": "king mackerel 国王马鲛  kingfish",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋热带和亚热带近岸。",
+    "feature": "体延长银灰具黄色斑点，侧线急降；是大型游钓鱼。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "鲭科",
+      "Scomberomorus属",
+      "大耳马鲛"
+    ],
+    "source": "https://www.fishbase.se/summary/120"
+  },
+  {
+    "id": "sp_rastrelliger_kanagurta",
+    "name": "羽鳃鲐",
+    "latin": "Rastrelliger kanagurta",
+    "aliases": "Indian mackerel 羽鳃 花飞",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋热带近岸。",
+    "feature": "体纺锤形，鳃耙长如羽；是重要食用鱼。",
+    "diet": "滤食浮游动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "鲭科",
+      "Rastrelliger属",
+      "羽鳃鲐"
+    ],
+    "source": "https://www.fishbase.se/summary/111"
+  },
+  {
+    "id": "sp_lepidocybium_flavobrunneum",
+    "name": "异鳞蛇鲭",
+    "latin": "Lepidocybium flavobrunneum",
+    "aliases": "escolar 油甘鱼 蛇鲭",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和温带大洋的中深层。",
+    "feature": "体延长深褐，尾柄具两隆脊；肌肉含大量蜡酯。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "因含人体难消化的蜡酯，食用过量会引起腹泻（keriorrhea）。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "异鳞蛇鲭科",
+      "Lepidocybium属",
+      "异鳞蛇鲭"
+    ],
+    "source": "https://www.fishbase.se/summary/1042"
+  },
+  {
+    "id": "sp_ruvettus_pretiosus",
+    "name": "油鱼",
+    "latin": "Ruvettus pretiosus",
+    "aliases": "oilfish 棘鳞蛇鲭 仿鳕鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和温带大洋的中深层。",
+    "feature": "体延长，皮肤粗糙具棘鳞；肌肉含蜡酯。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "常被冒充“鳕鱼”出售，食用过量致腹泻。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "蛇鲭科",
+      "Ruvettus属",
+      "油鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1044"
+  },
+  {
+    "id": "sp_trichiurus_lepturus",
+    "name": "高鳍带鱼",
+    "latin": "Trichiurus lepturus",
+    "aliases": "largehead hairtail 带鱼 白带鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "全球热带和温带近岸至外海的中下层。",
+    "feature": "体极延长侧扁如带，银白；口大具利齿。",
+    "diet": "捕食鱼类和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "带鱼科",
+      "带鱼属",
+      "高鳍带鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/1288"
+  },
+  {
+    "id": "sp_aphanopus_carbo",
+    "name": "黑等鳍叉尾带鱼",
+    "latin": "Aphanopus carbo",
+    "aliases": "black scabbardfish 黑叉尾带鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东大西洋大陆坡的深水。",
+    "feature": "体延长如带，深黑色；尾鳍叉形。",
+    "diet": "捕食鱼类和头足类。",
+    "myth": "是马德拉“带鱼配香蕉”料理的原料。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲭形目",
+      "带鱼科",
+      "Aphanopus属",
+      "黑等鳍叉尾带鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/646"
+  },
+  {
+    "id": "sp_sphyraena_jello",
+    "name": "斑条魣",
+    "latin": "Sphyraena jello",
+    "aliases": "pickhandle barracuda 斑条金梭鱼 竹梭",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸和礁区。",
+    "feature": "体延长具多条深色横带；口大具利齿。",
+    "diet": "捕食鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "魣形目",
+      "魣科",
+      "魣属",
+      "斑条魣"
+    ],
+    "source": "https://www.fishbase.se/summary/4827"
+  },
+  {
+    "id": "sp_eleutheronema_tetradactylum",
+    "name": "四指马鲅",
+    "latin": "Eleutheronema tetradactylum",
+    "aliases": "fourfinger threadfin 马友鱼 四指马友",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "印度—西太平洋近岸和河口，幼鱼进入淡水。",
+    "feature": "胸鳍下方有四根游离丝状鳍条；是名贵食用鱼。",
+    "diet": "吃甲壳类和小鱼。",
+    "myth": "“马友”是华南名贵食用鱼，咸淡水养殖重要种。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "马鲅目",
+      "马鲅科",
+      "Eleutheronema属",
+      "四指马鲅"
+    ],
+    "source": "https://www.fishbase.se/summary/340"
+  },
+  {
+    "id": "sp_polynemus_paradiseus",
+    "name": "天堂马鲅",
+    "latin": "Polynemus paradiseus",
+    "aliases": "paradise threadfin 天堂马友 五丝马鲅",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "印度—太平洋河口和河流下游。",
+    "feature": "胸鳍下方有五根极长游离丝状鳍条。",
+    "diet": "吃甲壳类和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "马鲅目",
+      "马鲅科",
+      "Polynemus属",
+      "天堂马鲅"
+    ],
+    "source": "https://www.fishbase.se/summary/8318"
+  },
+  {
+    "id": "sp_centropomus_undecimalis",
+    "name": "锯盖鱼",
+    "latin": "Centropomus undecimalis",
+    "aliases": "common snook  snook 锯盖鲈",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "西大西洋河口、红树林和近岸，幼鱼在淡水。",
+    "feature": "体延长银白，侧线明显延伸到尾鳍；背鳍两枚。",
+    "diet": "捕食鱼类和甲壳类。",
+    "myth": "是佛罗里达最著名的游钓鱼之一。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "魣形目",
+      "锯盖鱼科",
+      "Centropomus属",
+      "锯盖鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/345"
+  },
+  {
+    "id": "sp_lates_niloticus",
+    "name": "尼罗河鲈",
+    "latin": "Lates niloticus",
+    "aliases": "Nile perch 尼罗河尖吻鲈 维多利亚鲈",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "非洲河流和湖泊，被引入维多利亚湖。",
+    "feature": "体型巨大，口大；引入维多利亚湖后造成生态灾难。",
+    "diet": "捕食鱼类，几乎专食慈鲷。",
+    "myth": "引入维多利亚湖导致数百种慈鲷灭绝，是入侵生态学经典案例。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "魣形目",
+      "尖吻鲈科",
+      "Lates属",
+      "尼罗河鲈"
+    ],
+    "source": "https://www.fishbase.se/summary/347"
+  },
+  {
+    "id": "sp_siniperca_chuatsi",
+    "name": "鳜鱼",
+    "latin": "Siniperca chuatsi",
+    "aliases": "mandarin fish 桂鱼 鳌花",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国东部各大水系的静水和缓流底层。",
+    "feature": "体高侧扁具不规则黑斑，口大；是名贵食用鱼。",
+    "diet": "几乎专食活鱼，伏击捕食。",
+    "myth": "“桃花流水鳜鱼肥”，是中国传统名贵食用鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "鳜科",
+      "Siniperca属",
+      "鳜鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/28054"
+  },
+  {
+    "id": "sp_coreoperca_herzi",
+    "name": "朝鲜少鳞鳜",
+    "latin": "Coreoperca herzi",
+    "aliases": "Korean aucha 朝鲜少鳞鳜鱼 朝鲜鳜",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "朝鲜半岛和中国的清澈溪流。",
+    "feature": "体小具横带，鳞少；喜冷水急流。",
+    "diet": "捕食水生昆虫和小鱼。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "鳜科",
+      "Coreoperca属",
+      "朝鲜少鳞鳜"
+    ],
+    "source": "https://www.fishbase.se/summary/54792"
+  },
+  {
+    "id": "sp_sander_canadensis",
+    "name": "加拿大梭鲈",
+    "latin": "Sander canadensis",
+    "aliases": "sauger 加拿大梭鲈 沙鲈",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美中部的大河和湖泊。",
+    "feature": "体似梭鲈但背鳍具黑斑列；耐浑水。",
+    "diet": "捕食鱼类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "鲈科",
+      "Sander属",
+      "加拿大梭鲈"
+    ],
+    "source": "https://www.fishbase.se/summary/3515"
+  },
+  {
+    "id": "sp_etheostoma_caeruleum",
+    "name": "蓝镖鲈",
+    "latin": "Etheostoma caeruleum",
+    "aliases": "rainbow darter 彩虹镖鲈",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美东部的清澈溪流和河流。",
+    "feature": "雄鱼体色蓝橙相间极艳丽；体型小。",
+    "diet": "吃水生昆虫幼虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "鲈科",
+      "Etheostoma属",
+      "蓝镖鲈"
+    ],
+    "source": "https://www.fishbase.se/summary/3405"
+  },
+  {
+    "id": "sp_etheostoma_nigrum",
+    "name": "黑镖鲈",
+    "latin": "Etheostoma nigrum",
+    "aliases": "johnny darter 约翰尼镖鲈",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "北美东部的溪流和湖泊沙底。",
+    "feature": "体侧具 W 形或 X 形黑斑；体型小。",
+    "diet": "吃水生昆虫幼虫和小型甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲈形目",
+      "鲈科",
+      "Etheostoma属",
+      "黑镖鲈"
+    ],
+    "source": "https://www.fishbase.se/summary/3445"
+  },
+  {
+    "id": "sp_morone_americana",
+    "name": "美洲狼鲈",
+    "latin": "Morone americana",
+    "aliases": "white perch 白鲈 美洲 Morone",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "北美大西洋沿岸的河口和淡水河流。",
+    "feature": "体银白侧扁，背鳍两枚相连；是重要游钓鱼。",
+    "diet": "吃小鱼、甲壳类和鱼卵。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "狼鲈目",
+      "狼鲈科",
+      "狼鲈属",
+      "美洲狼鲈"
+    ],
+    "source": "https://www.fishbase.se/summary/355"
+  },
+  {
+    "id": "sp_maccullochella_peelii",
+    "name": "墨累河鳕",
+    "latin": "Maccullochella peelii",
+    "aliases": "Murray cod 墨累鳕 澳洲龙鱼近缘",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "澳大利亚墨累—达令河流域的河流。",
+    "feature": "体绿褐具斑驳，是澳洲最大的纯淡水鱼之一。",
+    "diet": "捕食鱼类、甲壳类和蛙类。",
+    "myth": "是澳洲保育旗舰种，受严格保护。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "真鲈科",
+      "Maccullochella属",
+      "墨累河鳕"
+    ],
+    "source": "https://www.fishbase.se/summary/10311"
+  },
+  {
+    "id": "sp_macquaria_ambigua",
+    "name": "金鲈",
+    "latin": "Macquaria ambigua",
+    "aliases": "golden perch 金 perch 黄鲈",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "澳大利亚墨累—达令河流域的河流。",
+    "feature": "体金黄至银灰，背鳍具棘；是重要游钓鱼。",
+    "diet": "捕食鱼类、甲壳类和昆虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "真鲈科",
+      "Macquaria属",
+      "金鲈"
+    ],
+    "source": "https://www.fishbase.se/summary/10312"
+  },
+  {
+    "id": "sp_toxotes_chatareus",
+    "name": "七星射水鱼",
+    "latin": "Toxotes chatareus",
+    "aliases": "seven-spot archerfish 七星射水 大射水鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh",
+      "marine"
+    ],
+    "habitat": "印度—太平洋河口和红树林。",
+    "feature": "体具七个大黑斑；能喷水击落水面上的昆虫。",
+    "diet": "捕食昆虫、小鱼和甲壳类，靠喷水击落猎物。",
+    "myth": "射水鱼能精确喷水击落岸边植物上的昆虫。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲹形目",
+      "射水鱼科",
+      "射水鱼属",
+      "七星射水鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/8079"
+  },
+  {
+    "id": "sp_selenotoca_multifasciata",
+    "name": "多带金钱鱼",
+    "latin": "Selenotoca multifasciata",
+    "aliases": "silver scat 银金鼓 多带 Selenotoca",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "印度—西太平洋河口和红树林。",
+    "feature": "体银白具多条深色横带；背鳍棘强。",
+    "diet": "杂食，吃藻类和碎屑。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "大眼鲷目",
+      "金钱鱼科",
+      "Selenotoca属",
+      "多带金钱鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/12257"
+  },
+  {
+    "id": "sp_microcanthus_strigatus",
+    "name": "条纹微棘鱼",
+    "latin": "Microcanthus strigatus",
+    "aliases": "stripey 条纹鱼 五带微棘鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西太平洋和印度洋的岩礁和河口。",
+    "feature": "体银白具五条黑色斜横带；背鳍棘强。",
+    "diet": "杂食，吃藻类和小型无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "微棘鱼科",
+      "Microcanthus属",
+      "条纹微棘鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/7804"
+  },
+  {
+    "id": "sp_bothus_lunatus",
+    "name": "孔雀鲆",
+    "latin": "Bothus lunatus",
+    "aliases": "peacock flounder 孔雀比目鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西大西洋热带礁区沙底。",
+    "feature": "体具蓝色环斑和斑点，能迅速改变体色拟态沙底。",
+    "diet": "伏击捕食小鱼和甲壳类。",
+    "myth": "变色能力极强，是比目鱼中的伪装大师。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鲆科",
+      "Bothus属",
+      "孔雀鲆"
+    ],
+    "source": "https://www.fishbase.se/summary/978"
+  },
+  {
+    "id": "sp_hippoglossus_stenolepis",
+    "name": "狭鳞庸鲽",
+    "latin": "Hippoglossus stenolepis",
+    "aliases": "Pacific halibut 太平洋庸鲽 太平洋大比目鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北太平洋大陆架的沙泥底。",
+    "feature": "体型巨大的右鲽，是最大比目鱼之一。",
+    "diet": "捕食鱼类、甲壳类和头足类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鲽科",
+      "Hippoglossus属",
+      "狭鳞庸鲽"
+    ],
+    "source": "https://www.fishbase.se/summary/514"
+  },
+  {
+    "id": "sp_reinhardtius_hippoglossoides",
+    "name": "马舌鲽",
+    "latin": "Reinhardtius hippoglossoides",
+    "aliases": "Greenland halibut 格陵兰庸鲽 马舌",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "北大西洋和北冰洋的冷水深水。",
+    "feature": "体深褐至黑，两眼偏左；是冷水深水食用鱼。",
+    "diet": "捕食鱼类和甲壳类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鲽科",
+      "Reinhardtius属",
+      "马舌鲽"
+    ],
+    "source": "https://www.fishbase.se/summary/516"
+  },
+  {
+    "id": "sp_platichthys_stellatus",
+    "name": "星斑川鲽",
+    "latin": "Platichthys stellatus",
+    "aliases": "starry flounder 星斑鲽 星鲽",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine",
+      "fresh"
+    ],
+    "habitat": "北太平洋近岸沙底，常进入河口和淡水。",
+    "feature": "体具星状骨板斑，背臀鳍具黑白相间斑纹。",
+    "diet": "吃底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鲽科",
+      "川鲽属",
+      "星斑川鲽"
+    ],
+    "source": "https://www.fishbase.se/summary/4249"
+  },
+  {
+    "id": "sp_kareius_bicoloratus",
+    "name": "石鲽",
+    "latin": "Platichthys bicoloratus",
+    "aliases": "stone flounder 石鲽鱼 石浆鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "西北太平洋近岸岩礁和沙底。",
+    "feature": "体具数行骨板（石状突）；两眼位于右侧。",
+    "diet": "吃甲壳类、贝类和蠕虫。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鲽科",
+      "Kareius属",
+      "石鲽"
+    ],
+    "source": "https://www.fishbase.se/summary/8557"
+  },
+  {
+    "id": "sp_buglossidium_luteum",
+    "name": "小鳎",
+    "latin": "Buglossidium luteum",
+    "aliases": "solenette 小鳎鱼 黄鳎",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "东北大西洋和地中海的沙底近岸。",
+    "feature": "体型小，体黄褐；背鳍和臀鳍具黑斑列。",
+    "diet": "吃小型底栖无脊椎动物。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鳎科",
+      "Buglossidium属",
+      "小鳎"
+    ],
+    "source": "https://www.fishbase.se/summary/53"
+  },
+  {
+    "id": "sp_pardachirus_pavoninus",
+    "name": "孔雀鳎",
+    "latin": "Pardachirus pavoninus",
+    "aliases": "peacock sole 孔雀鳎鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "marine"
+    ],
+    "habitat": "印度—西太平洋近岸沙底。",
+    "feature": "体具多数眼状斑；能分泌驱鲨物质（pardaxin）。",
+    "diet": "吃底栖无脊椎动物。",
+    "myth": "皮肤分泌的 pardaxin 能驱赶鲨鱼。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲽形目",
+      "鳎科",
+      "Pardachirus属",
+      "孔雀鳎"
+    ],
+    "source": "https://www.fishbase.se/summary/8271"
+  },
+  {
+    "id": "sp_siniperca_knerii",
+    "name": "大眼鳜",
+    "latin": "Siniperca knerii",
+    "aliases": "bigeye mandarinfish 大眼桂鱼",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "中国南方水系的静水和缓流。",
+    "feature": "眼大，体斑较细碎；体型比鳜鱼小。",
+    "diet": "捕食小鱼和虾类。",
+    "myth": "",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "太阳鱼目",
+      "鳜科",
+      "Siniperca属",
+      "大眼鳜"
+    ],
+    "source": "https://www.fishbase.se/summary/55170"
+  },
+  {
+    "id": "sp_parambassis_ranga",
+    "name": "印度玻璃鱼",
+    "latin": "Parambassis ranga",
+    "aliases": "Indian glassy fish 玻璃鱼 玻璃拉拉",
+    "group": "辐鳍鱼类",
+    "collection": "expansion-7",
+    "habitats": [
+      "fresh"
+    ],
+    "habitat": "南亚和东南亚的河流与河口。",
+    "feature": "体完全透明可见骨骼和内脏；常被人工染色出售。",
+    "diet": "吃小型无脊椎动物和浮游动物。",
+    "myth": "观赏市场常注射荧光染料，损害鱼体健康。",
+    "path": [
+      "动物界",
+      "脊索动物门",
+      "真骨鱼纲",
+      "鲻形目",
+      "双边鱼科",
+      "Parambassis属",
+      "印度玻璃鱼"
+    ],
+    "source": "https://www.fishbase.se/summary/10130"
   }
 ];
